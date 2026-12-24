@@ -1,0 +1,1661 @@
+HEAD,B,reset number,ms since the reset,text
+HEAD,C,reset number,ms since the command,text
+HEAD,D,reset number,last lines before the reset
+HEAD,R,reset number,wait_ms,ms since the command
+B,0,4,ets Jul 29 2019 12:21:46
+B,0,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,0,12,configsip: 0, SPIWP:0xee
+B,0,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,0,20,mode:DIO, clock div:1
+B,0,22,load:0x3fff0030,len:4876
+B,0,24,ho 0 tail 12 room 4
+B,0,26,load:0x40078000,len:16532
+B,0,29,load:0x40080400,len:3500
+B,0,30,entry 0x400805b4
+B,0,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,0,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,0,386,START,FlashGate,5.1
+B,0,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,0,397,N,nvs,ctr,76667,fix,12648430
+B,0,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,0,414,N,sector,12,bytes_not_blank,1018,ones,28714,blank_pages,12
+B,0,459,N,sector,13,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,502,N,sector,14,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,545,N,sector,15,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,588,N,sector,16,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,631,N,sector,17,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,674,N,sector,18,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,718,N,sector,19,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,762,N,sector,20,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,805,N,sector,21,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,847,N,sector,22,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,891,N,sector,23,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,934,N,sector,24,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,977,N,sector,25,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,1021,N,sector,26,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,1065,N,sector,27,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,1108,N,sector,28,bytes_not_blank,4076,ones,16470,blank_pages,0
+B,0,10747,N,map,0:1,12:0
+B,0,10753,N,area,damaged,244,from,12,to,255,blank,0,not_repaired,0,ms,10401
+B,0,10753,READY
+C,0,51,RUN,hards 40 0,uptime_ms,10422,version,4.7
+C,0,51,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,0,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,40.0
+C,0,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,0,73,GO
+D,0,SUSP,112,19,0,0,sr2,130
+R,0,26.6,101
+B,1,5,ets Jul 29 2019 12:21:46
+B,1,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,1,11,configsip: 0, SPIWP:0xee
+B,1,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,1,19,mode:DIO, clock div:1
+B,1,21,load:0x3fff0030,len:4876
+B,1,23,ho 0 tail 12 room 4
+B,1,26,load:0x40078000,len:16532
+B,1,28,load:0x40080400,len:3500
+B,1,29,entry 0x400805b4
+B,1,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,1,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,1,386,START,FlashGate,5.1
+B,1,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,1,397,N,nvs,ctr,76667,fix,12648430
+B,1,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,1,476,N,sector,112,bytes_not_blank,4096,ones,8682,blank_pages,0
+B,1,605,N,map,0:1,112:0,113:1
+B,1,611,N,area,damaged,1,from,112,to,112,blank,0,not_repaired,0,ms,259
+B,1,611,READY
+C,1,51,RUN,hards 40 0,uptime_ms,279,version,4.7
+C,1,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,1,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,40.0
+C,1,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,1,71,GO
+D,1,SUSP,176,17,0,0,sr2,130
+R,1,47.6,119
+B,2,5,ets Jul 29 2019 12:21:46
+B,2,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,2,11,configsip: 0, SPIWP:0xee
+B,2,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,2,20,mode:DIO, clock div:1
+B,2,22,load:0x3fff0030,len:4876
+B,2,24,ho 0 tail 12 room 4
+B,2,26,load:0x40078000,len:16532
+B,2,28,load:0x40080400,len:3500
+B,2,30,entry 0x400805b4
+B,2,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,2,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,2,386,START,FlashGate,5.1
+B,2,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,2,397,N,nvs,ctr,76667,fix,12648430
+B,2,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,2,515,N,sector,176,bytes_not_blank,4096,ones,3649,blank_pages,0
+B,2,601,N,map,0:1,176:0,177:1
+B,2,607,N,area,damaged,1,from,176,to,176,blank,0,not_repaired,0,ms,255
+B,2,608,READY
+C,2,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,2,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,2,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,39.4
+C,2,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,2,72,GO
+D,2,SUSP,16,30,0,0,sr2,130
+R,2,45.4,117
+B,3,4,ets Jul 29 2019 12:21:46
+B,3,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,3,11,configsip: 0, SPIWP:0xee
+B,3,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,3,20,mode:DIO, clock div:1
+B,3,22,load:0x3fff0030,len:4876
+B,3,24,ho 0 tail 12 room 4
+B,3,26,load:0x40078000,len:16532
+B,3,28,load:0x40080400,len:3500
+B,3,30,entry 0x400805b4
+B,3,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,3,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,3,386,START,FlashGate,5.1
+B,3,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,3,397,N,nvs,ctr,76667,fix,12648430
+B,3,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,3,416,N,sector,16,bytes_not_blank,0,ones,32768,blank_pages,16
+B,3,601,N,map,0:1,16:0,17:1
+B,3,606,N,area,damaged,1,from,16,to,16,blank,1,not_repaired,0,ms,255
+B,3,607,READY
+C,3,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,3,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,3,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,39.4
+C,3,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,3,72,GO
+D,3,SUSP,250,7,0,0,sr2,130
+R,3,39.2,112
+B,4,4,ets Jul 29 2019 12:21:46
+B,4,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,4,11,configsip: 0, SPIWP:0xee
+B,4,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,4,20,mode:DIO, clock div:1
+B,4,22,load:0x3fff0030,len:4876
+B,4,24,ho 0 tail 12 room 4
+B,4,26,load:0x40078000,len:16532
+B,4,28,load:0x40080400,len:3500
+B,4,30,entry 0x400805b4
+B,4,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,4,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,4,386,START,FlashGate,5.1
+B,4,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,4,397,N,nvs,ctr,76667,fix,12648430
+B,4,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,4,561,N,sector,250,bytes_not_blank,4096,ones,2,blank_pages,0
+B,4,598,N,map,0:1,250:0,251:1
+B,4,603,N,area,damaged,1,from,250,to,250,blank,0,not_repaired,0,ms,251
+B,4,604,READY
+C,4,51,RUN,hards 40 0,uptime_ms,272,version,4.7
+C,4,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,4,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,4,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,4,71,GO
+D,4,SUSP,214,27,0,0,sr2,130
+R,4,28.6,101
+B,5,4,ets Jul 29 2019 12:21:46
+B,5,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,5,11,configsip: 0, SPIWP:0xee
+B,5,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,5,20,mode:DIO, clock div:1
+B,5,22,load:0x3fff0030,len:4876
+B,5,24,ho 0 tail 12 room 4
+B,5,26,load:0x40078000,len:16532
+B,5,28,load:0x40080400,len:3500
+B,5,30,entry 0x400805b4
+B,5,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,5,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,5,386,START,FlashGate,5.1
+B,5,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,5,397,N,nvs,ctr,76667,fix,12648430
+B,5,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,5,539,N,sector,214,bytes_not_blank,8,ones,32760,blank_pages,10
+B,5,604,N,map,0:1,214:0,215:1
+B,5,609,N,area,damaged,1,from,214,to,214,blank,0,not_repaired,0,ms,258
+B,5,610,READY
+C,5,50,RUN,hards 40 0,uptime_ms,278,version,4.7
+C,5,51,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,5,51,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,39.4
+C,5,52,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,5,71,GO
+D,5,SUSP,238,5,0,0,sr2,130
+R,5,51.7,123
+B,6,4,ets Jul 29 2019 12:21:46
+B,6,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,6,11,configsip: 0, SPIWP:0xee
+B,6,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,6,20,mode:DIO, clock div:1
+B,6,22,load:0x3fff0030,len:4876
+B,6,24,ho 0 tail 12 room 4
+B,6,26,load:0x40078000,len:16532
+B,6,28,load:0x40080400,len:3500
+B,6,30,entry 0x400805b4
+B,6,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,6,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,6,386,START,FlashGate,5.1
+B,6,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,6,397,N,nvs,ctr,76667,fix,12648430
+B,6,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,6,554,N,sector,238,bytes_not_blank,4094,ones,749,blank_pages,0
+B,6,597,N,map,0:1,238:0,239:1
+B,6,602,N,area,damaged,1,from,238,to,238,blank,0,not_repaired,0,ms,251
+B,6,603,READY
+C,6,51,RUN,hards 40 0,uptime_ms,271,version,4.7
+C,6,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,6,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,39.4
+C,6,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,6,71,GO
+D,6,SUSP,128,18,0,0,sr2,130
+R,6,52.3,124
+B,7,4,ets Jul 29 2019 12:21:46
+B,7,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,7,11,configsip: 0, SPIWP:0xee
+B,7,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,7,19,mode:DIO, clock div:1
+B,7,22,load:0x3fff0030,len:4876
+B,7,24,ho 0 tail 12 room 4
+B,7,26,load:0x40078000,len:16532
+B,7,28,load:0x40080400,len:3500
+B,7,30,entry 0x400805b4
+B,7,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,7,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,7,387,START,FlashGate,5.1
+B,7,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,7,397,N,nvs,ctr,76667,fix,12648430
+B,7,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,7,485,N,sector,128,bytes_not_blank,4096,ones,7104,blank_pages,0
+B,7,601,N,map,0:1,128:0,129:1
+B,7,607,N,area,damaged,1,from,128,to,128,blank,0,not_repaired,0,ms,255
+B,7,607,READY
+C,7,51,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,7,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,7,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,7,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,7,72,GO
+D,7,SUSP,120,34,0,0,sr2,130
+R,7,40.5,113
+B,8,5,ets Jul 29 2019 12:21:46
+B,8,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,8,11,configsip: 0, SPIWP:0xee
+B,8,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,8,19,mode:DIO, clock div:1
+B,8,21,load:0x3fff0030,len:4876
+B,8,23,ho 0 tail 12 room 4
+B,8,26,load:0x40078000,len:16532
+B,8,28,load:0x40080400,len:3500
+B,8,29,entry 0x400805b4
+B,8,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,8,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,8,387,START,FlashGate,5.1
+B,8,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,8,397,N,nvs,ctr,76667,fix,12648430
+B,8,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,8,480,N,sector,120,bytes_not_blank,0,ones,32768,blank_pages,16
+B,8,602,N,map,0:1,120:0,121:1
+B,8,608,N,area,damaged,1,from,120,to,120,blank,1,not_repaired,0,ms,256
+B,8,608,READY
+C,8,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,8,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,8,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,39.4
+C,8,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,8,72,GO
+D,8,SUSP,208,40,0,0,sr2,130
+R,8,40.2,112
+B,9,4,ets Jul 29 2019 12:21:46
+B,9,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,9,11,configsip: 0, SPIWP:0xee
+B,9,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,9,20,mode:DIO, clock div:1
+B,9,22,load:0x3fff0030,len:4876
+B,9,24,ho 0 tail 12 room 4
+B,9,26,load:0x40078000,len:16532
+B,9,28,load:0x40080400,len:3500
+B,9,30,entry 0x400805b4
+B,9,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,9,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,9,386,START,FlashGate,5.1
+B,9,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,9,397,N,nvs,ctr,76667,fix,12648430
+B,9,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,9,535,N,sector,208,bytes_not_blank,0,ones,32768,blank_pages,16
+B,9,601,N,map,0:1,208:0,209:1
+B,9,606,N,area,damaged,1,from,208,to,208,blank,1,not_repaired,0,ms,254
+B,9,607,READY
+C,9,51,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,9,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,9,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,9,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,9,71,GO
+D,9,SUSP,67,12,0,0,sr2,130
+R,9,29.4,102
+B,10,4,ets Jul 29 2019 12:21:46
+B,10,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,10,12,configsip: 0, SPIWP:0xee
+B,10,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,10,20,mode:DIO, clock div:1
+B,10,22,load:0x3fff0030,len:4876
+B,10,24,ho 0 tail 12 room 4
+B,10,26,load:0x40078000,len:16532
+B,10,29,load:0x40080400,len:3500
+B,10,30,entry 0x400805b4
+B,10,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,10,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,10,387,START,FlashGate,5.1
+B,10,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,10,397,N,nvs,ctr,76667,fix,12648430
+B,10,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,10,448,N,sector,67,bytes_not_blank,4096,ones,19,blank_pages,0
+B,10,602,N,map,0:1,67:0,68:1
+B,10,607,N,area,damaged,1,from,67,to,67,blank,0,not_repaired,0,ms,256
+B,10,608,READY
+C,10,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,10,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,10,55,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,10,56,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,10,72,GO
+D,10,SUSP,95,23,0,0,sr2,130
+R,10,20.1,93
+B,11,5,ets Jul 29 2019 12:21:46
+B,11,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,11,11,configsip: 0, SPIWP:0xee
+B,11,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,11,19,mode:DIO, clock div:1
+B,11,22,load:0x3fff0030,len:4876
+B,11,23,ho 0 tail 12 room 4
+B,11,26,load:0x40078000,len:16532
+B,11,28,load:0x40080400,len:3500
+B,11,30,entry 0x400805b4
+B,11,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,11,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,11,386,START,FlashGate,5.1
+B,11,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,11,397,N,nvs,ctr,76667,fix,12648430
+B,11,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,11,465,N,sector,95,bytes_not_blank,253,ones,32504,blank_pages,1
+B,11,600,N,map,0:1,95:0,96:1
+B,11,605,N,area,damaged,1,from,95,to,95,blank,0,not_repaired,0,ms,254
+B,11,606,READY
+C,11,51,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,11,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,11,55,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,11,56,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,11,72,GO
+D,11,SUSP,245,7,0,0,sr2,130
+R,11,34.8,108
+B,12,6,ets Jul 29 2019 12:21:46
+B,12,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,12,12,configsip: 0, SPIWP:0xee
+B,12,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,12,20,mode:DIO, clock div:1
+B,12,22,load:0x3fff0030,len:4876
+B,12,24,ho 0 tail 12 room 4
+B,12,26,load:0x40078000,len:16532
+B,12,29,load:0x40080400,len:3500
+B,12,30,entry 0x400805b4
+B,12,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,12,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,12,386,START,FlashGate,5.1
+B,12,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,12,397,N,nvs,ctr,76667,fix,12648430
+B,12,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,12,558,N,sector,245,bytes_not_blank,4096,ones,4,blank_pages,0
+B,12,600,N,map,0:1,245:0,246:1
+B,12,605,N,area,damaged,1,from,245,to,245,blank,0,not_repaired,0,ms,254
+B,12,606,READY
+C,12,51,RUN,hards 40 0,uptime_ms,274,version,4.7
+C,12,51,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,12,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,12,52,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,12,72,GO
+D,12,SUSP,52,24,0,0,sr2,130
+R,12,43.4,116
+B,13,4,ets Jul 29 2019 12:21:46
+B,13,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,13,11,configsip: 0, SPIWP:0xee
+B,13,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,13,20,mode:DIO, clock div:1
+B,13,22,load:0x3fff0030,len:4876
+B,13,24,ho 0 tail 12 room 4
+B,13,26,load:0x40078000,len:16532
+B,13,28,load:0x40080400,len:3500
+B,13,30,entry 0x400805b4
+B,13,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,13,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,13,386,START,FlashGate,5.1
+B,13,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,13,397,N,nvs,ctr,76667,fix,12648430
+B,13,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,13,439,N,sector,52,bytes_not_blank,249,ones,32514,blank_pages,0
+B,13,601,N,map,0:1,52:0,53:1
+B,13,606,N,area,damaged,1,from,52,to,52,blank,0,not_repaired,0,ms,255
+B,13,607,READY
+C,13,51,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,13,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,13,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,13,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,13,71,GO
+D,13,SUSP,169,34,0,0,sr2,130
+R,13,22.8,95
+B,14,5,ets Jul 29 2019 12:21:46
+B,14,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,14,11,configsip: 0, SPIWP:0xee
+B,14,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,14,19,mode:DIO, clock div:1
+B,14,21,load:0x3fff0030,len:4876
+B,14,23,ho 0 tail 12 room 4
+B,14,26,load:0x40078000,len:16532
+B,14,28,load:0x40080400,len:3500
+B,14,29,entry 0x400805b4
+B,14,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,14,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,14,386,START,FlashGate,5.1
+B,14,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,14,397,N,nvs,ctr,76667,fix,12648430
+B,14,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,14,511,N,sector,169,bytes_not_blank,0,ones,32768,blank_pages,16
+B,14,602,N,map,0:1,169:0,170:1
+B,14,607,N,area,damaged,1,from,169,to,169,blank,1,not_repaired,0,ms,256
+B,14,607,READY
+C,14,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,14,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,14,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,39.4
+C,14,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,14,72,GO
+D,14,SUSP,33,16,0,0,sr2,130
+R,14,51.8,125
+B,15,4,ets Jul 29 2019 12:21:46
+B,15,8,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,15,11,configsip: 0, SPIWP:0xee
+B,15,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,15,19,mode:DIO, clock div:1
+B,15,21,load:0x3fff0030,len:4876
+B,15,23,ho 0 tail 12 room 4
+B,15,25,load:0x40078000,len:16532
+B,15,28,load:0x40080400,len:3500
+B,15,29,entry 0x400805b4
+B,15,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,15,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,15,387,START,FlashGate,5.1
+B,15,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,15,397,N,nvs,ctr,76667,fix,12648430
+B,15,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,15,427,N,sector,33,bytes_not_blank,4096,ones,3300,blank_pages,0
+B,15,603,N,map,0:1,33:0,34:1
+B,15,608,N,area,damaged,1,from,33,to,33,blank,0,not_repaired,0,ms,257
+B,15,609,READY
+C,15,51,RUN,hards 40 0,uptime_ms,277,version,4.7
+C,15,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,15,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,39.4
+C,15,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,15,72,GO
+D,15,SUSP,45,16,0,0,sr2,130
+R,15,29.3,101
+B,16,4,ets Jul 29 2019 12:21:46
+B,16,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,16,11,configsip: 0, SPIWP:0xee
+B,16,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,16,20,mode:DIO, clock div:1
+B,16,22,load:0x3fff0030,len:4876
+B,16,24,ho 0 tail 12 room 4
+B,16,26,load:0x40078000,len:16532
+B,16,28,load:0x40080400,len:3500
+B,16,30,entry 0x400805b4
+B,16,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,16,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,16,386,START,FlashGate,5.1
+B,16,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,16,397,N,nvs,ctr,76667,fix,12648430
+B,16,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,16,434,N,sector,45,bytes_not_blank,4096,ones,3571,blank_pages,0
+B,16,601,N,map,0:1,45:0,46:1
+B,16,607,N,area,damaged,1,from,45,to,45,blank,0,not_repaired,0,ms,255
+B,16,607,READY
+C,16,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,16,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,16,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,16,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,16,72,GO
+D,16,SUSP,94,7,0,0,sr2,130
+R,16,29.3,102
+B,17,5,ets Jul 29 2019 12:21:46
+B,17,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,17,11,configsip: 0, SPIWP:0xee
+B,17,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,17,19,mode:DIO, clock div:1
+B,17,22,load:0x3fff0030,len:4876
+B,17,23,ho 0 tail 12 room 4
+B,17,26,load:0x40078000,len:16532
+B,17,28,load:0x40080400,len:3500
+B,17,30,entry 0x400805b4
+B,17,351,E (344) esp_core_f�[}���͡� No core dump partition found!
+B,17,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,17,386,START,FlashGate,5.1
+B,17,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,17,397,N,nvs,ctr,76667,fix,12648430
+B,17,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,17,464,N,sector,94,bytes_not_blank,4096,ones,1,blank_pages,0
+B,17,601,N,map,0:1,94:0,95:1
+B,17,606,N,area,damaged,1,from,94,to,94,blank,0,not_repaired,0,ms,254
+B,17,606,READY
+C,17,51,RUN,hards 40 0,uptime_ms,274,version,4.7
+C,17,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,17,56,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,17,58,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,17,72,GO
+D,17,SUSP,149,11,0,0,sr2,130
+R,17,21.7,95
+B,18,4,ets Jul 29 2019 12:21:46
+B,18,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,18,11,configsip: 0, SPIWP:0xee
+B,18,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,18,19,mode:DIO, clock div:1
+B,18,22,load:0x3fff0030,len:4876
+B,18,23,ho 0 tail 12 room 4
+B,18,26,load:0x40078000,len:16532
+B,18,28,load:0x40080400,len:3500
+B,18,30,entry 0x400805b4
+B,18,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,18,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,18,386,START,FlashGate,5.1
+B,18,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,18,397,N,nvs,ctr,76667,fix,12648430
+B,18,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,18,499,N,sector,149,bytes_not_blank,4096,ones,12,blank_pages,0
+B,18,599,N,map,0:1,149:0,150:1
+B,18,605,N,area,damaged,1,from,149,to,149,blank,0,not_repaired,0,ms,253
+B,18,605,READY
+C,18,51,RUN,hards 40 0,uptime_ms,273,version,4.7
+C,18,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,18,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,18,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,18,71,GO
+D,18,SUSP,230,4,0,0,sr2,130
+R,18,59.9,132
+B,19,4,ets Jul 29 2019 12:21:46
+B,19,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,19,11,configsip: 0, SPIWP:0xee
+B,19,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,19,20,mode:DIO, clock div:1
+B,19,22,load:0x3fff0030,len:4876
+B,19,24,ho 0 tail 12 room 4
+B,19,26,load:0x40078000,len:16532
+B,19,28,load:0x40080400,len:3500
+B,19,30,entry 0x400805b4
+B,19,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,19,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,19,386,START,FlashGate,5.1
+B,19,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,19,397,N,nvs,ctr,76667,fix,12648430
+B,19,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,19,549,N,sector,230,bytes_not_blank,4093,ones,3844,blank_pages,0
+B,19,600,N,map,0:1,230:0,231:1
+B,19,606,N,area,damaged,1,from,230,to,230,blank,0,not_repaired,0,ms,254
+B,19,606,READY
+C,19,52,RUN,hards 40 0,uptime_ms,274,version,4.7
+C,19,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,19,55,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,19,56,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,19,71,GO
+D,19,SUSP,76,35,0,0,sr2,130
+R,19,49.5,121
+B,20,4,ets Jul 29 2019 12:21:46
+B,20,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,20,12,configsip: 0, SPIWP:0xee
+B,20,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,20,20,mode:DIO, clock div:1
+B,20,22,load:0x3fff0030,len:4876
+B,20,24,ho 0 tail 12 room 4
+B,20,26,load:0x40078000,len:16532
+B,20,29,load:0x40080400,len:3500
+B,20,30,entry 0x400805b4
+B,20,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,20,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,20,386,START,FlashGate,5.1
+B,20,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,20,397,N,nvs,ctr,76667,fix,12648430
+B,20,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,20,454,N,sector,76,bytes_not_blank,0,ones,32768,blank_pages,16
+B,20,601,N,map,0:1,76:0,77:1
+B,20,605,N,area,damaged,1,from,76,to,76,blank,1,not_repaired,0,ms,254
+B,20,607,READY
+C,20,51,RUN,hards 40 0,uptime_ms,274,version,4.7
+C,20,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,20,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,20,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,20,71,GO
+D,20,SUSP,48,1,0,0,sr2,130
+R,20,55.0,126
+B,21,4,ets Jul 29 2019 12:21:46
+B,21,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,21,11,configsip: 0, SPIWP:0xee
+B,21,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,21,20,mode:DIO, clock div:1
+B,21,22,load:0x3fff0030,len:4876
+B,21,25,ho 0 tail 12 room 4
+B,21,26,load:0x40078000,len:16532
+B,21,28,load:0x40080400,len:3500
+B,21,30,entry 0x400805b4
+B,21,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,21,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,21,386,START,FlashGate,5.1
+B,21,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,21,397,N,nvs,ctr,76667,fix,12648430
+B,21,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,21,436,N,sector,48,bytes_not_blank,4081,ones,13293,blank_pages,0
+B,21,601,N,map,0:1,48:0,49:1
+B,21,607,N,area,damaged,1,from,48,to,48,blank,0,not_repaired,0,ms,255
+B,21,607,READY
+C,21,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,21,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,21,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,39.4
+C,21,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,21,73,GO
+D,21,SUSP,164,17,0,0,sr2,130
+R,21,44.6,118
+B,22,5,ets Jul 29 2019 12:21:46
+B,22,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,22,11,configsip: 0, SPIWP:0xee
+B,22,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,22,19,mode:DIO, clock div:1
+B,22,22,load:0x3fff0030,len:4876
+B,22,23,ho 0 tail 12 room 4
+B,22,26,load:0x40078000,len:16532
+B,22,28,load:0x40080400,len:3500
+B,22,29,entry 0x400805b4
+B,22,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,22,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,22,387,START,FlashGate,5.1
+B,22,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,22,398,N,nvs,ctr,76667,fix,12648430
+B,22,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,22,508,N,sector,164,bytes_not_blank,4096,ones,3613,blank_pages,0
+B,22,602,N,map,0:1,164:0,165:1
+B,22,608,N,area,damaged,1,from,164,to,164,blank,0,not_repaired,0,ms,256
+B,22,608,READY
+C,22,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,22,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,22,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,22,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,22,72,GO
+D,22,SUSP,69,25,0,0,sr2,130
+R,22,21.4,94
+B,23,4,ets Jul 29 2019 12:21:46
+B,23,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,23,11,configsip: 0, SPIWP:0xee
+B,23,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,23,19,mode:DIO, clock div:1
+B,23,22,load:0x3fff0030,len:4876
+B,23,24,ho 0 tail 12 room 4
+B,23,26,load:0x40078000,len:16532
+B,23,28,load:0x40080400,len:3500
+B,23,30,entry 0x400805b4
+B,23,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,23,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,23,386,START,FlashGate,5.1
+B,23,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,23,397,N,nvs,ctr,76667,fix,12648430
+B,23,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,23,450,N,sector,69,bytes_not_blank,33,ones,32735,blank_pages,6
+B,23,604,N,map,0:1,69:0,70:1
+B,23,609,N,area,damaged,1,from,69,to,69,blank,0,not_repaired,0,ms,257
+B,23,610,READY
+C,23,51,RUN,hards 40 0,uptime_ms,278,version,4.7
+C,23,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,23,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,23,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,23,72,GO
+D,23,SUSP,250,22,0,0,sr2,130
+R,23,33.2,106
+B,24,4,ets Jul 29 2019 12:21:46
+B,24,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,24,11,configsip: 0, SPIWP:0xee
+B,24,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,24,20,mode:DIO, clock div:1
+B,24,22,load:0x3fff0030,len:4876
+B,24,24,ho 0 tail 12 room 4
+B,24,26,load:0x40078000,len:16532
+B,24,28,load:0x40080400,len:3500
+B,24,30,entry 0x400805b4
+B,24,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,24,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,24,387,START,FlashGate,5.1
+B,24,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,24,398,N,nvs,ctr,76667,fix,12648430
+B,24,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,24,562,N,sector,250,bytes_not_blank,1138,ones,31459,blank_pages,0
+B,24,601,N,map,0:1,250:0,251:1
+B,24,607,N,area,damaged,1,from,250,to,250,blank,0,not_repaired,0,ms,254
+B,24,607,READY
+C,24,52,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,24,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,24,56,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,24,57,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,24,71,GO
+D,24,SUSP,241,31,0,0,sr2,130
+R,24,39.9,112
+B,25,4,ets Jul 29 2019 12:21:46
+B,25,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,25,11,configsip: 0, SPIWP:0xee
+B,25,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,25,19,mode:DIO, clock div:1
+B,25,22,load:0x3fff0030,len:4876
+B,25,24,ho 0 tail 12 room 4
+B,25,26,load:0x40078000,len:16532
+B,25,28,load:0x40080400,len:3500
+B,25,30,entry 0x400805b4
+B,25,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,25,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,25,386,START,FlashGate,5.1
+B,25,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,25,397,N,nvs,ctr,76667,fix,12648430
+B,25,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,25,556,N,sector,241,bytes_not_blank,0,ones,32768,blank_pages,16
+B,25,600,N,map,0:1,241:0,242:1
+B,25,606,N,area,damaged,1,from,241,to,241,blank,1,not_repaired,0,ms,254
+B,25,606,READY
+C,25,51,RUN,hards 40 0,uptime_ms,274,version,4.7
+C,25,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,25,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,25,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,25,71,GO
+D,25,SUSP,121,14,0,0,sr2,130
+R,25,24.6,97
+B,26,5,ets Jul 29 2019 12:21:46
+B,26,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,26,11,configsip: 0, SPIWP:0xee
+B,26,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,26,20,mode:DIO, clock div:1
+B,26,22,load:0x3fff0030,len:4876
+B,26,24,ho 0 tail 12 room 4
+B,26,26,load:0x40078000,len:16532
+B,26,28,load:0x40080400,len:3500
+B,26,30,entry 0x400805b4
+B,26,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,26,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,26,386,START,FlashGate,5.1
+B,26,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,26,397,N,nvs,ctr,76667,fix,12648430
+B,26,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,26,481,N,sector,121,bytes_not_blank,4096,ones,107,blank_pages,0
+B,26,603,N,map,0:1,121:0,122:1
+B,26,608,N,area,damaged,1,from,121,to,121,blank,0,not_repaired,0,ms,256
+B,26,609,READY
+C,26,51,RUN,hards 40 0,uptime_ms,277,version,4.7
+C,26,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,26,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,26,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,26,71,GO
+D,26,SUSP,1,33,0,0,sr2,130
+R,26,58.1,130
+B,27,5,ets Jul 29 2019 12:21:46
+B,27,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,27,11,configsip: 0, SPIWP:0xee
+B,27,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,27,20,mode:DIO, clock div:1
+B,27,22,load:0x3fff0030,len:4876
+B,27,24,ho 0 tail 12 room 4
+B,27,26,load:0x40078000,len:16532
+B,27,28,load:0x40080400,len:3500
+B,27,30,entry 0x400805b4
+B,27,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,27,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,27,386,START,FlashGate,5.1
+B,27,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,27,397,N,nvs,ctr,76667,fix,12648430
+B,27,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,27,434,N,sector,1,bytes_not_blank,0,ones,32768,blank_pages,16
+B,27,600,N,map,0:1,1:0,2:1
+B,27,606,N,area,damaged,1,from,1,to,1,blank,1,not_repaired,0,ms,254
+B,27,606,READY
+C,27,51,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,27,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,27,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,27,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,27,72,GO
+D,27,SUSP,12,39,0,0,sr2,130
+R,27,34.7,107
+B,28,5,ets Jul 29 2019 12:21:46
+B,28,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,28,11,configsip: 0, SPIWP:0xee
+B,28,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,28,20,mode:DIO, clock div:1
+B,28,22,load:0x3fff0030,len:4876
+B,28,24,ho 0 tail 12 room 4
+B,28,26,load:0x40078000,len:16532
+B,28,28,load:0x40080400,len:3500
+B,28,30,entry 0x400805b4
+B,28,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,28,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,28,386,START,FlashGate,5.1
+B,28,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,28,397,N,nvs,ctr,76667,fix,12648430
+B,28,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,28,414,N,sector,12,bytes_not_blank,0,ones,32768,blank_pages,16
+B,28,603,N,map,0:1,12:0,13:1
+B,28,608,N,area,damaged,1,from,12,to,12,blank,1,not_repaired,0,ms,257
+B,28,609,READY
+C,28,51,RUN,hards 40 0,uptime_ms,277,version,4.7
+C,28,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,28,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,28,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,28,71,GO
+D,28,SUSP,177,40,0,0,sr2,130
+R,28,26.2,98
+B,29,5,ets Jul 29 2019 12:21:46
+B,29,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,29,11,configsip: 0, SPIWP:0xee
+B,29,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,29,20,mode:DIO, clock div:1
+B,29,22,load:0x3fff0030,len:4876
+B,29,24,ho 0 tail 12 room 4
+B,29,26,load:0x40078000,len:16532
+B,29,28,load:0x40080400,len:3500
+B,29,30,entry 0x400805b4
+B,29,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,29,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,29,386,START,FlashGate,5.1
+B,29,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,29,397,N,nvs,ctr,76667,fix,12648430
+B,29,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,29,516,N,sector,177,bytes_not_blank,0,ones,32768,blank_pages,16
+B,29,602,N,map,0:1,177:0,178:1
+B,29,607,N,area,damaged,1,from,177,to,177,blank,1,not_repaired,0,ms,256
+B,29,608,READY
+C,29,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,29,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,29,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,29,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,29,72,GO
+D,29,SUSP,182,15,0,0,sr2,130
+R,29,52.7,126
+B,30,5,ets Jul 29 2019 12:21:46
+B,30,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,30,11,configsip: 0, SPIWP:0xee
+B,30,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,30,19,mode:DIO, clock div:1
+B,30,22,load:0x3fff0030,len:4876
+B,30,23,ho 0 tail 12 room 4
+B,30,26,load:0x40078000,len:16532
+B,30,28,load:0x40080400,len:3500
+B,30,30,entry 0x400805b4
+B,30,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,30,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,30,387,START,FlashGate,5.1
+B,30,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,30,398,N,nvs,ctr,76667,fix,12648430
+B,30,405,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,30,520,N,sector,182,bytes_not_blank,4096,ones,211,blank_pages,0
+B,30,602,N,map,0:1,182:0,183:1
+B,30,607,N,area,damaged,1,from,182,to,182,blank,0,not_repaired,0,ms,256
+B,30,607,READY
+C,30,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,30,51,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,30,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,30,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,30,72,GO
+D,30,SUSP,99,19,0,0,sr2,130
+R,30,25.0,98
+B,31,4,ets Jul 29 2019 12:21:46
+B,31,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,31,11,configsip: 0, SPIWP:0xee
+B,31,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,31,20,mode:DIO, clock div:1
+B,31,22,load:0x3fff0030,len:4876
+B,31,24,ho 0 tail 12 room 4
+B,31,26,load:0x40078000,len:16532
+B,31,28,load:0x40080400,len:3500
+B,31,30,entry 0x400805b4
+B,31,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,31,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,31,386,START,FlashGate,5.1
+B,31,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,31,397,N,nvs,ctr,76667,fix,12648430
+B,31,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,31,468,N,sector,99,bytes_not_blank,4069,ones,13957,blank_pages,0
+B,31,602,N,map,0:1,99:0,100:1
+B,31,607,N,area,damaged,1,from,99,to,99,blank,0,not_repaired,0,ms,256
+B,31,608,READY
+C,31,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,31,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,31,55,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,39.4
+C,31,56,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,31,71,GO
+D,31,SUSP,2,25,0,0,sr2,130
+R,31,57.1,129
+B,32,4,ets Jul 29 2019 12:21:46
+B,32,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,32,11,configsip: 0, SPIWP:0xee
+B,32,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,32,20,mode:DIO, clock div:1
+B,32,22,load:0x3fff0030,len:4876
+B,32,24,ho 0 tail 12 room 4
+B,32,26,load:0x40078000,len:16532
+B,32,28,load:0x40080400,len:3500
+B,32,30,entry 0x400805b4
+B,32,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,32,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,32,386,START,FlashGate,5.1
+B,32,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,32,397,N,nvs,ctr,76667,fix,12648430
+B,32,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,32,436,N,sector,2,bytes_not_blank,90,ones,32677,blank_pages,1
+B,32,602,N,map,0:1,2:0,3:1
+B,32,607,N,area,damaged,1,from,2,to,2,blank,0,not_repaired,0,ms,256
+B,32,608,READY
+C,32,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,32,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,32,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,32,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,32,71,GO
+D,32,SUSP,37,22,0,0,sr2,130
+R,32,38.1,110
+B,33,6,ets Jul 29 2019 12:21:46
+B,33,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,33,11,configsip: 0, SPIWP:0xee
+B,33,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,33,19,mode:DIO, clock div:1
+B,33,21,load:0x3fff0030,len:4876
+B,33,23,ho 0 tail 12 room 4
+B,33,26,load:0x40078000,len:16532
+B,33,28,load:0x40080400,len:3500
+B,33,29,entry 0x400805b4
+B,33,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,33,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,33,386,START,FlashGate,5.1
+B,33,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,33,397,N,nvs,ctr,76667,fix,12648430
+B,33,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,33,430,N,sector,37,bytes_not_blank,563,ones,32116,blank_pages,0
+B,33,603,N,map,0:1,37:0,38:1
+B,33,607,N,area,damaged,1,from,37,to,37,blank,0,not_repaired,0,ms,256
+B,33,608,READY
+C,33,51,RUN,hards 40 0,uptime_ms,277,version,4.7
+C,33,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,33,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,39.4
+C,33,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,33,72,GO
+D,33,SUSP,23,8,0,0,sr2,130
+R,33,42.1,115
+B,34,6,ets Jul 29 2019 12:21:46
+B,34,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,34,11,configsip: 0, SPIWP:0xee
+B,34,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,34,19,mode:DIO, clock div:1
+B,34,22,load:0x3fff0030,len:4876
+B,34,23,ho 0 tail 12 room 4
+B,34,26,load:0x40078000,len:16532
+B,34,28,load:0x40080400,len:3500
+B,34,30,entry 0x400805b4
+B,34,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,34,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,34,386,START,FlashGate,5.1
+B,34,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,34,397,N,nvs,ctr,76667,fix,12648430
+B,34,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,34,420,N,sector,23,bytes_not_blank,4096,ones,4,blank_pages,0
+B,34,602,N,map,0:1,23:0,24:1
+B,34,606,N,area,damaged,1,from,23,to,23,blank,0,not_repaired,0,ms,255
+B,34,606,READY
+C,34,51,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,34,51,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,34,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,34,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,34,72,GO
+D,34,SUSP,170,16,0,0,sr2,130
+R,34,33.7,107
+B,35,4,ets Jul 29 2019 12:21:46
+B,35,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,35,12,configsip: 0, SPIWP:0xee
+B,35,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,35,20,mode:DIO, clock div:1
+B,35,22,load:0x3fff0030,len:4876
+B,35,24,ho 0 tail 12 room 4
+B,35,26,load:0x40078000,len:16532
+B,35,29,load:0x40080400,len:3500
+B,35,30,entry 0x400805b4
+B,35,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,35,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,35,386,START,FlashGate,5.1
+B,35,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,35,397,N,nvs,ctr,76667,fix,12648430
+B,35,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,35,512,N,sector,170,bytes_not_blank,4096,ones,1303,blank_pages,0
+B,35,602,N,map,0:1,170:0,171:1
+B,35,608,N,area,damaged,1,from,170,to,170,blank,0,not_repaired,0,ms,256
+B,35,608,READY
+C,35,50,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,35,51,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,35,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,39.4
+C,35,52,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,35,71,GO
+D,35,SUSP,75,11,0,0,sr2,130
+R,35,39.4,112
+B,36,3,ets Jul 29 2019 12:21:46
+B,36,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,36,11,configsip: 0, SPIWP:0xee
+B,36,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,36,20,mode:DIO, clock div:1
+B,36,22,load:0x3fff0030,len:4876
+B,36,23,ho 0 tail 12 room 4
+B,36,26,load:0x40078000,len:16532
+B,36,28,load:0x40080400,len:3500
+B,36,29,entry 0x400805b4
+B,36,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,36,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,36,387,START,FlashGate,5.1
+B,36,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,36,398,N,nvs,ctr,76667,fix,12648430
+B,36,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,36,453,N,sector,75,bytes_not_blank,4096,ones,7,blank_pages,0
+B,36,602,N,map,0:1,75:0,76:1
+B,36,607,N,area,damaged,1,from,75,to,75,blank,0,not_repaired,0,ms,256
+B,36,608,READY
+C,36,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,36,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,36,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,36,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,36,72,GO
+D,36,SUSP,128,14,0,0,sr2,130
+R,36,27.5,101
+B,37,4,ets Jul 29 2019 12:21:46
+B,37,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,37,11,configsip: 0, SPIWP:0xee
+B,37,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,37,20,mode:DIO, clock div:1
+B,37,22,load:0x3fff0030,len:4876
+B,37,24,ho 0 tail 12 room 4
+B,37,26,load:0x40078000,len:16532
+B,37,29,load:0x40080400,len:3500
+B,37,30,entry 0x400805b4
+B,37,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,37,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,37,387,START,FlashGate,5.1
+B,37,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,37,397,N,nvs,ctr,76667,fix,12648430
+B,37,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,37,486,N,sector,128,bytes_not_blank,4096,ones,22,blank_pages,0
+B,37,603,N,map,0:1,128:0,129:1
+B,37,608,N,area,damaged,1,from,128,to,128,blank,0,not_repaired,0,ms,256
+B,37,609,READY
+C,37,52,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,37,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,37,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,37,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,37,71,GO
+D,37,SUSP,16,37,0,0,sr2,130
+R,37,21.5,94
+B,38,6,ets Jul 29 2019 12:21:46
+B,38,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,38,11,configsip: 0, SPIWP:0xee
+B,38,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,38,19,mode:DIO, clock div:1
+B,38,22,load:0x3fff0030,len:4876
+B,38,24,ho 0 tail 12 room 4
+B,38,26,load:0x40078000,len:16532
+B,38,28,load:0x40080400,len:3500
+B,38,30,entry 0x400805b4
+B,38,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,38,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,38,386,START,FlashGate,5.1
+B,38,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,38,397,N,nvs,ctr,76667,fix,12648430
+B,38,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,38,416,N,sector,16,bytes_not_blank,0,ones,32768,blank_pages,16
+B,38,601,N,map,0:1,16:0,17:1
+B,38,606,N,area,damaged,1,from,16,to,16,blank,1,not_repaired,0,ms,255
+B,38,607,READY
+C,38,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,38,51,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,38,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,38,52,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,38,72,GO
+D,38,SUSP,41,34,0,0,sr2,130
+R,38,54.6,127
+B,39,5,ets Jul 29 2019 12:21:46
+B,39,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,39,11,configsip: 0, SPIWP:0xee
+B,39,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,39,19,mode:DIO, clock div:1
+B,39,22,load:0x3fff0030,len:4876
+B,39,24,ho 0 tail 12 room 4
+B,39,26,load:0x40078000,len:16532
+B,39,28,load:0x40080400,len:3500
+B,39,29,entry 0x400805b4
+B,39,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,39,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,39,386,START,FlashGate,5.1
+B,39,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,39,397,N,nvs,ctr,76667,fix,12648430
+B,39,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,39,431,N,sector,41,bytes_not_blank,0,ones,32768,blank_pages,16
+B,39,603,N,map,0:1,41:0,42:1
+B,39,609,N,area,damaged,1,from,41,to,41,blank,1,not_repaired,0,ms,258
+B,39,609,READY
+C,39,51,RUN,hards 40 0,uptime_ms,278,version,4.7
+C,39,51,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,39,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,39,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,39,72,GO
+D,39,SUSP,86,33,0,0,sr2,130
+R,39,29.4,102
+B,40,4,ets Jul 29 2019 12:21:46
+B,40,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,40,12,configsip: 0, SPIWP:0xee
+B,40,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,40,20,mode:DIO, clock div:1
+B,40,22,load:0x3fff0030,len:4876
+B,40,24,ho 0 tail 12 room 4
+B,40,26,load:0x40078000,len:16532
+B,40,29,load:0x40080400,len:3500
+B,40,30,entry 0x400805b4
+B,40,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,40,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,40,386,START,FlashGate,5.1
+B,40,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,40,397,N,nvs,ctr,76667,fix,12648430
+B,40,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,40,460,N,sector,86,bytes_not_blank,0,ones,32768,blank_pages,16
+B,40,602,N,map,0:1,86:0,87:1
+B,40,608,N,area,damaged,1,from,86,to,86,blank,1,not_repaired,0,ms,256
+B,40,608,READY
+C,40,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,40,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,40,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,40,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,40,72,GO
+D,40,SUSP,250,17,0,0,sr2,130
+R,40,51.2,124
+B,41,4,ets Jul 29 2019 12:21:46
+B,41,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,41,11,configsip: 0, SPIWP:0xee
+B,41,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,41,19,mode:DIO, clock div:1
+B,41,22,load:0x3fff0030,len:4876
+B,41,23,ho 0 tail 12 room 4
+B,41,26,load:0x40078000,len:16532
+B,41,28,load:0x40080400,len:3500
+B,41,30,entry 0x400805b4
+B,41,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,41,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,41,387,START,FlashGate,5.1
+B,41,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,41,397,N,nvs,ctr,76667,fix,12648430
+B,41,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,41,561,N,sector,250,bytes_not_blank,4096,ones,3561,blank_pages,0
+B,41,600,N,map,0:1,250:0,251:1
+B,41,606,N,area,damaged,1,from,250,to,250,blank,0,not_repaired,0,ms,254
+B,41,607,READY
+C,41,51,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,41,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,41,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,41,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,41,72,GO
+D,41,SUSP,197,25,0,0,sr2,130
+R,41,28.3,101
+B,42,5,ets Jul 29 2019 12:21:46
+B,42,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,42,12,configsip: 0, SPIWP:0xee
+B,42,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,42,20,mode:DIO, clock div:1
+B,42,22,load:0x3fff0030,len:4876
+B,42,24,ho 0 tail 12 room 4
+B,42,26,load:0x40078000,len:16532
+B,42,29,load:0x40080400,len:3500
+B,42,30,entry 0x400805b4
+B,42,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,42,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,42,386,START,FlashGate,5.1
+B,42,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,42,397,N,nvs,ctr,76667,fix,12648430
+B,42,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,42,529,N,sector,197,bytes_not_blank,31,ones,32737,blank_pages,6
+B,42,602,N,map,0:1,197:0,198:1
+B,42,607,N,area,damaged,1,from,197,to,197,blank,0,not_repaired,0,ms,255
+B,42,608,READY
+C,42,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,42,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,42,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,42,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,42,72,GO
+D,42,SUSP,190,16,0,0,sr2,130
+R,42,58.8,131
+B,43,4,ets Jul 29 2019 12:21:46
+B,43,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,43,11,configsip: 0, SPIWP:0xee
+B,43,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,43,20,mode:DIO, clock div:1
+B,43,22,load:0x3fff0030,len:4876
+B,43,24,ho 0 tail 12 room 4
+B,43,26,load:0x40078000,len:16532
+B,43,28,load:0x40080400,len:3500
+B,43,30,entry 0x400805b4
+B,43,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,43,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,43,386,START,FlashGate,5.1
+B,43,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,43,397,N,nvs,ctr,76667,fix,12648430
+B,43,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,43,524,N,sector,190,bytes_not_blank,4096,ones,1680,blank_pages,0
+B,43,601,N,map,0:1,190:0,191:1
+B,43,606,N,area,damaged,1,from,190,to,190,blank,0,not_repaired,0,ms,255
+B,43,607,READY
+C,43,51,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,43,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,43,52,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,43,53,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,43,71,GO
+D,43,SUSP,26,27,0,0,sr2,130
+R,43,55.8,127
+B,44,4,ets Jul 29 2019 12:21:46
+B,44,10,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,44,12,configsip: 0, SPIWP:0xee
+B,44,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,44,20,mode:DIO, clock div:1
+B,44,22,load:0x3fff0030,len:4876
+B,44,23,ho 0 tail 12 room 4
+B,44,26,load:0x40078000,len:16532
+B,44,28,load:0x40080400,len:3500
+B,44,29,entry 0x400805b4
+B,44,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,44,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,44,387,START,FlashGate,5.1
+B,44,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,44,398,N,nvs,ctr,76667,fix,12648430
+B,44,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,44,423,N,sector,26,bytes_not_blank,10,ones,32758,blank_pages,7
+B,44,602,N,map,0:1,26:0,27:1
+B,44,607,N,area,damaged,1,from,26,to,26,blank,0,not_repaired,0,ms,255
+B,44,607,READY
+C,44,52,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,44,55,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,44,57,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,44,59,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,44,72,GO
+D,44,SUSP,193,28,0,0,sr2,130
+R,44,50.2,122
+B,45,6,ets Jul 29 2019 12:21:46
+B,45,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,45,11,configsip: 0, SPIWP:0xee
+B,45,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,45,20,mode:DIO, clock div:1
+B,45,22,load:0x3fff0030,len:4876
+B,45,24,ho 0 tail 12 room 4
+B,45,26,load:0x40078000,len:16532
+B,45,28,load:0x40080400,len:3500
+B,45,30,entry 0x400805b4
+B,45,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,45,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,45,386,START,FlashGate,5.1
+B,45,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,45,397,N,nvs,ctr,76667,fix,12648430
+B,45,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,45,526,N,sector,193,bytes_not_blank,4,ones,32764,blank_pages,12
+B,45,598,N,map,0:1,193:0,194:1
+B,45,603,N,area,damaged,1,from,193,to,193,blank,0,not_repaired,0,ms,252
+B,45,604,READY
+C,45,51,RUN,hards 40 0,uptime_ms,272,version,4.7
+C,45,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,45,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,45,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,45,71,GO
+D,45,SUSP,223,19,0,0,sr2,130
+R,45,50.5,122
+B,46,4,ets Jul 29 2019 12:21:46
+B,46,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,46,11,configsip: 0, SPIWP:0xee
+B,46,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,46,20,mode:DIO, clock div:1
+B,46,22,load:0x3fff0030,len:4876
+B,46,24,ho 0 tail 12 room 4
+B,46,26,load:0x40078000,len:16532
+B,46,28,load:0x40080400,len:3500
+B,46,30,entry 0x400805b4
+B,46,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,46,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,46,386,START,FlashGate,5.1
+B,46,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,46,397,N,nvs,ctr,76667,fix,12648430
+B,46,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,46,545,N,sector,223,bytes_not_blank,4045,ones,15015,blank_pages,0
+B,46,602,N,map,0:1,223:0,224:1
+B,46,608,N,area,damaged,1,from,223,to,223,blank,0,not_repaired,0,ms,256
+B,46,608,READY
+C,46,52,RUN,hards 40 0,uptime_ms,277,version,4.7
+C,46,55,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,46,55,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,46,56,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,46,72,GO
+D,46,SUSP,133,19,0,0,sr2,130
+R,46,43.2,116
+B,47,4,ets Jul 29 2019 12:21:46
+B,47,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,47,11,configsip: 0, SPIWP:0xee
+B,47,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,47,20,mode:DIO, clock div:1
+B,47,22,load:0x3fff0030,len:4876
+B,47,24,ho 0 tail 12 room 4
+B,47,26,load:0x40078000,len:16532
+B,47,28,load:0x40080400,len:3500
+B,47,30,entry 0x400805b4
+B,47,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,47,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,47,386,START,FlashGate,5.1
+B,47,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,47,397,N,nvs,ctr,76667,fix,12648430
+B,47,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,47,489,N,sector,133,bytes_not_blank,4051,ones,14996,blank_pages,0
+B,47,602,N,map,0:1,133:0,134:1
+B,47,608,N,area,damaged,1,from,133,to,133,blank,0,not_repaired,0,ms,256
+B,47,608,READY
+C,47,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,47,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,47,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,47,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,47,71,GO
+D,47,SUSP,193,4,0,0,sr2,130
+R,47,49.2,121
+B,48,5,ets Jul 29 2019 12:21:46
+B,48,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,48,12,configsip: 0, SPIWP:0xee
+B,48,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,48,20,mode:DIO, clock div:1
+B,48,22,load:0x3fff0030,len:4876
+B,48,24,ho 0 tail 12 room 4
+B,48,26,load:0x40078000,len:16532
+B,48,29,load:0x40080400,len:3500
+B,48,30,entry 0x400805b4
+B,48,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,48,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,48,386,START,FlashGate,5.1
+B,48,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,48,397,N,nvs,ctr,76667,fix,12648430
+B,48,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,48,526,N,sector,193,bytes_not_blank,4093,ones,3841,blank_pages,0
+B,48,600,N,map,0:1,193:0,194:1
+B,48,606,N,area,damaged,1,from,193,to,193,blank,0,not_repaired,0,ms,254
+B,48,606,READY
+C,48,51,RUN,hards 40 0,uptime_ms,274,version,4.7
+C,48,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,48,55,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,48,56,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,48,72,GO
+D,48,SUSP,205,38,0,0,sr2,130
+R,48,24.9,98
+B,49,4,ets Jul 29 2019 12:21:46
+B,49,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,49,11,configsip: 0, SPIWP:0xee
+B,49,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,49,19,mode:DIO, clock div:1
+B,49,22,load:0x3fff0030,len:4876
+B,49,24,ho 0 tail 12 room 4
+B,49,26,load:0x40078000,len:16532
+B,49,28,load:0x40080400,len:3500
+B,49,30,entry 0x400805b4
+B,49,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,49,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,49,386,START,FlashGate,5.1
+B,49,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,49,397,N,nvs,ctr,76667,fix,12648430
+B,49,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,49,533,N,sector,205,bytes_not_blank,0,ones,32768,blank_pages,16
+B,49,599,N,map,0:1,205:0,206:1
+B,49,605,N,area,damaged,1,from,205,to,205,blank,1,not_repaired,0,ms,253
+B,49,605,READY
+C,49,51,RUN,hards 40 0,uptime_ms,274,version,4.7
+C,49,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,49,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,49,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,49,72,GO
+D,49,SUSP,139,38,0,0,sr2,130
+R,49,39.1,112
+B,50,5,ets Jul 29 2019 12:21:46
+B,50,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,50,11,configsip: 0, SPIWP:0xee
+B,50,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,50,19,mode:DIO, clock div:1
+B,50,22,load:0x3fff0030,len:4876
+B,50,23,ho 0 tail 12 room 4
+B,50,26,load:0x40078000,len:16532
+B,50,28,load:0x40080400,len:3500
+B,50,29,entry 0x400805b4
+B,50,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,50,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,50,386,START,FlashGate,5.1
+B,50,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,50,397,N,nvs,ctr,76667,fix,12648430
+B,50,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,50,492,N,sector,139,bytes_not_blank,0,ones,32768,blank_pages,16
+B,50,602,N,map,0:1,139:0,140:1
+B,50,607,N,area,damaged,1,from,139,to,139,blank,1,not_repaired,0,ms,256
+B,50,608,READY
+C,50,51,RUN,hards 40 0,uptime_ms,277,version,4.7
+C,50,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,50,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,50,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,50,72,GO
+D,50,SUSP,34,13,0,0,sr2,130
+R,50,53.1,126
+B,51,5,ets Jul 29 2019 12:21:46
+B,51,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,51,11,configsip: 0, SPIWP:0xee
+B,51,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,51,20,mode:DIO, clock div:1
+B,51,22,load:0x3fff0030,len:4876
+B,51,24,ho 0 tail 12 room 4
+B,51,26,load:0x40078000,len:16532
+B,51,28,load:0x40080400,len:3500
+B,51,30,entry 0x400805b4
+B,51,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,51,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,51,386,START,FlashGate,5.1
+B,51,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,51,397,N,nvs,ctr,76667,fix,12648430
+B,51,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,51,427,N,sector,34,bytes_not_blank,4096,ones,18,blank_pages,0
+B,51,602,N,map,0:1,34:0,35:1
+B,51,607,N,area,damaged,1,from,34,to,34,blank,0,not_repaired,0,ms,256
+B,51,608,READY
+C,51,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,51,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,51,55,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,51,56,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,51,71,GO
+D,51,SUSP,184,24,0,0,sr2,130
+R,51,28.0,99
+B,52,4,ets Jul 29 2019 12:21:46
+B,52,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,52,11,configsip: 0, SPIWP:0xee
+B,52,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,52,19,mode:DIO, clock div:1
+B,52,22,load:0x3fff0030,len:4876
+B,52,23,ho 0 tail 12 room 4
+B,52,26,load:0x40078000,len:16532
+B,52,28,load:0x40080400,len:3500
+B,52,30,entry 0x400805b4
+B,52,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,52,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,52,386,START,FlashGate,5.1
+B,52,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,52,397,N,nvs,ctr,76667,fix,12648430
+B,52,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,52,520,N,sector,184,bytes_not_blank,186,ones,32573,blank_pages,0
+B,52,601,N,map,0:1,184:0,185:1
+B,52,606,N,area,damaged,1,from,184,to,184,blank,0,not_repaired,0,ms,254
+B,52,606,READY
+C,52,51,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,52,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,52,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,52,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,52,72,GO
+D,52,SUSP,174,15,0,0,sr2,130
+R,52,56.9,130
+B,53,4,ets Jul 29 2019 12:21:46
+B,53,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,53,11,configsip: 0, SPIWP:0xee
+B,53,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,53,20,mode:DIO, clock div:1
+B,53,22,load:0x3fff0030,len:4876
+B,53,24,ho 0 tail 12 room 4
+B,53,26,load:0x40078000,len:16532
+B,53,28,load:0x40080400,len:3500
+B,53,30,entry 0x400805b4
+B,53,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,53,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,53,386,START,FlashGate,5.1
+B,53,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,53,397,N,nvs,ctr,76667,fix,12648430
+B,53,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,53,514,N,sector,174,bytes_not_blank,4096,ones,225,blank_pages,0
+B,53,603,N,map,0:1,174:0,175:1
+B,53,608,N,area,damaged,1,from,174,to,174,blank,0,not_repaired,0,ms,256
+B,53,609,READY
+C,53,51,RUN,hards 40 0,uptime_ms,277,version,4.7
+C,53,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,53,53,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,53,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,53,71,GO
+D,53,SUSP,92,21,0,0,sr2,130
+R,53,55.5,127
+B,54,4,ets Jul 29 2019 12:21:46
+B,54,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,54,11,configsip: 0, SPIWP:0xee
+B,54,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,54,20,mode:DIO, clock div:1
+B,54,22,load:0x3fff0030,len:4876
+B,54,24,ho 0 tail 12 room 4
+B,54,26,load:0x40078000,len:16532
+B,54,28,load:0x40080400,len:3500
+B,54,30,entry 0x400805b4
+B,54,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,54,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,54,386,START,FlashGate,5.1
+B,54,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,54,397,N,nvs,ctr,76667,fix,12648430
+B,54,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,54,463,N,sector,92,bytes_not_blank,2189,ones,29640,blank_pages,0
+B,54,601,N,map,0:1,92:0,93:1
+B,54,607,N,area,damaged,1,from,92,to,92,blank,0,not_repaired,0,ms,255
+B,54,607,READY
+C,54,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,54,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,54,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,54,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,54,72,GO
+D,54,SUSP,94,7,0,0,sr2,130
+R,54,36.4,109
+B,55,4,ets Jul 29 2019 12:21:46
+B,55,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,55,12,configsip: 0, SPIWP:0xee
+B,55,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,55,20,mode:DIO, clock div:1
+B,55,22,load:0x3fff0030,len:4876
+B,55,24,ho 0 tail 12 room 4
+B,55,26,load:0x40078000,len:16532
+B,55,29,load:0x40080400,len:3500
+B,55,30,entry 0x400805b4
+B,55,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,55,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,55,386,START,FlashGate,5.1
+B,55,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,55,397,N,nvs,ctr,76667,fix,12648430
+B,55,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,55,465,N,sector,94,bytes_not_blank,4096,ones,1,blank_pages,0
+B,55,601,N,map,0:1,94:0,95:1
+B,55,607,N,area,damaged,1,from,94,to,94,blank,0,not_repaired,0,ms,255
+B,55,607,READY
+C,55,51,RUN,hards 40 0,uptime_ms,275,version,4.7
+C,55,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,55,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,55,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,55,71,GO
+D,55,SUSP,55,22,0,0,sr2,130
+R,55,34.6,107
+B,56,5,ets Jul 29 2019 12:21:46
+B,56,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,56,11,configsip: 0, SPIWP:0xee
+B,56,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,56,20,mode:DIO, clock div:1
+B,56,22,load:0x3fff0030,len:4876
+B,56,24,ho 0 tail 12 room 4
+B,56,26,load:0x40078000,len:16532
+B,56,28,load:0x40080400,len:3500
+B,56,30,entry 0x400805b4
+B,56,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,56,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,56,386,START,FlashGate,5.1
+B,56,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,56,397,N,nvs,ctr,76667,fix,12648430
+B,56,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,56,440,N,sector,55,bytes_not_blank,507,ones,32176,blank_pages,0
+B,56,599,N,map,0:1,55:0,56:1
+B,56,604,N,area,damaged,1,from,55,to,55,blank,0,not_repaired,0,ms,253
+B,56,605,READY
+C,56,51,RUN,hards 40 0,uptime_ms,273,version,4.7
+C,56,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,56,55,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,56,56,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,56,71,GO
+D,56,SUSP,78,16,0,0,sr2,130
+R,56,38.1,110
+B,57,5,ets Jul 29 2019 12:21:46
+B,57,8,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,57,11,configsip: 0, SPIWP:0xee
+B,57,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,57,19,mode:DIO, clock div:1
+B,57,21,load:0x3fff0030,len:4876
+B,57,23,ho 0 tail 12 room 4
+B,57,26,load:0x40078000,len:16532
+B,57,28,load:0x40080400,len:3500
+B,57,30,entry 0x400805b4
+B,57,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,57,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,57,386,START,FlashGate,5.1
+B,57,394,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,57,396,N,nvs,ctr,76667,fix,12648430
+B,57,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,57,454,N,sector,78,bytes_not_blank,4096,ones,1244,blank_pages,0
+B,57,602,N,map,0:1,78:0,79:1
+B,57,607,N,area,damaged,1,from,78,to,78,blank,0,not_repaired,0,ms,256
+B,57,607,READY
+C,57,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,57,52,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,57,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,57,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,57,73,GO
+D,57,SUSP,243,18,0,0,sr2,130
+R,57,35.4,109
+B,58,4,ets Jul 29 2019 12:21:46
+B,58,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,58,12,configsip: 0, SPIWP:0xee
+B,58,17,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,58,19,mode:DIO, clock div:1
+B,58,21,load:0x3fff0030,len:4876
+B,58,23,ho 0 tail 12 room 4
+B,58,25,load:0x40078000,len:16532
+B,58,28,load:0x40080400,len:3500
+B,58,29,entry 0x400805b4
+B,58,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,58,356,E (344) esp_core_dump_flash: No core dump partition found!
+B,58,387,START,FlashGate,5.1
+B,58,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,58,397,N,nvs,ctr,76667,fix,12648430
+B,58,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,58,557,N,sector,243,bytes_not_blank,4084,ones,11021,blank_pages,0
+B,58,598,N,map,0:1,243:0,244:1
+B,58,604,N,area,damaged,1,from,243,to,243,blank,0,not_repaired,0,ms,252
+B,58,604,READY
+C,58,51,RUN,hards 40 0,uptime_ms,272,version,4.7
+C,58,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,58,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.9
+C,58,54,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,58,72,GO
+D,58,SUSP,11,3,0,0,sr2,130
+R,58,59.8,132
+B,59,4,ets Jul 29 2019 12:21:46
+B,59,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,59,11,configsip: 0, SPIWP:0xee
+B,59,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,59,20,mode:DIO, clock div:1
+B,59,22,load:0x3fff0030,len:4876
+B,59,24,ho 0 tail 12 room 4
+B,59,26,load:0x40078000,len:16532
+B,59,28,load:0x40080400,len:3500
+B,59,30,entry 0x400805b4
+B,59,351,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,59,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,59,386,START,FlashGate,5.1
+B,59,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,59,397,N,nvs,ctr,76667,fix,12648430
+B,59,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,59,413,N,sector,11,bytes_not_blank,4091,ones,6900,blank_pages,0
+B,59,601,N,map,0:1,11:0,12:1
+B,59,607,N,area,damaged,1,from,11,to,11,blank,0,not_repaired,0,ms,255
+B,59,607,READY
+C,59,51,RUN,hards 40 0,uptime_ms,276,version,4.7
+C,59,53,META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,59,54,META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,134876,temp,38.3
+C,59,55,META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+C,59,73,GO
+D,59,SUSP,117,7,0,0,sr2,130
+R,59,35.5,109
+B,60,4,ets Jul 29 2019 12:21:46
+B,60,9,rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+B,60,11,configsip: 0, SPIWP:0xee
+B,60,18,clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+B,60,20,mode:DIO, clock div:1
+B,60,22,load:0x3fff0030,len:4876
+B,60,24,ho 0 tail 12 room 4
+B,60,26,load:0x40078000,len:16532
+B,60,28,load:0x40080400,len:3500
+B,60,30,entry 0x400805b4
+B,60,352,E (344) esp_core_f^[}���͡� No core dump partition found!
+B,60,357,E (344) esp_core_dump_flash: No core dump partition found!
+B,60,386,START,FlashGate,5.1
+B,60,395,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,60,397,N,nvs,ctr,76667,fix,12648430
+B,60,404,N,file,bytes,21248,records,83,first,160,last,242,bad,0
+B,60,479,N,sector,117,bytes_not_blank,4096,ones,1,blank_pages,0
+B,60,601,N,map,0:1,117:0,118:1
+B,60,607,N,area,damaged,1,from,117,to,117,blank,0,not_repaired,0,ms,255
+B,60,607,READY
+TOTAL,60,0

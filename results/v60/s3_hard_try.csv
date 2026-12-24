@@ -1,0 +1,178 @@
+HEAD,B,reset number,ms since the reset,text
+HEAD,C,reset number,ms since the command,text
+HEAD,D,reset number,last lines before the reset
+HEAD,R,reset number,wait_ms,ms since the command
+B,0,7,ESP-ROM:esp32s3-20210327
+B,0,15,Build:Mar 27 2021
+B,0,21,rst:0x1 (POWERON),boot:0x29 (SPI_FAST_FLASH_BOOT)
+B,0,21,SPIWP:0xee
+B,0,21,mode:DIO, clock div:1
+B,0,26,load:0x3fce2820,len:0x10cc
+B,0,26,load:0x403c8700,len:0xc2c
+B,0,27,load:0x403cb700,len:0x30b0
+B,0,27,entry 0x403c88b8
+B,0,230,E (220) esp_core_dump_flash: No core dump partition found!
+B,0,235,E (220) esp_core_dump_flash: No core dump partition found!
+B,0,263,START,FlashGate,5.0
+B,0,274,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,47
+B,0,279,N,nvs,ctr,80826,fix,12648430
+B,0,280,N,file,bytes,0,records,0,first,0,last,0,bad,0
+B,0,9553,N,area,damaged,241,from,15,to,255,blank,0,not_repaired,0,ms,9323
+B,0,9553,READY
+C,0,51,RUN,hard 3 0,uptime_ms,9343,version,4.7
+C,0,53,META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,0,55,META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,167628,temp,25.7
+C,0,56,META,limits,100,100,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,0
+C,0,142,GO
+D,0,V,80827,1,1
+D,0,V,80828,2,1
+D,0,V,80829,3,1
+R,0,381.3,524
+B,1,7,ESP-ROM:esp32s3-20210327
+B,1,15,Build:Mar 27 2021
+B,1,20,rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+B,1,20,SPIWP:0xee
+B,1,20,mode:DIO, clock div:1
+B,1,26,load:0x3fce2820,len:0x10cc
+B,1,26,load:0x403c8700,len:0xc2c
+B,1,26,load:0x403cb700,len:0x30b0
+B,1,27,entry 0x403c88b8
+B,1,230,E (220) esp_core_dump_flash: No core dump partition found!
+B,1,235,E (220) esp_core_dump_flash: No core dump partition found!
+B,1,263,START,FlashGate,5.0
+B,1,277,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,48
+B,1,281,N,nvs,ctr,80829,fix,12648430
+B,1,282,N,file,bytes,768,records,3,first,1,last,3,bad,0
+B,1,417,N,area,damaged,0,from,0,to,0,blank,0,not_repaired,0,ms,188
+B,1,417,READY
+C,1,51,RUN,hard 3 0,uptime_ms,208,version,4.7
+C,1,52,META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,1,54,META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,167304,temp,25.7
+C,1,81,META,limits,100,100,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,0
+C,1,212,GO
+D,1,V,80830,4,1
+D,1,V,80831,5,1
+D,1,V,80832,6,1
+R,1,450.2,663
+B,2,7,ESP-ROM:esp32s3-20210327
+B,2,15,Build:Mar 27 2021
+B,2,20,rst:0x1 (POWERON),boot:0x29 (SPI_FAST_FLASH_BOOT)
+B,2,21,SPIWP:0xee
+B,2,21,mode:DIO, clock div:1
+B,2,26,load:0x3fce2820,len:0x10cc
+B,2,26,load:0x403c8700,len:0xc2c
+B,2,26,load:0x403cb700,len:0x30b0
+B,2,27,entry 0x403c88b8
+B,2,230,E (220) esp_core_dump_flash: No core dump partition found!
+B,2,234,E (220) esp_core_dump_flash: No core dump partition found!
+B,2,263,START,FlashGate,5.0
+B,2,273,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,44
+B,2,278,N,nvs,ctr,80832,fix,12648430
+B,2,278,N,file,bytes,1536,records,6,first,1,last,6,bad,0
+B,2,417,N,area,damaged,1,from,137,to,137,blank,1,not_repaired,0,ms,188
+B,2,417,READY
+C,2,51,RUN,hard 3 0,uptime_ms,208,version,4.7
+C,2,52,META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,2,53,META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,167304,temp,24.7
+C,2,53,META,limits,100,100,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,0
+C,2,139,GO
+D,2,V,80834,8,1
+D,2,V,80835,9,1
+D,2,V,80836,10,1
+R,2,481.2,621
+B,3,7,ESP-ROM:esp32s3-20210327
+B,3,15,Build:Mar 27 2021
+B,3,21,rst:0x1 (POWERON),boot:0x9 (SPI_FAST_FLASH_BOOT)
+B,3,21,SPIWP:0xee
+B,3,21,mode:DIO, clock div:1
+B,3,26,load:0x3fce2820,len:0x10cc
+B,3,27,load:0x403c8700,len:0xc2c
+B,3,27,load:0x403cb700,len:0x30b0
+B,3,28,entry 0x403c88b8
+B,3,230,E (220) esp_core_dump_flash: No core dump partition found!
+B,3,234,E (220) esp_core_dump_flash: No core dump partition found!
+B,3,263,START,FlashGate,5.0
+B,3,274,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,45
+B,3,278,N,nvs,ctr,80836,fix,12648430
+B,3,279,N,file,bytes,2560,records,10,first,1,last,10,bad,0
+B,3,411,N,area,damaged,0,from,0,to,0,blank,0,not_repaired,0,ms,183
+B,3,412,READY
+C,3,50,RUN,hard 3 0,uptime_ms,202,version,4.7
+C,3,51,META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,3,52,META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,167304,temp,24.7
+C,3,53,META,limits,100,100,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,0
+C,3,141,GO
+D,3,V,80839,13,1
+D,3,V,80840,14,1
+D,3,V,80841,15,1
+R,3,566.6,708
+B,4,7,ESP-ROM:esp32s3-20210327
+B,4,15,Build:Mar 27 2021
+B,4,21,rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+B,4,21,SPIWP:0xee
+B,4,21,mode:DIO, clock div:1
+B,4,26,load:0x3fce2820,len:0x10cc
+B,4,27,load:0x403c8700,len:0xc2c
+B,4,27,load:0x403cb700,len:0x30b0
+B,4,27,entry 0x403c88b8
+B,4,230,E (220) esp_core_dump_flash: No core dump partition found!
+B,4,235,E (220) esp_core_dump_flash: No core dump partition found!
+B,4,263,START,FlashGate,5.0
+B,4,276,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,4,279,N,nvs,ctr,80841,fix,12648430
+B,4,280,N,file,bytes,3840,records,15,first,1,last,15,bad,0
+B,4,459,N,area,damaged,1,from,252,to,252,blank,1,not_repaired,0,ms,231
+B,4,460,READY
+C,4,51,RUN,hard 3 0,uptime_ms,250,version,4.7
+C,4,52,META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,4,53,META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,167304,temp,25.7
+C,4,54,META,limits,100,100,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,0
+C,4,142,GO
+D,4,V,80843,17,1
+D,4,V,80844,18,1
+D,4,V,80845,19,1
+R,4,449.1,592
+B,5,7,ESP-ROM:esp32s3-20210327
+B,5,15,Build:Mar 27 2021
+B,5,21,rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+B,5,21,SPIWP:0xee
+B,5,21,mode:DIO, clock div:1
+B,5,26,load:0x3fce2820,len:0x10cc
+B,5,27,load:0x403c8700,len:0xc2c
+B,5,27,load:0x403cb700,len:0x30b0
+B,5,28,entry 0x403c88b8
+B,5,231,E (220) esp_core_dump_flash: No core dump partition found!
+B,5,235,E (220) esp_core_dump_flash: No core dump partition found!
+B,5,263,START,FlashGate,5.0
+B,5,276,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,46
+B,5,280,N,nvs,ctr,80845,fix,12648430
+B,5,281,N,file,bytes,4864,records,19,first,1,last,19,bad,0
+B,5,417,N,area,damaged,0,from,0,to,0,blank,0,not_repaired,0,ms,187
+B,5,417,READY
+C,5,50,RUN,hard 3 0,uptime_ms,207,version,4.7
+C,5,51,META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+C,5,51,META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,167304,temp,25.7
+C,5,52,META,limits,100,100,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,0
+C,5,143,GO
+D,5,V,80848,22,1
+D,5,V,80849,23,1
+D,5,V,80850,24,1
+R,5,554.9,699
+B,6,7,ESP-ROM:esp32s3-20210327
+B,6,15,Build:Mar 27 2021
+B,6,21,rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+B,6,21,SPIWP:0xee
+B,6,21,mode:DIO, clock div:1
+B,6,26,load:0x3fce2820,len:0x10cc
+B,6,26,load:0x403c8700,len:0xc2c
+B,6,26,load:0x403cb700,len:0x30b0
+B,6,27,entry 0x403c88b8
+B,6,230,E (220) esp_core_dump_flash: No core dump partition found!
+B,6,235,E (220) esp_core_dump_flash: No core dump partition found!
+B,6,263,START,FlashGate,5.0
+B,6,276,N,boot,reason,1,sr1,0,sr2,2,resumed,0,ms,47
+B,6,277,N,nvs,ctr,80850,fix,12648430
+B,6,283,N,file,bytes,6144,records,24,first,1,last,24,bad,0
+B,6,418,N,area,damaged,0,from,0,to,0,blank,0,not_repaired,0,ms,190
+B,6,418,READY
+TOTAL,6,0
