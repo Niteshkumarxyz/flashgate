@@ -1,0 +1,649 @@
+﻿place in the paper,what the number says,printed in the paper,from the logs,agrees,log files,key
+Section 4,first version: control jobs missed and run,,"45 of 1,006",,v30/esp32_app_try.csv,V0
+Section 4,"longest start delay after a decision with the hidden pause of the driver, ms",,2.1,,v30/s3_after.csv v30/esp32_after.csv,PAUSE
+Section 4,"second version of the gate, ESP32-S3: jobs missed",596,596,yes,v30/s3_random_a1.csv v30/s3_random_a2.csv v30/s3_random_a3.csv,V1_MISS
+Section 4,"second version of the gate, ESP32-S3: jobs","65,261","65,261",yes,v30/s3_random_a1.csv v30/s3_random_a2.csv v30/s3_random_a3.csv,V1_JOBS
+Section 4,"second version of the gate, ESP32-S3: sets with a missed job",11,11,yes,v30/s3_random_a1.csv v30/s3_random_a2.csv v30/s3_random_a3.csv,V1_SETS
+Section 4,"second version of the gate, ESP32-S3: sets",75,75,yes,v30/s3_random_a1.csv v30/s3_random_a2.csv v30/s3_random_a3.csv,V1_ALL
+Section 4,"second version of the gate, ESP32: jobs missed",,0,,v30/esp32_random_a.csv,V1_E32
+Section 4,"third version of the gate, ESP32-S3: jobs missed",2,2,yes,v40/s3_random_a1.csv v40/s3_random_a2.csv v40/s3_random_a3.csv,V2_MISS
+Section 4,"third version of the gate, ESP32-S3: jobs","65,237","65,237",yes,v40/s3_random_a1.csv v40/s3_random_a2.csv v40/s3_random_a3.csv,V2_JOBS
+Table 2,"chip revision, ESP32-S3",0.2,0.2,yes,the META lines of all logs of the ESP32-S3,S3_REV
+Table 2,"JEDEC id of the flash chip, ESP32-S3",,0x684018,,the META lines of all logs of the ESP32-S3,S3_ID
+Table 2,"longest execution time of the control job without flash work, µs, ESP32-S3",31,31,yes,the C lines of all logs of the ESP32-S3,S3_C_PEND
+Table 2,"longest execution time of the classifier without flash work, µs, ESP32-S3",692,692,yes,the C lines of all logs of the ESP32-S3,S3_C_MLP
+Table 2,"longest execution time of the CNN with weights in flash without flash work, µs, ESP32-S3","14,161","14,161",yes,the C lines of all logs of the ESP32-S3,S3_C_CNNF
+Table 2,"longest execution time of the CNN with weights in RAM without flash work, µs, ESP32-S3","13,500","13,500",yes,the C lines of all logs of the ESP32-S3,S3_C_CNNR
+Table 2,"chip revision, ESP32",3.1,3.1,yes,the META lines of all logs of the ESP32,E32_REV
+Table 2,"JEDEC id of the flash chip, ESP32",,0x852016,,the META lines of all logs of the ESP32,E32_ID
+Table 2,"longest execution time of the control job without flash work, µs, ESP32",34,34,yes,the C lines of all logs of the ESP32,E32_C_PEND
+Table 2,"longest execution time of the classifier without flash work, µs, ESP32","1,128","1,128",yes,the C lines of all logs of the ESP32,E32_C_MLP
+Table 2,"longest execution time of the CNN with weights in flash without flash work, µs, ESP32","21,802","21,802",yes,the C lines of all logs of the ESP32,E32_C_CNNF
+Table 2,"longest execution time of the CNN with weights in RAM without flash work, µs, ESP32","20,844","20,844",yes,the C lines of all logs of the ESP32,E32_C_CNNR
+Table 3,"Read 4 KB (600): longest stall per call, median, ms, ESP32-S3",0.35,0.35,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Read 4 KB (600)|ESP32-S3 median
+Table 3,"Read 4 KB (600): longest stall per call, maximum, ms, ESP32-S3",0.36,0.36,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Read 4 KB (600)|ESP32-S3 maximum
+Table 3,"Write 256 B (600): longest stall per call, median, ms, ESP32-S3",0.38,0.38,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Write 256 B (600)|ESP32-S3 median
+Table 3,"Write 256 B (600): longest stall per call, maximum, ms, ESP32-S3",0.39,0.39,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Write 256 B (600)|ESP32-S3 maximum
+Table 3,"Write 4 KB (600): longest stall per call, median, ms, ESP32-S3",5.49,5.49,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Write 4 KB (600)|ESP32-S3 median
+Table 3,"Write 4 KB (600): longest stall per call, maximum, ms, ESP32-S3",5.53,5.53,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Write 4 KB (600)|ESP32-S3 maximum
+Table 3,"Erase 4 KB sector with data (600): longest stall per call, median, ms, ESP32-S3",23.7,23.7,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Erase 4 KB sector with data (600)|ESP32-S3 median
+Table 3,"Erase 4 KB sector with data (600): longest stall per call, maximum, ms, ESP32-S3",33.1,33.1,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Erase 4 KB sector with data (600)|ESP32-S3 maximum
+Table 3,"Erase 4 KB sector, blank (300): longest stall per call, median, ms, ESP32-S3",0.24,0.24,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,"T3|Erase 4 KB sector, blank (300)|ESP32-S3 median"
+Table 3,"Erase 4 KB sector, blank (300): longest stall per call, maximum, ms, ESP32-S3",0.25,0.25,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,"T3|Erase 4 KB sector, blank (300)|ESP32-S3 maximum"
+Table 3,"Erase 64 KB block with data (96): longest stall per call, median, ms, ESP32-S3",138.6,138.6,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Erase 64 KB block with data (96)|ESP32-S3 median
+Table 3,"Erase 64 KB block with data (96): longest stall per call, maximum, ms, ESP32-S3",145.5,145.5,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Erase 64 KB block with data (96)|ESP32-S3 maximum
+Table 3,"Save a 4-byte setting (NVS) (1,200): longest stall per call, median, ms, ESP32-S3",0.12,0.12,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,"T3|Save a 4-byte setting (NVS) (1,200)|ESP32-S3 median"
+Table 3,"Save a 4-byte setting (NVS) (1,200): longest stall per call, maximum, ms, ESP32-S3",24.3,24.3,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,"T3|Save a 4-byte setting (NVS) (1,200)|ESP32-S3 maximum"
+Table 3,"Append 256 B to a file (LittleFS) (600): longest stall per call, median, ms, ESP32-S3",24.9,24.9,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Append 256 B to a file (LittleFS) (600)|ESP32-S3 median
+Table 3,"Append 256 B to a file (LittleFS) (600): longest stall per call, maximum, ms, ESP32-S3",44.1,44.1,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,T3|Append 256 B to a file (LittleFS) (600)|ESP32-S3 maximum
+Section 1,"median stall of a sector erase, ms, ESP32-S3",23.7,23.7,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,S3_ERASE_MED
+Section 6,"erase of a blank sector, ms, ESP32-S3",0.24,0.24,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,S3_BLANK
+Section 6,"sixteen sector erases over one block erase, ESP32-S3",2.7,2.7,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,S3_BLOCK_GAIN
+Section 6,"share of saved settings that erased a page, %, ESP32-S3",0.9,0.9,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv,S3_NVS_LONG
+Table 3,"Read 4 KB (600): longest stall per call, median, ms, ESP32",0.35,0.35,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Read 4 KB (600)|ESP32 median
+Table 3,"Read 4 KB (600): longest stall per call, maximum, ms, ESP32",0.37,0.37,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Read 4 KB (600)|ESP32 maximum
+Table 3,"Write 256 B (600): longest stall per call, median, ms, ESP32",0.66,0.66,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Write 256 B (600)|ESP32 median
+Table 3,"Write 256 B (600): longest stall per call, maximum, ms, ESP32",0.67,0.67,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Write 256 B (600)|ESP32 maximum
+Table 3,"Write 4 KB (600): longest stall per call, median, ms, ESP32",9.88,9.88,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Write 4 KB (600)|ESP32 median
+Table 3,"Write 4 KB (600): longest stall per call, maximum, ms, ESP32",9.92,9.92,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Write 4 KB (600)|ESP32 maximum
+Table 3,"Erase 4 KB sector with data (600): longest stall per call, median, ms, ESP32",25.3,25.3,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Erase 4 KB sector with data (600)|ESP32 median
+Table 3,"Erase 4 KB sector with data (600): longest stall per call, maximum, ms, ESP32",27.9,27.9,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Erase 4 KB sector with data (600)|ESP32 maximum
+Table 3,"Erase 4 KB sector, blank (300): longest stall per call, median, ms, ESP32",14.6,14.6,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,"T3|Erase 4 KB sector, blank (300)|ESP32 median"
+Table 3,"Erase 4 KB sector, blank (300): longest stall per call, maximum, ms, ESP32",15.6,15.6,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,"T3|Erase 4 KB sector, blank (300)|ESP32 maximum"
+Table 3,"Erase 64 KB block with data (96): longest stall per call, median, ms, ESP32",71.2,71.2,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Erase 64 KB block with data (96)|ESP32 median
+Table 3,"Erase 64 KB block with data (96): longest stall per call, maximum, ms, ESP32",89.3,89.3,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Erase 64 KB block with data (96)|ESP32 maximum
+Table 3,"Save a 4-byte setting (NVS) (1,200): longest stall per call, median, ms, ESP32",0.15,0.15,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,"T3|Save a 4-byte setting (NVS) (1,200)|ESP32 median"
+Table 3,"Save a 4-byte setting (NVS) (1,200): longest stall per call, maximum, ms, ESP32",26.1,26.1,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,"T3|Save a 4-byte setting (NVS) (1,200)|ESP32 maximum"
+Table 3,"Append 256 B to a file (LittleFS) (600): longest stall per call, median, ms, ESP32",24.0,24.0,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Append 256 B to a file (LittleFS) (600)|ESP32 median
+Table 3,"Append 256 B to a file (LittleFS) (600): longest stall per call, maximum, ms, ESP32",29.0,29.0,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,T3|Append 256 B to a file (LittleFS) (600)|ESP32 maximum
+Section 1,"median stall of a sector erase, ms, ESP32",25.3,25.3,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,E32_ERASE_MED
+Section 6,"erase of a blank sector, ms, ESP32",14.6,14.6,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,E32_BLANK
+Section 6,"sixteen sector erases over one block erase, ESP32",5.7,5.7,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,E32_BLOCK_GAIN
+Section 6,"share of saved settings that erased a page, %, ESP32",0.7,0.7,yes,v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,E32_NVS_LONG
+Section 6,"share of appends to a file that erased a sector, %",99,99,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,LFS_LONG
+Section 6,"longest read minus the median, µs",12,12,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,RD_SPREAD
+Section 6,"longest write of a page or more above the median, %",4.3,4.3,yes,v30/s3_single.csv v30/s3_single_r2.csv v30/s3_single_r3.csv v30/esp32_single.csv v30/esp32_single_r2.csv v30/esp32_single_r3.csv,WR_SPREAD
+Section 6,"erase time lost per slice of at least 200 µs, µs, rounded to tens, ESP32-S3",70,70,yes,v30/s3_slices.csv v30/s3_slices_r2.csv v30/s3_short.csv,S3_LOSS
+Section 6,"extra working time of a 4 KB erase in slices of 300 µs, %, ESP32-S3",24,24,yes,v30/s3_slices.csv v30/s3_slices_r2.csv v30/s3_short.csv,S3_EXTRA300
+Section 6,"extra working time of a 64 KB erase in slices of 300 µs, %, ESP32-S3",43,43,yes,v50/s3_bslices.csv,S3_BEXTRA300
+Section 6,"time until a suspend command takes effect, median, µs, ESP32-S3",28,28,yes,v30/s3_slices.csv v30/s3_slices_r2.csv v30/s3_short.csv,S3_SUS
+Section 6,"the same, longest, µs, ESP32-S3",34,34,yes,v30/s3_slices.csv v30/s3_slices_r2.csv v30/s3_short.csv,S3_SUSMAX
+Section 6,"slices after which an erase had not finished, and their length in µs, ESP32-S3",,1500 at 30,,v30/s3_short.csv,S3_UNFIN
+Section 6,"erase time lost per slice of at least 200 µs, µs, rounded to tens, ESP32",50,50,yes,v30/esp32_slices.csv v30/esp32_slices_r2.csv v30/esp32_short.csv,E32_LOSS
+Section 6,"extra working time of a 4 KB erase in slices of 300 µs, %, ESP32",17,17,yes,v30/esp32_slices.csv v30/esp32_slices_r2.csv v30/esp32_short.csv,E32_EXTRA300
+Section 6,"extra working time of a 64 KB erase in slices of 300 µs, %, ESP32",21,21,yes,v50/esp32_bslices.csv,E32_BEXTRA300
+Section 6,"time until a suspend command takes effect, median, µs, ESP32",32,32,yes,v30/esp32_slices.csv v30/esp32_slices_r2.csv v30/esp32_short.csv,E32_SUS
+Section 6,"the same, longest, µs, ESP32",38,38,yes,v30/esp32_slices.csv v30/esp32_slices_r2.csv v30/esp32_short.csv,E32_SUSMAX
+Section 6,"slices after which an erase had not finished, and their length in µs, ESP32",,1500 at 30 1500 at 50,,v30/esp32_short.csv,E32_UNFIN
+Section 6,sliced erases that left a blank area (all of them),"1,532","1,532",yes,v30/*_slices*.csv v30/*_short.csv v50/*_bslices.csv,N_SLICED
+Section 6,sliced erases with unchanged neighbours (all that were compared),"1,260","1,260",yes,v30/*_slices*.csv v30/*_short.csv v50/*_bslices.csv,N_NEIGH
+Section 6,"longest wait of a read during an erase in one piece, median, ms, ESP32-S3",23.8,23.8,yes,v30/s3_miss.csv,S3_WAIT
+Section 6,"the same with slices of 300 µs, ms, ESP32-S3",0.39,0.39,yes,v30/s3_miss.csv,S3_WAITS
+Section 6,"longest wait of a read during an erase in one piece, median, ms, ESP32",25.6,25.6,yes,v50/esp32_miss.csv,E32_WAIT
+Section 6,"the same with slices of 300 µs, ms, ESP32",0.40,0.40,yes,v50/esp32_miss.csv,E32_WAITS
+Section 6,"earliest start of a job before its release, µs, ESP32-S3",494,494,yes,v40/s3_early.csv,S3_EARLY
+Section 6,"earliest start of a job before its release, µs, ESP32",144,144,yes,v40/esp32_early.csv,E32_EARLY
+Section 6,stalls per series without the interrupt to core 1,"10,000","10,000",yes,v50/s3_late10k.csv,LATE_N
+Section 6,"jobs that started late without the interrupt, ESP32-S3",,1,,v50/s3_late10k.csv,S3_LATE0
+Section 6,"jobs that started late without the interrupt, ESP32",,0,,v50/esp32_late10k.csv,E32_LATE0
+Section 6,"start of this job after the end of the stall, µs",511,511,yes,v50/s3_late10k.csv,LATE0_MAX
+Section 6,"latest start with the interrupt, both boards, µs",49,49,yes,v50/s3_late10k.csv v50/esp32_late10k.csv,LATE1_MAX
+Section 6,a shorter run with the same stalls hit the same job,,yes,,v50/s3_late.csv v50/s3_late10k.csv,LATE_SAME
+Section 6,restarts by software during a suspended 4 KB erase,120,120,yes,v30/s3_crash.csv v50/esp32_crash.csv,N_CRASH4
+Section 6,the same with 64 KB erases,80,80,yes,v50/s3_crashb.csv v50/esp32_crashb.csv,N_CRASH64
+Section 6,areas blank and neighbours unchanged after these restarts,,200,,v30/s3_crash.csv v50/esp32_crash.csv v50/s3_crashb.csv v50/esp32_crashb.csv,CRASH_OK
+Section 6,ESP32: restarts after which the suspend bit was still set,100,100,yes,v50/esp32_crash.csv v50/esp32_crashb.csv,N_CRASHE
+Section 6,ESP32-S3: restarts after which the suspend bit was still set,,0,,v30/s3_crash.csv v50/s3_crashb.csv,N_CRASHS
+Section 6,resets by the reset line during a suspended erase,200,200,yes,v60/s3_sus4.csv v60/s3_sus64.csv v60/esp32_sus4.csv v60/esp32_sus64.csv,HS_N
+Section 6,suspend bit set after them,,0,,v60/s3_sus4.csv v60/s3_sus64.csv v60/esp32_sus4.csv v60/esp32_sus64.csv,HS_BIT
+Section 6,area not completely blank after them,122,122,yes,v60/s3_sus4.csv v60/s3_sus64.csv v60/esp32_sus4.csv v60/esp32_sus64.csv,HS_PART
+Section 6,resets at random moments with FlashGate,"1,800","1,800",yes,v60/s3_hard_a.csv v60/s3_hard_mix.csv v60/s3_hard_blk.csv v60/esp32_hard_a.csv v60/esp32_hard_mix.csv v60/esp32_hard_blk.csv,HR_ALL
+Section 6,the board started and the file system could be opened,,"1,800",,v60/s3_hard_a.csv v60/s3_hard_mix.csv v60/s3_hard_blk.csv v60/esp32_hard_a.csv v60/esp32_hard_mix.csv v60/esp32_hard_blk.csv,HR_START
+Section 6,resets with damage outside the sector or block in work,,0,,v60/s3_hard_a.csv v60/s3_hard_mix.csv v60/s3_hard_blk.csv v60/esp32_hard_a.csv v60/esp32_hard_mix.csv v60/esp32_hard_blk.csv,HR_OUT
+Section 6,resets with a confirmation among the last lines,720,720,yes,v60/s3_hard_a.csv v60/s3_hard_mix.csv v60/s3_hard_blk.csv v60/esp32_hard_a.csv v60/esp32_hard_mix.csv v60/esp32_hard_blk.csv,HR_V
+Section 6,confirmed settings or records missing after them,,0,,v60/s3_hard_a.csv v60/s3_hard_mix.csv v60/s3_hard_blk.csv v60/esp32_hard_a.csv v60/esp32_hard_mix.csv v60/esp32_hard_blk.csv,HR_LOST
+Section 6,resets with the unchanged driver,600,600,yes,v60/s3_hard_native.csv v60/esp32_hard_native.csv,HR_NAT
+Section 6,confirmed settings or records missing after them,,0,,v60/s3_hard_native.csv v60/esp32_hard_native.csv,HR_NLOST
+Section 6,"slack test with one task, µs, ESP32-S3",1.9,1.9,yes,v30/s3_cost.csv,S3_SLACK1
+Section 6,"slack test with six tasks, µs, ESP32-S3",7.5,7.5,yes,v30/s3_cost.csv,S3_SLACK6
+Section 6,"slack test with one task, µs, ESP32",1.7,1.7,yes,v30/esp32_cost.csv,E32_SLACK1
+Section 6,"slack test with six tasks, µs, ESP32",8.2,8.2,yes,v30/esp32_cost.csv,E32_SLACK6
+Section 6,"call at the end of a job, µs",,0.2,,v30/s3_cost.csv v30/esp32_cost.csv,JOBDONE
+Section 6,"complete pass through the gate, shortest, µs",19,19,yes,v30/s3_cost.csv v30/esp32_cost.csv,GATE_MIN
+Section 6,"complete pass through the gate, longest, µs",27,27,yes,v30/s3_cost.csv v30/esp32_cost.csv,GATE_MAX
+Section 6,"sectors erased in one piece: median erase time in the first 100 cycles, ms, ESP32-S3",24.8,24.8,yes,v50/s3_wear2.csv,W_S3_N0
+Section 6,"sectors erased in one piece: median erase time in the last 500 cycles, ms, ESP32-S3",37.8,37.8,yes,v50/s3_wear2.csv,W_S3_N1
+Section 6,"sectors erased in one piece: growth, %, ESP32-S3",52,52,yes,v50/s3_wear2.csv,W_S3_NP
+Section 6,"sectors erased in slices: median erase time in the first 100 cycles, ms, ESP32-S3",29.2,29.2,yes,v50/s3_wear2.csv,W_S3_C0
+Section 6,"sectors erased in slices: median erase time in the last 500 cycles, ms, ESP32-S3",48.9,48.9,yes,v50/s3_wear2.csv,W_S3_C1
+Section 6,"sectors erased in slices: growth, %, ESP32-S3",67,67,yes,v50/s3_wear2.csv,W_S3_CP
+Section 6,"sectors erased in one piece: median erase time in the first 100 cycles, ms, ESP32",22.6,22.6,yes,v50/esp32_wear2.csv,W_E32_N0
+Section 6,"sectors erased in one piece: median erase time in the last 500 cycles, ms, ESP32",26.9,26.9,yes,v50/esp32_wear2.csv,W_E32_N1
+Section 6,"sectors erased in one piece: growth, %, ESP32",19,19,yes,v50/esp32_wear2.csv,W_E32_NP
+Section 6,"sectors erased in slices: median erase time in the first 100 cycles, ms, ESP32",29.4,29.4,yes,v50/esp32_wear2.csv,W_E32_C0
+Section 6,"sectors erased in slices: median erase time in the last 500 cycles, ms, ESP32",35.3,35.3,yes,v50/esp32_wear2.csv,W_E32_C1
+Section 6,"sectors erased in slices: growth, %, ESP32",20,20,yes,v50/esp32_wear2.csv,W_E32_CP
+Section 6,erase cycles per sector,"3,000","3,000",yes,v50/s3_wear2.csv v50/esp32_wear2.csv,WEAR_N
+Table 4,"Native, load settings: control jobs missed, %, ESP32-S3",0.1,0.1,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Native|S3 settings
+Table 4,"Native, load log: control jobs missed, %, ESP32-S3",31.7,31.7,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Native|S3 log
+Table 4,"Native, load update: control jobs missed, %, ESP32-S3",74.8,74.8,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Native|S3 update
+Table 4,"Native, load block upd.: control jobs missed, %, ESP32-S3",71.5,71.5,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Native|S3 block upd.
+Table 4,"Native, load mix: control jobs missed, %, ESP32-S3",68.4,68.4,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Native|S3 mix
+Table 5,"Native, load update: update speed, KB/s, ESP32-S3",105,105,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Native|S3 update
+Table 5,"Native, load block upd.: update speed, KB/s, ESP32-S3",252,252,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Native|S3 block upd.
+Table 5,"Native, load mix: update speed, KB/s, ESP32-S3",59,59,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Native|S3 mix
+Table 5,"Native: longest response time of a control job during the update, ms, ESP32-S3",43,43,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Native|S3 response
+Table 4,"Native, load settings: control jobs missed, %, ESP32",0.2,0.2,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Native|ESP32 settings
+Table 4,"Native, load log: control jobs missed, %, ESP32",23.5,23.5,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Native|ESP32 log
+Table 4,"Native, load update: control jobs missed, %, ESP32",82.9,82.9,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Native|ESP32 update
+Table 4,"Native, load block upd.: control jobs missed, %, ESP32",77.7,77.7,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Native|ESP32 block upd.
+Table 4,"Native, load mix: control jobs missed, %, ESP32",65.9,65.9,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Native|ESP32 mix
+Table 5,"Native, load update: update speed, KB/s, ESP32",100,100,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Native|ESP32 update
+Table 5,"Native, load block upd.: update speed, KB/s, ESP32",256,256,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Native|ESP32 block upd.
+Table 5,"Native, load mix: update speed, KB/s, ESP32",59,59,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Native|ESP32 mix
+Table 5,"Native: longest response time of a control job during the update, ms, ESP32",43,43,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Native|ESP32 response
+Table 4,"Idle, load settings: control jobs missed, %, ESP32-S3",0.2,0.2,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Idle|S3 settings
+Table 4,"Idle, load log: control jobs missed, %, ESP32-S3",32.2,32.2,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Idle|S3 log
+Table 4,"Idle, load update: control jobs missed, %, ESP32-S3",57.8,57.8,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Idle|S3 update
+Table 4,"Idle, load block upd.: control jobs missed, %, ESP32-S3",50.6,50.6,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Idle|S3 block upd.
+Table 4,"Idle, load mix: control jobs missed, %, ESP32-S3",55.9,55.9,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Idle|S3 mix
+Table 5,"Idle, load update: update speed, KB/s, ESP32-S3",89,89,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Idle|S3 update
+Table 5,"Idle, load block upd.: update speed, KB/s, ESP32-S3",219,219,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Idle|S3 block upd.
+Table 5,"Idle, load mix: update speed, KB/s, ESP32-S3",41,41,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Idle|S3 mix
+Table 5,"Idle: longest response time of a control job during the update, ms, ESP32-S3",36,36,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Idle|S3 response
+Table 4,"Idle, load settings: control jobs missed, %, ESP32",0.1,0.1,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Idle|ESP32 settings
+Table 4,"Idle, load log: control jobs missed, %, ESP32",23.1,23.1,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Idle|ESP32 log
+Table 4,"Idle, load update: control jobs missed, %, ESP32",53.4,53.4,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Idle|ESP32 update
+Table 4,"Idle, load block upd.: control jobs missed, %, ESP32",46.0,46.0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Idle|ESP32 block upd.
+Table 4,"Idle, load mix: control jobs missed, %, ESP32",46.3,46.3,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Idle|ESP32 mix
+Table 5,"Idle, load update: update speed, KB/s, ESP32",74,74,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Idle|ESP32 update
+Table 5,"Idle, load block upd.: update speed, KB/s, ESP32",189,189,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Idle|ESP32 block upd.
+Table 5,"Idle, load mix: update speed, KB/s, ESP32",37,37,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Idle|ESP32 mix
+Table 5,"Idle: longest response time of a control job during the update, ms, ESP32",33,33,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Idle|ESP32 response
+Table 4,"Whole, load settings: control jobs missed, %, ESP32-S3",–,–,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Whole|S3 settings
+Table 4,"Whole, load log: control jobs missed, %, ESP32-S3",–,–,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Whole|S3 log
+Table 4,"Whole, load update: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Whole|S3 update
+Table 4,"Whole, load block upd.: control jobs missed, %, ESP32-S3",–,–,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Whole|S3 block upd.
+Table 4,"Whole, load mix: control jobs missed, %, ESP32-S3",–,–,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Whole|S3 mix
+Table 5,"Whole, load update: update speed, KB/s, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Whole|S3 update
+Table 5,"Whole, load block upd.: update speed, KB/s, ESP32-S3",–,–,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Whole|S3 block upd.
+Table 5,"Whole, load mix: update speed, KB/s, ESP32-S3",–,–,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Whole|S3 mix
+Table 5,"Whole: longest response time of a control job during the update, ms, ESP32-S3",0.04,0.04,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Whole|S3 response
+Table 4,"Whole, load settings: control jobs missed, %, ESP32",–,–,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Whole|ESP32 settings
+Table 4,"Whole, load log: control jobs missed, %, ESP32",–,–,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Whole|ESP32 log
+Table 4,"Whole, load update: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Whole|ESP32 update
+Table 4,"Whole, load block upd.: control jobs missed, %, ESP32",–,–,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Whole|ESP32 block upd.
+Table 4,"Whole, load mix: control jobs missed, %, ESP32",–,–,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Whole|ESP32 mix
+Table 5,"Whole, load update: update speed, KB/s, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Whole|ESP32 update
+Table 5,"Whole, load block upd.: update speed, KB/s, ESP32",–,–,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Whole|ESP32 block upd.
+Table 5,"Whole, load mix: update speed, KB/s, ESP32",–,–,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Whole|ESP32 mix
+Table 5,"Whole: longest response time of a control job during the update, ms, ESP32",0.06,0.06,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Whole|ESP32 response
+Table 4,"Fixed, load settings: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Fixed|S3 settings
+Table 4,"Fixed, load log: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Fixed|S3 log
+Table 4,"Fixed, load update: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Fixed|S3 update
+Table 4,"Fixed, load block upd.: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Fixed|S3 block upd.
+Table 4,"Fixed, load mix: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Fixed|S3 mix
+Table 5,"Fixed, load update: update speed, KB/s, ESP32-S3",51,51,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Fixed|S3 update
+Table 5,"Fixed, load block upd.: update speed, KB/s, ESP32-S3",134,134,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Fixed|S3 block upd.
+Table 5,"Fixed, load mix: update speed, KB/s, ESP32-S3",21,21,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Fixed|S3 mix
+Table 5,"Fixed: longest response time of a control job during the update, ms, ESP32-S3",0.56,0.56,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Fixed|S3 response
+Table 4,"Fixed, load settings: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Fixed|ESP32 settings
+Table 4,"Fixed, load log: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Fixed|ESP32 log
+Table 4,"Fixed, load update: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Fixed|ESP32 update
+Table 4,"Fixed, load block upd.: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Fixed|ESP32 block upd.
+Table 4,"Fixed, load mix: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Fixed|ESP32 mix
+Table 5,"Fixed, load update: update speed, KB/s, ESP32",51,51,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Fixed|ESP32 update
+Table 5,"Fixed, load block upd.: update speed, KB/s, ESP32",145,145,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Fixed|ESP32 block upd.
+Table 5,"Fixed, load mix: update speed, KB/s, ESP32",21,21,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Fixed|ESP32 mix
+Table 5,"Fixed: longest response time of a control job during the update, ms, ESP32",0.94,0.94,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Fixed|ESP32 response
+Table 4,"Gap, load settings: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Gap|S3 settings
+Table 4,"Gap, load log: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Gap|S3 log
+Table 4,"Gap, load update: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Gap|S3 update
+Table 4,"Gap, load block upd.: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Gap|S3 block upd.
+Table 4,"Gap, load mix: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Gap|S3 mix
+Table 5,"Gap, load update: update speed, KB/s, ESP32-S3",86,86,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Gap|S3 update
+Table 5,"Gap, load block upd.: update speed, KB/s, ESP32-S3",212,212,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Gap|S3 block upd.
+Table 5,"Gap, load mix: update speed, KB/s, ESP32-S3",40,40,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Gap|S3 mix
+Table 5,"Gap: longest response time of a control job during the update, ms, ESP32-S3",0.03,0.03,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Gap|S3 response
+Table 4,"Gap, load settings: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Gap|ESP32 settings
+Table 4,"Gap, load log: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Gap|ESP32 log
+Table 4,"Gap, load update: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Gap|ESP32 update
+Table 4,"Gap, load block upd.: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Gap|ESP32 block upd.
+Table 4,"Gap, load mix: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Gap|ESP32 mix
+Table 5,"Gap, load update: update speed, KB/s, ESP32",70,70,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Gap|ESP32 update
+Table 5,"Gap, load block upd.: update speed, KB/s, ESP32",171,171,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Gap|ESP32 block upd.
+Table 5,"Gap, load mix: update speed, KB/s, ESP32",36,36,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Gap|ESP32 mix
+Table 5,"Gap: longest response time of a control job during the update, ms, ESP32",0.06,0.06,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Gap|ESP32 response
+Table 4,"Server, load settings: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Server|S3 settings
+Table 4,"Server, load log: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Server|S3 log
+Table 4,"Server, load update: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Server|S3 update
+Table 4,"Server, load block upd.: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Server|S3 block upd.
+Table 4,"Server, load mix: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Server|S3 mix
+Table 5,"Server, load update: update speed, KB/s, ESP32-S3",76,76,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Server|S3 update
+Table 5,"Server, load block upd.: update speed, KB/s, ESP32-S3",189,189,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Server|S3 block upd.
+Table 5,"Server, load mix: update speed, KB/s, ESP32-S3",15,15,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Server|S3 mix
+Table 5,"Server: longest response time of a control job during the update, ms, ESP32-S3",3.33,3.33,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Server|S3 response
+Table 4,"Server, load settings: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Server|ESP32 settings
+Table 4,"Server, load log: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Server|ESP32 log
+Table 4,"Server, load update: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Server|ESP32 update
+Table 4,"Server, load block upd.: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Server|ESP32 block upd.
+Table 4,"Server, load mix: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Server|ESP32 mix
+Table 5,"Server, load update: update speed, KB/s, ESP32",63,63,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Server|ESP32 update
+Table 5,"Server, load block upd.: update speed, KB/s, ESP32",160,160,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Server|ESP32 block upd.
+Table 5,"Server, load mix: update speed, KB/s, ESP32",11,11,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Server|ESP32 mix
+Table 5,"Server: longest response time of a control job during the update, ms, ESP32",3.90,3.90,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Server|ESP32 response
+Table 4,"Tolerance, load settings: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Tolerance|S3 settings
+Table 4,"Tolerance, load log: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Tolerance|S3 log
+Table 4,"Tolerance, load update: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Tolerance|S3 update
+Table 4,"Tolerance, load block upd.: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Tolerance|S3 block upd.
+Table 4,"Tolerance, load mix: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|Tolerance|S3 mix
+Table 5,"Tolerance, load update: update speed, KB/s, ESP32-S3",87,87,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Tolerance|S3 update
+Table 5,"Tolerance, load block upd.: update speed, KB/s, ESP32-S3",214,214,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Tolerance|S3 block upd.
+Table 5,"Tolerance, load mix: update speed, KB/s, ESP32-S3",40,40,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Tolerance|S3 mix
+Table 5,"Tolerance: longest response time of a control job during the update, ms, ESP32-S3",4.87,4.87,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|Tolerance|S3 response
+Table 4,"Tolerance, load settings: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Tolerance|ESP32 settings
+Table 4,"Tolerance, load log: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Tolerance|ESP32 log
+Table 4,"Tolerance, load update: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Tolerance|ESP32 update
+Table 4,"Tolerance, load block upd.: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Tolerance|ESP32 block upd.
+Table 4,"Tolerance, load mix: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|Tolerance|ESP32 mix
+Table 5,"Tolerance, load update: update speed, KB/s, ESP32",73,73,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Tolerance|ESP32 update
+Table 5,"Tolerance, load block upd.: update speed, KB/s, ESP32",186,186,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Tolerance|ESP32 block upd.
+Table 5,"Tolerance, load mix: update speed, KB/s, ESP32",37,37,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Tolerance|ESP32 mix
+Table 5,"Tolerance: longest response time of a control job during the update, ms, ESP32",4.88,4.88,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|Tolerance|ESP32 response
+Table 4,"FlashGate, load settings: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|FlashGate|S3 settings
+Table 4,"FlashGate, load log: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|FlashGate|S3 log
+Table 4,"FlashGate, load update: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|FlashGate|S3 update
+Table 4,"FlashGate, load block upd.: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|FlashGate|S3 block upd.
+Table 4,"FlashGate, load mix: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T4|FlashGate|S3 mix
+Table 5,"FlashGate, load update: update speed, KB/s, ESP32-S3",87,87,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|FlashGate|S3 update
+Table 5,"FlashGate, load block upd.: update speed, KB/s, ESP32-S3",215,215,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|FlashGate|S3 block upd.
+Table 5,"FlashGate, load mix: update speed, KB/s, ESP32-S3",42,42,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|FlashGate|S3 mix
+Table 5,"FlashGate: longest response time of a control job during the update, ms, ESP32-S3",4.95,4.95,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,T5|FlashGate|S3 response
+Table 4,"FlashGate, load settings: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|FlashGate|ESP32 settings
+Table 4,"FlashGate, load log: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|FlashGate|ESP32 log
+Table 4,"FlashGate, load update: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|FlashGate|ESP32 update
+Table 4,"FlashGate, load block upd.: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|FlashGate|ESP32 block upd.
+Table 4,"FlashGate, load mix: control jobs missed, %, ESP32",0,0,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T4|FlashGate|ESP32 mix
+Table 5,"FlashGate, load update: update speed, KB/s, ESP32",74,74,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|FlashGate|ESP32 update
+Table 5,"FlashGate, load block upd.: update speed, KB/s, ESP32",189,189,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|FlashGate|ESP32 block upd.
+Table 5,"FlashGate, load mix: update speed, KB/s, ESP32",39,39,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|FlashGate|ESP32 mix
+Table 5,"FlashGate: longest response time of a control job during the update, ms, ESP32",4.95,4.95,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,T5|FlashGate|ESP32 response
+Table 4,"Hardware suspend, load settings: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T4|Hardware suspend|S3 settings
+Table 4,"Hardware suspend, load log: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T4|Hardware suspend|S3 log
+Table 4,"Hardware suspend, load update: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T4|Hardware suspend|S3 update
+Table 4,"Hardware suspend, load block upd.: control jobs missed, %, ESP32-S3",0,0,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T4|Hardware suspend|S3 block upd.
+Table 4,"Hardware suspend, load mix: control jobs missed, %, ESP32-S3",–,–,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T4|Hardware suspend|S3 mix
+Table 5,"Hardware suspend, load update: update speed, KB/s, ESP32-S3",31,31,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T5|Hardware suspend|S3 update
+Table 5,"Hardware suspend, load block upd.: update speed, KB/s, ESP32-S3",84,84,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T5|Hardware suspend|S3 block upd.
+Table 5,"Hardware suspend, load mix: update speed, KB/s, ESP32-S3",–,–,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T5|Hardware suspend|S3 mix
+Table 5,"Hardware suspend: longest response time of a control job during the update, ms, ESP32-S3",0.03,0.03,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T5|Hardware suspend|S3 response
+Table 4,"Hardware suspend, load settings: control jobs missed, %, ESP32",–,–,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T4|Hardware suspend|ESP32 settings
+Table 4,"Hardware suspend, load log: control jobs missed, %, ESP32",–,–,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T4|Hardware suspend|ESP32 log
+Table 4,"Hardware suspend, load update: control jobs missed, %, ESP32",–,–,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T4|Hardware suspend|ESP32 update
+Table 4,"Hardware suspend, load block upd.: control jobs missed, %, ESP32",–,–,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T4|Hardware suspend|ESP32 block upd.
+Table 4,"Hardware suspend, load mix: control jobs missed, %, ESP32",–,–,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T4|Hardware suspend|ESP32 mix
+Table 5,"Hardware suspend, load update: update speed, KB/s, ESP32",–,–,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T5|Hardware suspend|ESP32 update
+Table 5,"Hardware suspend, load block upd.: update speed, KB/s, ESP32",–,–,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T5|Hardware suspend|ESP32 block upd.
+Table 5,"Hardware suspend, load mix: update speed, KB/s, ESP32",–,–,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T5|Hardware suspend|ESP32 mix
+Table 5,"Hardware suspend: longest response time of a control job during the update, ms, ESP32",–,–,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,T5|Hardware suspend|ESP32 response
+Section 7,"unchanged driver under the three heavy loads: control jobs missed, lowest, %",66,66,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,NAT_MIN
+Section 7,"the same, highest, %",83,83,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,NAT_MAX
+Abstract,"unchanged driver, largest share of missed control jobs, %",83,83,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,WORST_NATIVE
+Section 1,"control jobs missed during an update with the unchanged driver, %, ESP32-S3",75,75,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,S3_APP_NAT_UPD
+Section 7,"control jobs missed with the load log, unchanged driver, %, ESP32-S3",31.7,31.7,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,NAT_LOG_S3
+Abstract,"update speed of FlashGate relative to the unchanged driver, %, ESP32-S3",83,83,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,REL_S3
+Section 7,"block update with FlashGate, KB/s, ESP32-S3",215,215,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,S3_BLK_FG
+Section 7,"block update with FlashGate, erased sector by sector, KB/s, ESP32-S3",87,87,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,S3_BLK_SEC
+Section 7,"update with the unchanged driver, KB/s, ESP32-S3",105,105,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,S3_UPD_NAT
+Section 7,"longest response time of the CNN with FlashGate, ms, ESP32-S3",98,98,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,CNN_FG_S3
+Section 7,"the same with Tolerance, ms, ESP32-S3",20,20,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,CNN_TOL_S3
+Section 7,"jobs of all three tasks missed with Whole, Fixed, Gap, Server, Tolerance or FlashGate, ESP32-S3",,0,,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,APP_OK_S3
+Section 1,"control jobs missed during an update with the unchanged driver, %, ESP32",83,83,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,E32_APP_NAT_UPD
+Section 7,"control jobs missed with the load log, unchanged driver, %, ESP32",23.5,23.5,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,NAT_LOG_E32
+Abstract,"update speed of FlashGate relative to the unchanged driver, %, ESP32",74,74,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,REL_E32
+Section 7,"block update with FlashGate, KB/s, ESP32",189,189,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,E32_BLK_FG
+Section 7,"block update with FlashGate, erased sector by sector, KB/s, ESP32",74,74,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,E32_BLK_SEC
+Section 7,"update with the unchanged driver, KB/s, ESP32",100,100,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,E32_UPD_NAT
+Section 7,"longest response time of the CNN with FlashGate, ms, ESP32",97,97,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,CNN_FG_E32
+Section 7,"the same with Tolerance, ms, ESP32",29,29,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,CNN_TOL_E32
+Section 7,"jobs of all three tasks missed with Whole, Fixed, Gap, Server, Tolerance or FlashGate, ESP32",,0,,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,APP_OK_E32
+Section 7,"speed of Gap, Server, Tolerance and FlashGate relative to the unchanged driver",63 to 83%,63 to 83%,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,APP_SAFE_RANGE
+Section 7,"longest response time of a control job with Gap, ms",0.06,0.06,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,GAP_RESP
+Section 7,"growth of the longest response time of the CNN with Gap, at most %",0.7,0.7,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,CACHE
+Section 7,"jobs in the runs of two hours, none missed","3,751,654","3,751,654",yes,v50/s3_soak.csv v50/esp32_soak.csv,SOAK_JOBS
+Section 7,"data written in these runs, MB",930,930,yes,v50/s3_soak.csv v50/esp32_soak.csv,SOAK_MB
+Table 6,"Native, random sets: sets with a missed job, ESP32-S3",200,200,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Native|S3 sets with miss
+Table 6,"Native, random sets: jobs missed, %, ESP32-S3",98.7,98.7,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Native|S3 jobs missed (%)
+Table 6,"Native, random sets: median update speed, KB/s, ESP32-S3",106,106,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Native|S3 median KB/s
+Table 6,"Native, random sets: sets without progress, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Native|S3 no update
+Table 6,"Native, 50 sets with shorter deadlines: sets with a missed job, ESP32-S3",50,50,yes,v70/s3_main_d.csv,"T6|Native|S3 miss, shorter"
+Table 6,"Native, random sets: sets with a missed job, ESP32",200,200,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Native|ESP32 sets with miss
+Table 6,"Native, random sets: jobs missed, %, ESP32",98.7,98.7,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Native|ESP32 jobs missed (%)
+Table 6,"Native, random sets: median update speed, KB/s, ESP32",100,100,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Native|ESP32 median KB/s
+Table 6,"Native, random sets: sets without progress, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Native|ESP32 no update
+Table 6,"Native, 50 sets with shorter deadlines: sets with a missed job, ESP32",50,50,yes,v70/esp32_main_d.csv,"T6|Native|ESP32 miss, shorter"
+Table 6,"Idle, random sets: sets with a missed job, ESP32-S3",196,196,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Idle|S3 sets with miss
+Table 6,"Idle, random sets: jobs missed, %, ESP32-S3",50.9,50.9,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Idle|S3 jobs missed (%)
+Table 6,"Idle, random sets: median update speed, KB/s, ESP32-S3",63,63,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Idle|S3 median KB/s
+Table 6,"Idle, random sets: sets without progress, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Idle|S3 no update
+Table 6,"Idle, 50 sets with shorter deadlines: sets with a missed job, ESP32-S3",–,–,yes,v70/s3_main_d.csv,"T6|Idle|S3 miss, shorter"
+Table 6,"Idle, random sets: sets with a missed job, ESP32",196,196,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Idle|ESP32 sets with miss
+Table 6,"Idle, random sets: jobs missed, %, ESP32",50.0,50.0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Idle|ESP32 jobs missed (%)
+Table 6,"Idle, random sets: median update speed, KB/s, ESP32",60,60,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Idle|ESP32 median KB/s
+Table 6,"Idle, random sets: sets without progress, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Idle|ESP32 no update
+Table 6,"Idle, 50 sets with shorter deadlines: sets with a missed job, ESP32",–,–,yes,v70/esp32_main_d.csv,"T6|Idle|ESP32 miss, shorter"
+Table 6,"Whole, random sets: sets with a missed job, ESP32-S3",0,0,yes,v50/s3_random_a1.csv v50/s3_random_a2.csv v50/s3_random_a3.csv v50/s3_random_a4.csv v50/s3_random_b1.csv v50/s3_random_b2.csv v50/s3_random_b3.csv v50/s3_random_b4.csv,T6|Whole|S3 sets with miss
+Table 6,"Whole, random sets: jobs missed, %, ESP32-S3",0,0,yes,v50/s3_random_a1.csv v50/s3_random_a2.csv v50/s3_random_a3.csv v50/s3_random_a4.csv v50/s3_random_b1.csv v50/s3_random_b2.csv v50/s3_random_b3.csv v50/s3_random_b4.csv,T6|Whole|S3 jobs missed (%)
+Table 6,"Whole, random sets: median update speed, KB/s, ESP32-S3",0,0,yes,v50/s3_random_a1.csv v50/s3_random_a2.csv v50/s3_random_a3.csv v50/s3_random_a4.csv v50/s3_random_b1.csv v50/s3_random_b2.csv v50/s3_random_b3.csv v50/s3_random_b4.csv,T6|Whole|S3 median KB/s
+Table 6,"Whole, random sets: sets without progress, ESP32-S3",196,196,yes,v50/s3_random_a1.csv v50/s3_random_a2.csv v50/s3_random_a3.csv v50/s3_random_a4.csv v50/s3_random_b1.csv v50/s3_random_b2.csv v50/s3_random_b3.csv v50/s3_random_b4.csv,T6|Whole|S3 no update
+Table 6,"Whole, 50 sets with shorter deadlines: sets with a missed job, ESP32-S3",–,–,yes,v70/s3_main_d.csv,"T6|Whole|S3 miss, shorter"
+Table 6,"Whole, random sets: sets with a missed job, ESP32",0,0,yes,v50/esp32_random_a1.csv v50/esp32_random_a2.csv v50/esp32_random_a3.csv v50/esp32_random_a4.csv v50/esp32_random_b1.csv v50/esp32_random_b2.csv v50/esp32_random_b3.csv v50/esp32_random_b4.csv,T6|Whole|ESP32 sets with miss
+Table 6,"Whole, random sets: jobs missed, %, ESP32",0,0,yes,v50/esp32_random_a1.csv v50/esp32_random_a2.csv v50/esp32_random_a3.csv v50/esp32_random_a4.csv v50/esp32_random_b1.csv v50/esp32_random_b2.csv v50/esp32_random_b3.csv v50/esp32_random_b4.csv,T6|Whole|ESP32 jobs missed (%)
+Table 6,"Whole, random sets: median update speed, KB/s, ESP32",0,0,yes,v50/esp32_random_a1.csv v50/esp32_random_a2.csv v50/esp32_random_a3.csv v50/esp32_random_a4.csv v50/esp32_random_b1.csv v50/esp32_random_b2.csv v50/esp32_random_b3.csv v50/esp32_random_b4.csv,T6|Whole|ESP32 median KB/s
+Table 6,"Whole, random sets: sets without progress, ESP32",195,195,yes,v50/esp32_random_a1.csv v50/esp32_random_a2.csv v50/esp32_random_a3.csv v50/esp32_random_a4.csv v50/esp32_random_b1.csv v50/esp32_random_b2.csv v50/esp32_random_b3.csv v50/esp32_random_b4.csv,T6|Whole|ESP32 no update
+Table 6,"Whole, 50 sets with shorter deadlines: sets with a missed job, ESP32",–,–,yes,v70/esp32_main_d.csv,"T6|Whole|ESP32 miss, shorter"
+Table 6,"Fixed, random sets: sets with a missed job, ESP32-S3",109,109,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Fixed|S3 sets with miss
+Table 6,"Fixed, random sets: jobs missed, %, ESP32-S3",10.4,10.4,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Fixed|S3 jobs missed (%)
+Table 6,"Fixed, random sets: median update speed, KB/s, ESP32-S3",52,52,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Fixed|S3 median KB/s
+Table 6,"Fixed, random sets: sets without progress, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Fixed|S3 no update
+Table 6,"Fixed, 50 sets with shorter deadlines: sets with a missed job, ESP32-S3",–,–,yes,v70/s3_main_d.csv,"T6|Fixed|S3 miss, shorter"
+Table 6,"Fixed, random sets: sets with a missed job, ESP32",117,117,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Fixed|ESP32 sets with miss
+Table 6,"Fixed, random sets: jobs missed, %, ESP32",12.1,12.1,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Fixed|ESP32 jobs missed (%)
+Table 6,"Fixed, random sets: median update speed, KB/s, ESP32",50,50,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Fixed|ESP32 median KB/s
+Table 6,"Fixed, random sets: sets without progress, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Fixed|ESP32 no update
+Table 6,"Fixed, 50 sets with shorter deadlines: sets with a missed job, ESP32",–,–,yes,v70/esp32_main_d.csv,"T6|Fixed|ESP32 miss, shorter"
+Table 6,"Gap, random sets: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Gap|S3 sets with miss
+Table 6,"Gap, random sets: jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Gap|S3 jobs missed (%)
+Table 6,"Gap, random sets: median update speed, KB/s, ESP32-S3",60,60,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Gap|S3 median KB/s
+Table 6,"Gap, random sets: sets without progress, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Gap|S3 no update
+Table 6,"Gap, 50 sets with shorter deadlines: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_main_d.csv,"T6|Gap|S3 miss, shorter"
+Table 6,"Gap, random sets: sets with a missed job, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Gap|ESP32 sets with miss
+Table 6,"Gap, random sets: jobs missed, %, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Gap|ESP32 jobs missed (%)
+Table 6,"Gap, random sets: median update speed, KB/s, ESP32",54,54,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Gap|ESP32 median KB/s
+Table 6,"Gap, random sets: sets without progress, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Gap|ESP32 no update
+Table 6,"Gap, 50 sets with shorter deadlines: sets with a missed job, ESP32",0,0,yes,v70/esp32_main_d.csv,"T6|Gap|ESP32 miss, shorter"
+Table 6,"Server, random sets: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Server|S3 sets with miss
+Table 6,"Server, random sets: jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Server|S3 jobs missed (%)
+Table 6,"Server, random sets: median update speed, KB/s, ESP32-S3",48,48,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Server|S3 median KB/s
+Table 6,"Server, random sets: sets without progress, ESP32-S3",1,1,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Server|S3 no update
+Table 6,"Server, 50 sets with shorter deadlines: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_main_d.csv,"T6|Server|S3 miss, shorter"
+Table 6,"Server, random sets: sets with a missed job, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Server|ESP32 sets with miss
+Table 6,"Server, random sets: jobs missed, %, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Server|ESP32 jobs missed (%)
+Table 6,"Server, random sets: median update speed, KB/s, ESP32",46,46,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Server|ESP32 median KB/s
+Table 6,"Server, random sets: sets without progress, ESP32",1,1,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Server|ESP32 no update
+Table 6,"Server, 50 sets with shorter deadlines: sets with a missed job, ESP32",0,0,yes,v70/esp32_main_d.csv,"T6|Server|ESP32 miss, shorter"
+Table 6,"Tolerance, random sets: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Tolerance|S3 sets with miss
+Table 6,"Tolerance, random sets: jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Tolerance|S3 jobs missed (%)
+Table 6,"Tolerance, random sets: median update speed, KB/s, ESP32-S3",60,60,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Tolerance|S3 median KB/s
+Table 6,"Tolerance, random sets: sets without progress, ESP32-S3",1,1,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|Tolerance|S3 no update
+Table 6,"Tolerance, 50 sets with shorter deadlines: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_main_d.csv,"T6|Tolerance|S3 miss, shorter"
+Table 6,"Tolerance, random sets: sets with a missed job, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Tolerance|ESP32 sets with miss
+Table 6,"Tolerance, random sets: jobs missed, %, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Tolerance|ESP32 jobs missed (%)
+Table 6,"Tolerance, random sets: median update speed, KB/s, ESP32",58,58,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Tolerance|ESP32 median KB/s
+Table 6,"Tolerance, random sets: sets without progress, ESP32",1,1,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|Tolerance|ESP32 no update
+Table 6,"Tolerance, 50 sets with shorter deadlines: sets with a missed job, ESP32",0,0,yes,v70/esp32_main_d.csv,"T6|Tolerance|ESP32 miss, shorter"
+Table 6,"FlashGate, random sets: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|FlashGate|S3 sets with miss
+Table 6,"FlashGate, random sets: jobs missed, %, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|FlashGate|S3 jobs missed (%)
+Table 6,"FlashGate, random sets: median update speed, KB/s, ESP32-S3",60,60,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|FlashGate|S3 median KB/s
+Table 6,"FlashGate, random sets: sets without progress, ESP32-S3",0,0,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,T6|FlashGate|S3 no update
+Table 6,"FlashGate, 50 sets with shorter deadlines: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_main_d.csv,"T6|FlashGate|S3 miss, shorter"
+Table 6,"FlashGate, random sets: sets with a missed job, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|FlashGate|ESP32 sets with miss
+Table 6,"FlashGate, random sets: jobs missed, %, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|FlashGate|ESP32 jobs missed (%)
+Table 6,"FlashGate, random sets: median update speed, KB/s, ESP32",58,58,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|FlashGate|ESP32 median KB/s
+Table 6,"FlashGate, random sets: sets without progress, ESP32",0,0,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,T6|FlashGate|ESP32 no update
+Table 6,"FlashGate, 50 sets with shorter deadlines: sets with a missed job, ESP32",0,0,yes,v70/esp32_main_d.csv,"T6|FlashGate|ESP32 miss, shorter"
+Table 6,"Hardware suspend, random sets: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_hw_rand2.csv,T6|Hardware suspend|S3 sets with miss
+Table 6,"Hardware suspend, random sets: jobs missed, %, ESP32-S3",0,0,yes,v70/s3_hw_rand2.csv,T6|Hardware suspend|S3 jobs missed (%)
+Table 6,"Hardware suspend, random sets: median update speed, KB/s, ESP32-S3",104,104,yes,v70/s3_hw_rand2.csv,T6|Hardware suspend|S3 median KB/s
+Table 6,"Hardware suspend, random sets: sets without progress, ESP32-S3",0,0,yes,v70/s3_hw_rand2.csv,T6|Hardware suspend|S3 no update
+Table 6,"Hardware suspend, 50 sets with shorter deadlines: sets with a missed job, ESP32-S3",–,–,yes,v70/s3_main_d.csv,"T6|Hardware suspend|S3 miss, shorter"
+Table 6,"Hardware suspend, random sets: sets with a missed job, ESP32",–,–,yes,v70/s3_hw_rand2.csv,T6|Hardware suspend|ESP32 sets with miss
+Table 6,"Hardware suspend, random sets: jobs missed, %, ESP32",–,–,yes,v70/s3_hw_rand2.csv,T6|Hardware suspend|ESP32 jobs missed (%)
+Table 6,"Hardware suspend, random sets: median update speed, KB/s, ESP32",–,–,yes,v70/s3_hw_rand2.csv,T6|Hardware suspend|ESP32 median KB/s
+Table 6,"Hardware suspend, random sets: sets without progress, ESP32",–,–,yes,v70/s3_hw_rand2.csv,T6|Hardware suspend|ESP32 no update
+Table 6,"Hardware suspend, 50 sets with shorter deadlines: sets with a missed job, ESP32",–,–,yes,v70/esp32_main_d.csv,"T6|Hardware suspend|ESP32 miss, shorter"
+Section 7,"random sets that lost jobs with Fixed, ESP32-S3",109,109,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,FIX_BAD_S3
+Section 7,"speed of FlashGate over Server, median of the random sets, ESP32-S3",1.25,1.25,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,FG_SRV_S3
+Section 7,"speed of FlashGate over Gap, median of the random sets, ESP32-S3",1.02,1.02,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,FG_GAP_S3
+Section 7,"speed of FlashGate over Tolerance, median of the random sets, ESP32-S3",,1.00,,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv,FG_TOL_S3
+Section 7,"speed of FlashGate over Server with shorter deadlines, median, ESP32-S3",1.71,1.71,yes,v70/s3_main_d.csv,FGD_SRV_S3
+Section 7,"speed of FlashGate over Gap, shortest period 1 ms, median, ESP32-S3",1.06,1.06,yes,v70/s3_main_d.csv,RT1_S3
+Section 7,"speed of FlashGate over Gap, shortest period 2 ms, median, ESP32-S3",1.03,1.03,yes,v70/s3_main_d.csv,RT2_S3
+Section 7,"speed of FlashGate over Gap, shortest period 3 ms, median, ESP32-S3",1.05,1.05,yes,v70/s3_main_d.csv,RT3_S3
+Section 7,"random sets that lost jobs with Fixed, ESP32",117,117,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,FIX_BAD_E32
+Section 7,"speed of FlashGate over Server, median of the random sets, ESP32",1.24,1.24,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,FG_SRV_E32
+Section 7,"speed of FlashGate over Gap, median of the random sets, ESP32",1.07,1.07,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,FG_GAP_E32
+Section 7,"speed of FlashGate over Tolerance, median of the random sets, ESP32",,1.00,,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,FG_TOL_E32
+Section 7,"speed of FlashGate over Server with shorter deadlines, median, ESP32",1.55,1.55,yes,v70/esp32_main_d.csv,FGD_SRV_E32
+Section 7,"speed of FlashGate over Gap, shortest period 1 ms, median, ESP32",1.20,1.20,yes,v70/esp32_main_d.csv,RT1_E32
+Section 7,"speed of FlashGate over Gap, shortest period 2 ms, median, ESP32",1.18,1.18,yes,v70/esp32_main_d.csv,RT2_E32
+Section 7,"speed of FlashGate over Gap, shortest period 3 ms, median, ESP32",1.11,1.11,yes,v70/esp32_main_d.csv,RT3_E32
+Section 7,"runs with periodic random sets without progress, server",21,21,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/s3_main_d.csv v70/esp32_main_d.csv,Z_SRV
+Section 7,"runs with periodic random sets without progress, tolerance",21,21,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/s3_main_d.csv v70/esp32_main_d.csv,Z_TOL
+Section 7,"runs with periodic random sets without progress, gap",7,7,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/s3_main_d.csv v70/esp32_main_d.csv,Z_GAP
+Section 7,"runs with periodic random sets without progress, sliced",1,1,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/s3_main_d.csv v70/esp32_main_d.csv,Z_FG
+Section 7,"runs with periodic random sets per method, both boards",620,620,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/s3_main_d.csv v70/esp32_main_d.csv,Z_N
+Section 7,"jobs missed in the periodic random sets with Gap, Server, Tolerance or FlashGate",,0,,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/s3_main_d.csv v70/esp32_main_d.csv,RAND_OK
+Table 7,"Native, sporadic sets: sets with a missed job, ESP32-S3",100,100,yes,v70/s3_spor.csv,T7|Native|S3 sets with miss
+Table 7,"Native, sporadic sets: median update speed, KB/s, ESP32-S3",108,108,yes,v70/s3_spor.csv,T7|Native|S3 median KB/s
+Table 7,"Native, sporadic sets: sets without progress, ESP32-S3",0,0,yes,v70/s3_spor.csv,T7|Native|S3 no update
+Table 7,"Native, application set with both networks on demand: update speed, KB/s, ESP32-S3",108,108,yes,v70/s3_sporapp.csv,T7|Native|S3 appl. set KB/s
+Table 7,"Native, sporadic sets: sets with a missed job, ESP32",100,100,yes,v70/esp32_spor.csv,T7|Native|ESP32 sets with miss
+Table 7,"Native, sporadic sets: median update speed, KB/s, ESP32",100,100,yes,v70/esp32_spor.csv,T7|Native|ESP32 median KB/s
+Table 7,"Native, sporadic sets: sets without progress, ESP32",0,0,yes,v70/esp32_spor.csv,T7|Native|ESP32 no update
+Table 7,"Native, application set with both networks on demand: update speed, KB/s, ESP32",101,101,yes,v70/esp32_sporapp.csv,T7|Native|ESP32 appl. set KB/s
+Table 7,"Gap, sporadic sets: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_spor.csv,T7|Gap|S3 sets with miss
+Table 7,"Gap, sporadic sets: median update speed, KB/s, ESP32-S3",26,26,yes,v70/s3_spor.csv,T7|Gap|S3 median KB/s
+Table 7,"Gap, sporadic sets: sets without progress, ESP32-S3",0,0,yes,v70/s3_spor.csv,T7|Gap|S3 no update
+Table 7,"Gap, application set with both networks on demand: update speed, KB/s, ESP32-S3",38,38,yes,v70/s3_sporapp.csv,T7|Gap|S3 appl. set KB/s
+Table 7,"Gap, sporadic sets: sets with a missed job, ESP32",0,0,yes,v70/esp32_spor.csv,T7|Gap|ESP32 sets with miss
+Table 7,"Gap, sporadic sets: median update speed, KB/s, ESP32",24,24,yes,v70/esp32_spor.csv,T7|Gap|ESP32 median KB/s
+Table 7,"Gap, sporadic sets: sets without progress, ESP32",0,0,yes,v70/esp32_spor.csv,T7|Gap|ESP32 no update
+Table 7,"Gap, application set with both networks on demand: update speed, KB/s, ESP32",31,31,yes,v70/esp32_sporapp.csv,T7|Gap|ESP32 appl. set KB/s
+Table 7,"Server, sporadic sets: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_spor.csv,T7|Server|S3 sets with miss
+Table 7,"Server, sporadic sets: median update speed, KB/s, ESP32-S3",52,52,yes,v70/s3_spor.csv,T7|Server|S3 median KB/s
+Table 7,"Server, sporadic sets: sets without progress, ESP32-S3",0,0,yes,v70/s3_spor.csv,T7|Server|S3 no update
+Table 7,"Server, application set with both networks on demand: update speed, KB/s, ESP32-S3",79,79,yes,v70/s3_sporapp.csv,T7|Server|S3 appl. set KB/s
+Table 7,"Server, sporadic sets: sets with a missed job, ESP32",0,0,yes,v70/esp32_spor.csv,T7|Server|ESP32 sets with miss
+Table 7,"Server, sporadic sets: median update speed, KB/s, ESP32",50,50,yes,v70/esp32_spor.csv,T7|Server|ESP32 median KB/s
+Table 7,"Server, sporadic sets: sets without progress, ESP32",0,0,yes,v70/esp32_spor.csv,T7|Server|ESP32 no update
+Table 7,"Server, application set with both networks on demand: update speed, KB/s, ESP32",64,64,yes,v70/esp32_sporapp.csv,T7|Server|ESP32 appl. set KB/s
+Table 7,"Tolerance, sporadic sets: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_tol.csv,T7|Tolerance|S3 sets with miss
+Table 7,"Tolerance, sporadic sets: median update speed, KB/s, ESP32-S3",72,72,yes,v70/s3_tol.csv,T7|Tolerance|S3 median KB/s
+Table 7,"Tolerance, sporadic sets: sets without progress, ESP32-S3",0,0,yes,v70/s3_tol.csv,T7|Tolerance|S3 no update
+Table 7,"Tolerance, application set with both networks on demand: update speed, KB/s, ESP32-S3",94,94,yes,v70/s3_tol.csv,T7|Tolerance|S3 appl. set KB/s
+Table 7,"Tolerance, sporadic sets: sets with a missed job, ESP32",0,0,yes,v70/esp32_tol.csv,T7|Tolerance|ESP32 sets with miss
+Table 7,"Tolerance, sporadic sets: median update speed, KB/s, ESP32",68,68,yes,v70/esp32_tol.csv,T7|Tolerance|ESP32 median KB/s
+Table 7,"Tolerance, sporadic sets: sets without progress, ESP32",0,0,yes,v70/esp32_tol.csv,T7|Tolerance|ESP32 no update
+Table 7,"Tolerance, application set with both networks on demand: update speed, KB/s, ESP32",83,83,yes,v70/esp32_tol.csv,T7|Tolerance|ESP32 appl. set KB/s
+Table 7,"FlashGate, sporadic sets: sets with a missed job, ESP32-S3",0,0,yes,v70/s3_spor.csv,T7|FlashGate|S3 sets with miss
+Table 7,"FlashGate, sporadic sets: median update speed, KB/s, ESP32-S3",74,74,yes,v70/s3_spor.csv,T7|FlashGate|S3 median KB/s
+Table 7,"FlashGate, sporadic sets: sets without progress, ESP32-S3",0,0,yes,v70/s3_spor.csv,T7|FlashGate|S3 no update
+Table 7,"FlashGate, application set with both networks on demand: update speed, KB/s, ESP32-S3",97,97,yes,v70/s3_sporapp.csv,T7|FlashGate|S3 appl. set KB/s
+Table 7,"FlashGate, sporadic sets: sets with a missed job, ESP32",0,0,yes,v70/esp32_spor.csv,T7|FlashGate|ESP32 sets with miss
+Table 7,"FlashGate, sporadic sets: median update speed, KB/s, ESP32",70,70,yes,v70/esp32_spor.csv,T7|FlashGate|ESP32 median KB/s
+Table 7,"FlashGate, sporadic sets: sets without progress, ESP32",0,0,yes,v70/esp32_spor.csv,T7|FlashGate|ESP32 no update
+Table 7,"FlashGate, application set with both networks on demand: update speed, KB/s, ESP32",84,84,yes,v70/esp32_sporapp.csv,T7|FlashGate|ESP32 appl. set KB/s
+Section 7,"speed of FlashGate over Gap, sporadic sets, median, ESP32-S3",2.5,2.5,yes,v70/s3_spor.csv,SP_G_S3
+Section 7,"speed of FlashGate over Server, sporadic sets, median, ESP32-S3",1.37,1.37,yes,v70/s3_spor.csv,SP_S_S3
+Section 7,"speed of FlashGate over Tolerance, sporadic sets, median, ESP32-S3",,1.00,,v70/s3_spor.csv v70/s3_tol.csv,SP_T_S3
+Section 7,"speed of FlashGate over Gap, sporadic sets, median, ESP32",2.7,2.7,yes,v70/esp32_spor.csv,SP_G_E32
+Section 7,"speed of FlashGate over Server, sporadic sets, median, ESP32",1.35,1.35,yes,v70/esp32_spor.csv,SP_S_E32
+Section 7,"speed of FlashGate over Tolerance, sporadic sets, median, ESP32",,1.00,,v70/esp32_spor.csv v70/esp32_tol.csv,SP_T_E32
+Section 7,"share of sporadic tasks in these sets, %",54,54,yes,v70/s3_spor.csv,SP_SHARE
+Section 7,"Fig. 5: lowest update speed, KB/s, ESP32-S3",84,84,yes,v70/s3_dl2.csv,KNOB_VMIN
+Section 7,"Fig. 5: highest update speed, KB/s, ESP32-S3",86,86,yes,v70/s3_dl2.csv,KNOB_VMAX
+Section 7,"Fig. 5: lowest update speed, KB/s, ESP32",72,72,yes,v70/esp32_dl2.csv,KNOB_VMIN_E
+Section 7,"Fig. 5: highest update speed, KB/s, ESP32",73,73,yes,v70/esp32_dl2.csv,KNOB_VMAX_E
+Section 7,"Fig. 5: longest response time with a deadline of 5 ms, ms",4.97,4.97,yes,v70/s3_dl2.csv v70/esp32_dl2.csv,KNOB_R5
+Section 7,"Fig. 5: longest response time with a deadline of 0.8 ms, ms",0.71,0.71,yes,v70/s3_dl2.csv v70/esp32_dl2.csv,KNOB_R08
+Section 7,"largest change of the angle with Gap or FlashGate, rad, rounded up",0.0007,0.0007,yes,v50/s3_ctrl_r1.csv v50/s3_ctrl_r2.csv v50/s3_ctrl_r3.csv v50/esp32_ctrl_r1.csv v50/esp32_ctrl_r2.csv v50/esp32_ctrl_r3.csv,CTRL_DIFF
+Section 7,"pendulums that fell with the unchanged driver and 64 KB erases, ESP32-S3",4 and 8 cm,4 and 8 cm,yes,v50/s3_ctrl_r1.csv v50/s3_ctrl_r2.csv v50/s3_ctrl_r3.csv,FALL_LEN
+Section 7,the same on the ESP32,,4 cm,,v50/esp32_ctrl_r1.csv v50/esp32_ctrl_r2.csv v50/esp32_ctrl_r3.csv,FALL_E
+Section 7,falls with Gap or FlashGate,,0,,v50/s3_ctrl_r1.csv v50/s3_ctrl_r2.csv v50/s3_ctrl_r3.csv v50/esp32_ctrl_r1.csv v50/esp32_ctrl_r2.csv v50/esp32_ctrl_r3.csv,FALL_G
+Section 7,"sets that lost jobs with 90% of the bound, ESP32-S3",20,20,yes,v50/s3_sens_a.csv v50/s3_sens_b.csv,SENS_90_S3
+Section 7,"jobs missed with the correct or a larger bound, ESP32-S3",,0,,v50/s3_sens_a.csv v50/s3_sens_b.csv,SENS_OK_S3
+Section 7,"median update speed with 100% of the bound, KB/s, ESP32-S3",68,68,yes,v50/s3_sens_a.csv v50/s3_sens_b.csv,SENS_V1_S3
+Section 7,"median update speed with 125% of the bound, KB/s, ESP32-S3",65,65,yes,v50/s3_sens_a.csv v50/s3_sens_b.csv,SENS_V125_S3
+Section 7,"sets without progress with 150% of the bound, ESP32-S3",5,5,yes,v50/s3_sens_a.csv v50/s3_sens_b.csv,SENS_Z15_S3
+Section 7,"sets without progress with 200% of the bound, ESP32-S3",17,17,yes,v50/s3_sens_a.csv v50/s3_sens_b.csv,SENS_Z2_S3
+Section 7,"sets per bound, ESP32-S3",40,40,yes,v50/s3_sens_a.csv v50/s3_sens_b.csv,SENS_N
+Section 7,"sets that lost jobs with 90% of the bound, ESP32",23,23,yes,v50/esp32_sens_a.csv v50/esp32_sens_b.csv,SENS_90_E32
+Section 7,"jobs missed with the correct or a larger bound, ESP32",,0,,v50/esp32_sens_a.csv v50/esp32_sens_b.csv,SENS_OK_E32
+Section 7,"median update speed with 100% of the bound, KB/s, ESP32",,58,,v50/esp32_sens_a.csv v50/esp32_sens_b.csv,SENS_V1_E32
+Section 7,"median update speed with 125% of the bound, KB/s, ESP32",,58,,v50/esp32_sens_a.csv v50/esp32_sens_b.csv,SENS_V125_E32
+Section 7,"sets without progress with 150% of the bound, ESP32",8,8,yes,v50/esp32_sens_a.csv v50/esp32_sens_b.csv,SENS_Z15_E32
+Section 7,"sets without progress with 200% of the bound, ESP32",,17,,v50/esp32_sens_a.csv v50/esp32_sens_b.csv,SENS_Z2_E32
+Section 7,"sets per bound, ESP32",,40,,v50/esp32_sens_a.csv v50/esp32_sens_b.csv,SENS_N_E
+Section 7,"jobs missed with 90% of the bound, %, both boards",2.0,2.0,yes,v50/*_sens_*.csv,SENS_90P
+Section 7,"runs with periodic sets that meet the condition of Theorem 2, ESP32-S3",367,367,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/s3_main_d.csv v70/s3_main_min.csv,P_OK_S3
+Section 7,"sporadic sets that meet it, ESP32-S3",97,97,yes,v70/s3_spor.csv,SPC_S3
+Section 7,"runs with periodic sets that meet the condition of Theorem 2, ESP32",352,352,yes,v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/esp32_main_d.csv v70/esp32_main_min.csv,P_OK_E32
+Section 7,"sporadic sets that meet it, ESP32",96,96,yes,v70/esp32_spor.csv,SPC_E32
+Section 7,runs with periodic sets per board,430,430,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/s3_main_d.csv v70/s3_main_min.csv,P_N
+Section 7,runs without progress although the condition is met,,0,,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/s3_main_d.csv v70/s3_main_min.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/esp32_main_d.csv v70/esp32_main_min.csv v70/s3_spor.csv v70/esp32_spor.csv,P_STUCK
+Section 7,"runs without progress, all violate the condition",32,32,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/s3_main_d.csv v70/s3_main_min.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/esp32_main_d.csv v70/esp32_main_min.csv v70/s3_spor.csv v70/esp32_spor.csv,P_Z
+Section 7,"longest wait for a piece relative to its bound, at most %",95,95,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/s3_main_d.csv v70/s3_main_min.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/esp32_main_d.csv v70/esp32_main_min.csv v70/s3_spor.csv v70/esp32_spor.csv,P_MAX
+Section 7,"longest request relative to its bound, at most %",97,97,yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/s3_main_d.csv v70/s3_main_min.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/esp32_main_d.csv v70/esp32_main_min.csv v70/s3_spor.csv v70/esp32_spor.csv,RQ_MAX
+Section 7,requests compared with their bound,"28,411","28,411",yes,v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/s3_main_d.csv v70/s3_main_min.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv v70/esp32_main_d.csv v70/esp32_main_min.csv v70/s3_spor.csv v70/esp32_spor.csv,RQ_N
+Section 7,"sets with tasks on both cores that meet the slack condition, ESP32-S3",81,81,yes,v70/s3_two.csv,TWC_S3
+Section 7,"of these with a total utilization below 1, ESP32-S3",56,56,yes,v70/s3_two.csv,TWF_S3
+Section 7,"sets with tasks on both cores that meet the slack condition, ESP32",61,61,yes,v70/esp32_two.csv,TWC_E32
+Section 7,"of these with a total utilization below 1, ESP32",36,36,yes,v70/esp32_two.csv,TWF_E32
+Section 7,"both cores: longest wait or request relative to its bound, at most %",68,68,yes,v70/s3_two.csv v70/esp32_two.csv,TWR_MAX
+Section 7,"both cores: runs without progress, all violate the condition",5,5,yes,v70/s3_two.csv v70/esp32_two.csv,TWZ
+Section 7,sets with tasks on both cores,200,200,yes,v70/s3_two.csv v70/esp32_two.csv,TW_ALL
+Section 7,both cores: jobs missed in these runs,,0,,v70/s3_two.csv v70/esp32_two.csv,TW_MISS
+Section 7,"guaranteed time for erasing and writing a firmware image, s, rounded up, ESP32-S3",27,27,yes,v70/s3_main_app1.csv v30/s3_single*.csv,GU_S3
+Section 7,"time for the same image at the measured speed, s, ESP32-S3",12.0,12.0,yes,v70/s3_main_app1.csv v70/s3_main_app2.csv v70/s3_main_app3.csv,GM_S3
+Section 7,"guaranteed time for erasing and writing a firmware image, s, rounded up, ESP32",,27,,v70/esp32_main_app1.csv v30/esp32_single*.csv,GU_E32
+Section 7,"time for the same image at the measured speed, s, ESP32",14.4,14.4,yes,v70/esp32_main_app1.csv v70/esp32_main_app2.csv v70/esp32_main_app3.csv,GM_E32
+Section 7,"slowdown of a computing job when the other core computes as well, ESP32-S3",1.4,1.4,yes,v60/s3_both.csv,BF_S3
+Section 7,"both cores, application set, unchanged driver: jobs missed on core 1, %, ESP32-S3",52.3,52.3,yes,v60/s3_both.csv,BO_N1_S3
+Section 7,"the same on core 0, %, ESP32-S3",50.8,50.8,yes,v60/s3_both.csv,BO_N0_S3
+Section 7,"both cores, application set: update speed with Gap, KB/s, ESP32-S3",70,70,yes,v60/s3_both.csv,BO_G_S3
+Section 7,"the same with FlashGate, KB/s, ESP32-S3",84,84,yes,v60/s3_both.csv,BO_F_S3
+Section 7,"jobs missed with Gap or FlashGate, ESP32-S3",,0,,v60/s3_both.csv,BO_OK_S3
+Section 7,"both cores, random sets that lost jobs with the unchanged driver, ESP32-S3",99,99,yes,v60/s3_two.csv,TW_NAT_S3
+Section 7,"both cores: speed of FlashGate over Gap, median, ESP32-S3",1.17,1.17,yes,v60/s3_two.csv,TW_G_S3
+Section 7,"both cores: speed of FlashGate over Server, median, ESP32-S3",2.0,2.0,yes,v60/s3_two.csv,TW_S_S3
+Section 7,"both cores: sets without progress with Server, ESP32-S3",4,4,yes,v60/s3_two.csv,TWZ_S3
+Section 7,"both cores: sets without progress with FlashGate but progress with Gap, ESP32-S3",,0,,v60/s3_two.csv,TWZF_S3
+Section 7,"slowdown of a computing job when the other core computes as well, ESP32",1.7,1.7,yes,v60/esp32_both.csv,BF_E32
+Section 7,"both cores, application set, unchanged driver: jobs missed on core 1, %, ESP32",48.7,48.7,yes,v60/esp32_both.csv,BO_N1_E32
+Section 7,"the same on core 0, %, ESP32",40.5,40.5,yes,v60/esp32_both.csv,BO_N0_E32
+Section 7,"both cores, application set: update speed with Gap, KB/s, ESP32",58,58,yes,v60/esp32_both.csv,BO_G_E32
+Section 7,"the same with FlashGate, KB/s, ESP32",76,76,yes,v60/esp32_both.csv,BO_F_E32
+Section 7,"jobs missed with Gap or FlashGate, ESP32",,0,,v60/esp32_both.csv,BO_OK_E32
+Section 7,"both cores, random sets that lost jobs with the unchanged driver, ESP32",,99,,v60/esp32_two.csv,TW_NAT_E32
+Section 7,"both cores: speed of FlashGate over Gap, median, ESP32",1.13,1.13,yes,v60/esp32_two.csv,TW_G_E32
+Section 7,"both cores: speed of FlashGate over Server, median, ESP32",2.2,2.2,yes,v60/esp32_two.csv,TW_S_E32
+Section 7,"both cores: sets without progress with Server, ESP32",18,18,yes,v60/esp32_two.csv,TWZ_E32
+Section 7,"both cores: sets without progress with FlashGate but progress with Gap, ESP32",3,3,yes,v60/esp32_two.csv,TWZF_E32
+Section 7,"both cores: jobs of Gap, Server and FlashGate, none missed","554,257","554,257",yes,v60/s3_two.csv v60/esp32_two.csv,TW_JOBS
+Section 7,first series with bounds from an idle other core: sets that lost jobs with FlashGate,31,31,yes,v60/two_wrong_bounds/s3_two_INCOMPLETE.csv v60/two_wrong_bounds/esp32_two_INCOMPLETE.csv,WB_BAD
+Section 7,sets in this series,37,37,yes,v60/two_wrong_bounds/s3_two_INCOMPLETE.csv v60/two_wrong_bounds/esp32_two_INCOMPLETE.csv,WB_ALL
+Table 8,"Native: valid images, ESP32-S3",9 of 9,9 of 9,yes,v50/s3_ota2.csv,T8|Native|S3 valid images
+Table 8,"Native: mean time of an update, s, ESP32-S3",7.8,7.8,yes,v50/s3_ota2.csv,T8|Native|S3 mean time (s)
+Table 8,"Native: control jobs missed, %, ESP32-S3",48.5,48.5,yes,v50/s3_ota2.csv,T8|Native|S3 control jobs missed (%)
+Table 8,"Idle: valid images, ESP32-S3",9 of 9,9 of 9,yes,v50/s3_ota2.csv,T8|Idle|S3 valid images
+Table 8,"Idle: mean time of an update, s, ESP32-S3",8.6,8.6,yes,v50/s3_ota2.csv,T8|Idle|S3 mean time (s)
+Table 8,"Idle: control jobs missed, %, ESP32-S3",43.4,43.4,yes,v50/s3_ota2.csv,T8|Idle|S3 control jobs missed (%)
+Table 8,"Fixed: valid images, ESP32-S3",9 of 9,9 of 9,yes,v50/s3_ota2.csv,T8|Fixed|S3 valid images
+Table 8,"Fixed: mean time of an update, s, ESP32-S3",13.7,13.7,yes,v50/s3_ota2.csv,T8|Fixed|S3 mean time (s)
+Table 8,"Fixed: control jobs missed, %, ESP32-S3",0,0,yes,v50/s3_ota2.csv,T8|Fixed|S3 control jobs missed (%)
+Table 8,"FlashGate: valid images, ESP32-S3",9 of 9,9 of 9,yes,v50/s3_ota2.csv,T8|FlashGate|S3 valid images
+Table 8,"FlashGate: mean time of an update, s, ESP32-S3",8.2,8.2,yes,v50/s3_ota2.csv,T8|FlashGate|S3 mean time (s)
+Table 8,"FlashGate: control jobs missed, %, ESP32-S3",0,0,yes,v50/s3_ota2.csv,T8|FlashGate|S3 control jobs missed (%)
+Section 7,"updates over Wi-Fi, unchanged driver: control jobs missed, %, ESP32-S3",48,48,yes,v50/s3_ota2.csv,OTA_NAT_S3
+Section 7,"updates over Wi-Fi: time with FlashGate over the unchanged driver, ESP32-S3",1.05,1.05,yes,v50/s3_ota2.csv,OTA_REL_S3
+Section 7,"updates over Wi-Fi: jobs of all tasks missed with FlashGate, ESP32-S3",,0,,v50/s3_ota2.csv,OTA_OK_S3
+Table 8,"Native: valid images, ESP32",9 of 9,9 of 9,yes,v50/esp32_ota4.csv,T8|Native|ESP32 valid images
+Table 8,"Native: mean time of an update, s, ESP32",8.7,8.7,yes,v50/esp32_ota4.csv,T8|Native|ESP32 mean time (s)
+Table 8,"Native: control jobs missed, %, ESP32",38.8,38.8,yes,v50/esp32_ota4.csv,T8|Native|ESP32 control jobs missed (%)
+Table 8,"Idle: valid images, ESP32",9 of 9,9 of 9,yes,v50/esp32_ota4.csv,T8|Idle|ESP32 valid images
+Table 8,"Idle: mean time of an update, s, ESP32",10.6,10.6,yes,v50/esp32_ota4.csv,T8|Idle|ESP32 mean time (s)
+Table 8,"Idle: control jobs missed, %, ESP32",32.1,32.1,yes,v50/esp32_ota4.csv,T8|Idle|ESP32 control jobs missed (%)
+Table 8,"Fixed: valid images, ESP32",9 of 9,9 of 9,yes,v50/esp32_ota4.csv,T8|Fixed|ESP32 valid images
+Table 8,"Fixed: mean time of an update, s, ESP32",14.3,14.3,yes,v50/esp32_ota4.csv,T8|Fixed|ESP32 mean time (s)
+Table 8,"Fixed: control jobs missed, %, ESP32",0,0,yes,v50/esp32_ota4.csv,T8|Fixed|ESP32 control jobs missed (%)
+Table 8,"FlashGate: valid images, ESP32",9 of 9,9 of 9,yes,v50/esp32_ota4.csv,T8|FlashGate|ESP32 valid images
+Table 8,"FlashGate: mean time of an update, s, ESP32",9.5,9.5,yes,v50/esp32_ota4.csv,T8|FlashGate|ESP32 mean time (s)
+Table 8,"FlashGate: control jobs missed, %, ESP32",0,0,yes,v50/esp32_ota4.csv,T8|FlashGate|ESP32 control jobs missed (%)
+Section 7,"updates over Wi-Fi, unchanged driver: control jobs missed, %, ESP32",39,39,yes,v50/esp32_ota4.csv,OTA_NAT_E32
+Section 7,"updates over Wi-Fi: time with FlashGate over the unchanged driver, ESP32",1.09,1.09,yes,v50/esp32_ota4.csv,OTA_REL_E32
+Section 7,"updates over Wi-Fi: jobs of all tasks missed with FlashGate, ESP32",,0,,v50/esp32_ota4.csv,OTA_OK_E32
+Section 7,first series with 100 µs: jobs missed and run,,"7 of 10,075",,v50/s3_ota.csv v50/esp32_ota.csv,OTA100
+Section 7,"late by at most, µs",,35,,v50/s3_ota.csv v50/esp32_ota.csv,OTA100_L
+Section 7,kind of the late jobs (P = control job),,P,,v50/s3_ota.csv v50/esp32_ota.csv,OTA100_K
+Section 7,hardware suspend: deadlines of the CNN missed during the update,197,197,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,HW_CNNM
+Section 7,jobs of the CNN in these runs,200,200,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,HW_CNNN
+Section 7,"mean response time of the CNN without flash work, ms",15,15,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,HW_CNN0
+Section 7,"the same during the update with hardware suspend, ms","1,057","1,057",yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,HW_CNN1
+Section 7,hardware suspend: jobs of the control loop and the classifier missed,,0,,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,HW_OTHER
+Section 7,"hardware suspend: update speed in the application set, KB/s",31,31,yes,v70/s3_hw_app_new_INCOMPLETE.csv v70/s3_hw_app_new2_INCOMPLETE.csv v70/s3_hw_blk_new.csv,HW_V_APP
+Section 7,"hardware suspend: median update speed in the random sets, KB/s",104,104,yes,v70/s3_hw_rand2.csv,HW_V_RAND
+Section 7,hardware suspend: jobs missed in the random sets,,0,,v70/s3_hw_rand2.csv,HW_RAND
+Section 7,earlier series: deadlines of the CNN missed during the update,294,294,yes,v50/s3_hw_app_r1.csv v50/s3_hw_app_r2.csv v50/s3_hw_app_r3.csv,HW_CNNM0
+Section 7,jobs of the CNN in these runs,300,300,yes,v50/s3_hw_app_r1.csv v50/s3_hw_app_r2.csv v50/s3_hw_app_r3.csv,HW_CNNN0
+Section 7,earlier series: jobs of the control loop and the classifier missed,,0,,v50/s3_hw_app_r1.csv v50/s3_hw_app_r2.csv v50/s3_hw_app_r3.csv,HW_OTHER0
+Section 7,earlier series: runs of 10 s per load,,3,,v50/s3_hw_app_r1.csv v50/s3_hw_app_r2.csv v50/s3_hw_app_r3.csv,HW_RUNS0
+Section 7,hardware suspend: jobs of the CNN with weights in RAM missed,,0,,v50/s3_hw_mlp.csv,HW_RAM
+Section 7,"external RAM: longest response time of the control loop, ms",0.04,0.04,yes,v70/s3_xr_app.csv v70/s3_xr_app_2.csv v70/s3_xr_app_3.csv,XR_RESP
+Section 7,"external RAM: jobs missed, application set and random sets",,0,,v70/s3_xr_app.csv v70/s3_xr_app_2.csv v70/s3_xr_app_3.csv v70/s3_xr_rand.csv,XR_MISS
+Section 7,"external RAM: update speed, load upd, KB/s",109,109,yes,v70/s3_xr_app.csv v70/s3_xr_app_2.csv v70/s3_xr_app_3.csv,XR_V_UPD
+Section 7,"external RAM: update speed, load updblk, KB/s",261,261,yes,v70/s3_xr_app.csv v70/s3_xr_app_2.csv v70/s3_xr_app_3.csv,XR_V_BLK
+Section 7,"external RAM taken by the copy of the program, MB",1,1,yes,v70/s3_psram_chip.csv v70/s3_xr_app.csv,XR_MB
+Section 7,"external RAM: direct reads during an erase with wrong values, %",99,99,yes,v70/s3_xr_miss.csv,XR_READ
+Section 7,external RAM: wrong results of the CNN with directly mapped weights during an update,278,278,yes,v70/s3_xr_xapp.csv,XR_WRONG
+Section 7,all results in these runs,301,301,yes,v70/s3_xr_xapp.csv,XR_WALL
+Section 7,"interrupt test, unchanged driver: longest delay of a sample, ms",39,39,yes,v50/s3_isr_r2.csv v50/s3_isr_r3.csv v50/esp32_isr_r2.csv v50/esp32_isr_r3.csv,ISR_NMAX
+Section 7,"interrupt test, unchanged driver, 0.5 ms: samples lost, %",91,91,yes,v50/s3_isr_r2.csv v50/s3_isr_r3.csv v50/esp32_isr_r2.csv v50/esp32_isr_r3.csv,ISR_NLOST
+Section 7,"interrupt test, FlashGate: samples lost",,0,,v50/s3_isr_r2.csv v50/s3_isr_r3.csv v50/esp32_isr_r2.csv v50/esp32_isr_r3.csv,ISR_FLOST
+Section 7,"interrupt test, FlashGate, 0.5 ms: longest delay, ms",0.32,0.32,yes,v50/s3_isr_r2.csv v50/s3_isr_r3.csv v50/esp32_isr_r2.csv v50/esp32_isr_r3.csv,ISR_FMAX
+Section 7,"interrupt test, FlashGate, 2 ms: longest delay, ms",1.8,1.8,yes,v50/s3_isr_r2.csv v50/s3_isr_r3.csv v50/esp32_isr_r2.csv v50/esp32_isr_r3.csv,ISR_F2
+Section 7,"interrupt test, FlashGate, 0.5 ms: update speed, KB/s, ESP32-S3",88,88,yes,v50/s3_isr_r2.csv v50/s3_isr_r3.csv,ISR_V_S3
+Section 7,"interrupt test, FlashGate, 0.5 ms: update speed, KB/s, ESP32",75,75,yes,v50/esp32_isr_r2.csv v50/esp32_isr_r3.csv,ISR_V_E32
+Section 7,"interrupt test, Gap, 0.5 ms: bytes stored",,0,,v50/s3_isr_r2.csv v50/s3_isr_r3.csv v50/esp32_isr_r2.csv v50/esp32_isr_r3.csv,ISR_G
+Section 7,"interrupt test, Gap: longest delay of a sample, µs",,27,,v50/s3_isr_r2.csv v50/s3_isr_r3.csv v50/esp32_isr_r2.csv v50/esp32_isr_r3.csv,ISR_GMAX
+Section 8,"sets without progress with shortest slices of 4 ms, ESP32-S3",14,14,yes,v70/s3_main_min.csv,SM_S3_Z
+Section 8,"the same with 2 ms, ESP32-S3",,1,,v70/s3_main_min.csv,SM_S3_2
+Section 8,"median speed with 1 ms at least as high as with 300 µs, ESP32-S3",,yes,,v70/s3_main_min.csv,SM_S3_1
+Section 8,"median speed with 4 ms lower by more than a third, ESP32-S3",,yes,,v70/s3_main_min.csv,SM_S3_4
+Section 8,"sets without progress with shortest slices of 4 ms, ESP32",15,15,yes,v70/esp32_main_min.csv,SM_E32_Z
+Section 8,"the same with 2 ms, ESP32",,1,,v70/esp32_main_min.csv,SM_E32_2
+Section 8,"median speed with 1 ms at least as high as with 300 µs, ESP32",,yes,,v70/esp32_main_min.csv,SM_E32_1
+Section 8,"median speed with 4 ms lower by more than a third, ESP32",,yes,,v70/esp32_main_min.csv,SM_E32_4
+Abstract,"jobs that ran beside flash work with FlashGate, none missed",8.5 million,8.5 million,yes,"all complete logs in v50, v60 and v70 with the final settings",TOTAL_JOBS
+Section 7,"slices and writes without the radio, in millions, none longer than allowed",9.1,9.1,yes,"all complete logs in v50, v60 and v70 with the final settings, without the updates over Wi-Fi",N_PIECES
+Abstract,"random task sets on the boards: 200, 50 with shorter deadlines, 60 with short periods, 100 sporadic, 200 on both cores",610,610,yes,v70/s3_main_r*.csv v70/s3_main_d.csv v70/s3_spor.csv v70/s3_two.csv,N_SETS
+Section 7,simulated runs with FlashGate on one or both cores,1.6 million,1.6 million,yes,simulation/summary.txt,SIM_P
+Section 7,"jobs in these runs, in billions, none missed",4.1,4.1,yes,simulation/summary.txt,SIM_JOBS
+Section 7,"simulated runs with Tolerance, in millions, no job missed",0.4,0.4,yes,simulation/summary.txt,SIM_TOLR
+Section 7,jobs missed with Gap although J is set to zero,,0,,simulation/summary.txt,SIM_GAPJ
+Section 7,"sets that lose jobs with J = 0, lowest, %, ESP32-S3",30,30,yes,simulation/summary.txt,SIM_J0S_LO
+Section 7,"the same, highest, %",47,47,yes,simulation/summary.txt,SIM_J0S_HI
+Section 7,"sets that lose jobs with J = 0, lowest, %, ESP32",10,10,yes,simulation/summary.txt,SIM_J0E_LO
+Section 7,"the same, highest, %",18,18,yes,simulation/summary.txt,SIM_J0E_HI
+Section 7,simulated runs that meet the condition of Theorem 2,1.06 million,1.06 million,yes,simulation/summary.txt,SIM_PC
+Section 7,"of these without progress, waits and requests above the bound",,0 0 0,,simulation/summary.txt,SIM_BAD
+Section 7,longest wait and request within 1% of the bound,,yes,,simulation/summary.txt,SIM_NEAR
+Section 7,"simulated speed of FlashGate over Gap, periodic sets, median, ESP32-S3",1.20,1.20,yes,simulation/speed_*_0.csv,SIM_W_S3
+Section 7,"the same with every second task sporadic, ESP32-S3",3.4,3.4,yes,simulation/speed_*_0.5.csv,SIM_SP_S3
+Section 7,"simulated speed of FlashGate over Gap, periodic sets, median, ESP32",1.28,1.28,yes,simulation/speed_*_0.csv,SIM_W_E32
+Section 7,"the same with every second task sporadic, ESP32",3.6,3.6,yes,simulation/speed_*_0.5.csv,SIM_SP_E32
+Section 7,"simulated gain of FlashGate over Tolerance, lowest median, %",3,3,yes,simulation/speed_*.csv,SIM_T_LO
+Section 7,"the same, highest median, %",5,5,yes,simulation/speed_*.csv,SIM_T_HI
+Section 7,"simulated sets without progress with Tolerance, %",4.7,4.7,yes,simulation/speed_*.csv,SIM_Z_TOL
+Section 7,"the same with FlashGate, %",0.3,0.3,yes,simulation/speed_*.csv,SIM_Z_FG
+Section 7,most of the sets without progress with Tolerance have a utilization above 0.75,,yes,,simulation/speed_*.csv,SIM_Z_U
+Section 7,"sets in which the exact slack is more than 1% faster, lowest, %",9,9,yes,simulation/speed_*.csv,EXS_LO
+Section 7,"the same, highest, %",13,13,yes,simulation/speed_*.csv,EXS_HI
+Section 1,simulated runs of all kinds,2.4 million,2.4 million,yes,simulation/summary.txt simulation/speed_*.csv,SIM_ALL
+Section 7,"simulated sets with a utilization of 0.10 to 0.75 that meet the condition, %, ESP32-S3",95,95,yes,simulation/share_by_utilization.csv,P_U75_S3
+Section 7,"simulated sets with a utilization of 0.10 to 0.75 that meet the condition, %, ESP32",86,86,yes,simulation/share_by_utilization.csv,P_U75_E32
+Section 7,"simulated against measured median speed on the sets of the boards, largest difference, %, rounded up",4,4,yes,simulation/board_sets_s3.csv simulation/board_sets_esp32.csv v70/s3_main_r1.csv v70/s3_main_r2.csv v70/s3_main_r3.csv v70/s3_main_r4.csv v70/esp32_main_r1.csv v70/esp32_main_r2.csv v70/esp32_main_r3.csv v70/esp32_main_r4.csv,SIM_DEV
+Section 3,cases of the exhaustive check,1.8 million,1.8 million,yes,exhaustive_check/out.txt exhaustive_check/out2.txt,EX_SETS
+Section 3,states visited,3.0 billion,3.0 billion,yes,exhaustive_check/out.txt exhaustive_check/out2.txt,EX_STATES
+Section 3,largest number of tasks in the exhaustive check,four,four,yes,exhaustive_check/out.txt exhaustive_check/out2.txt,EX_N
+Section 3,cases with a missed deadline or a wait above its bound,,0,,exhaustive_check/out.txt exhaustive_check/out2.txt,EX_VIOL
