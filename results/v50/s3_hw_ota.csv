@@ -1,0 +1,72 @@
+RUN,ota 1076704 3,uptime_ms,1169,version,4.3
+META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,172304,temp,33.7
+META,limits,100,100,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,0
+MODEL,mlp,100,differ,0,cnn,40,differ,0
+HEAD,T,cond,exp,mode,load,task,kind,T_us,D_us,C_us,bound_us,jobs,missed,unfinished,worst_us,mean_us,p99_us,cmax_us,longest_miss_run,early,wrong_labels
+HEAD,S,cond,exp,mode,load,dur_ms,reads,writes,erases,slices,bytes_written,load_bytes,load_errors,refused,errors,over_limit,max_call_us,max_wait_us,max_decide_us,wait_ms,erase_active_ms
+C,spin_per_us,23.878,mlp,691,pend,31,cnn_flash,14149,cnn_ram,13499
+NET,rssi,-32
+HEAD,O,cond,how,mode,round,ok,where,total_ms
+E (45934) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,0,ota,hwsuspend,ota_begin,0,P,5000,5000,31,72,2930,1,0,5192,169,1406,3989,1,10,0
+T,0,ota,hwsuspend,ota_begin,1,M,20000,20000,691,765,733,0,0,5979,1072,3125,1635,0,0,0
+T,0,ota,hwsuspend,ota_begin,2,F,100000,100000,14149,14896,146,146,58,5981871,3422675,209375,306276,88,0,0
+S,0,ota,hwsuspend,ota_begin,14648,0,0,2,0,0,1076704,1,0,0,0,14571155,0,0,0,0
+P,0,hwsuspend,ota_begin,0.01658,0.04305,0,14.65
+O,0,ota_begin,hwsuspend,0,0,write,14649
+E (48793) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,1,ota,hwsuspend,ota_seq,0,P,5000,5000,31,72,28,0,0,3563,442,3593,2881,0,0,0
+T,1,ota,hwsuspend,ota_seq,1,M,20000,20000,691,765,7,0,0,3907,1566,4375,1509,0,0,0
+T,1,ota,hwsuspend,ota_seq,2,F,100000,100000,14149,14896,1,1,0,131824,131824,134375,130991,1,0,0
+S,1,ota,hwsuspend,ota_seq,135,0,0,1,0,0,1076704,1,0,0,0,121935,0,0,0,0
+P,1,hwsuspend,ota_seq,0.02139,0.03193,0,0.14
+O,1,ota_seq,hwsuspend,0,0,write,135
+T,2,ota,hwsuspend,ota_update,0,P,5000,5000,31,72,5,0,0,92,77,156,79,0,0,0
+T,2,ota,hwsuspend,ota_update,1,M,20000,20000,691,765,2,0,0,813,802,1250,700,0,0,0
+T,2,ota,hwsuspend,ota_update,2,F,100000,100000,14149,14896,1,0,0,15740,15740,18750,14938,0,0,0
+S,2,ota,hwsuspend,ota_update,23,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,2,hwsuspend,ota_update,0.00606,0.00924,0,0.03
+O,2,ota_update,hwsuspend,0,0,write,24
+E (86919) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,3,ota,hwsuspend,ota_begin,0,P,5000,5000,31,72,2977,0,0,4547,193,1875,3252,0,8,0
+T,3,ota,hwsuspend,ota_begin,1,M,20000,20000,691,765,744,0,0,3960,1097,3125,1591,0,2,0
+T,3,ota,hwsuspend,ota_begin,2,F,100000,100000,14149,14896,148,148,62,6376950,3639296,209375,323604,86,0,0
+S,3,ota,hwsuspend,ota_begin,14880,0,0,1,0,0,1076704,1,0,0,0,14872563,0,0,0,0
+P,3,hwsuspend,ota_begin,0.01652,0.04304,0,14.89
+O,3,ota_begin,hwsuspend,1,0,write,14880
+E (89773) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,4,ota,hwsuspend,ota_seq,0,P,5000,5000,31,72,27,0,0,2328,317,2343,1994,0,1,0
+T,4,ota,hwsuspend,ota_seq,1,M,20000,20000,691,765,7,0,0,2560,1557,3125,1619,0,0,0
+T,4,ota,hwsuspend,ota_seq,2,F,100000,100000,14149,14896,1,1,0,129711,129711,131250,128910,1,0,0
+S,4,ota,hwsuspend,ota_seq,132,0,0,1,0,0,1076704,1,0,0,0,120217,0,0,0,0
+P,4,hwsuspend,ota_seq,0.02085,0.03142,0,0.13
+O,4,ota_seq,hwsuspend,1,0,write,133
+T,5,ota,hwsuspend,ota_update,0,P,5000,5000,31,72,6,0,0,89,62,156,78,0,0,0
+T,5,ota,hwsuspend,ota_update,1,M,20000,20000,691,765,2,0,0,850,820,1250,705,0,0,0
+T,5,ota,hwsuspend,ota_update,2,F,100000,100000,14149,14896,1,0,0,15609,15609,15625,14807,0,0,0
+S,5,ota,hwsuspend,ota_update,25,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,5,hwsuspend,ota_update,0.00693,0.01101,0,0.03
+O,5,ota_update,hwsuspend,1,0,write,26
+E (127942) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,6,ota,hwsuspend,ota_begin,0,P,5000,5000,31,72,2962,0,0,4575,179,1406,2105,0,9,0
+T,6,ota,hwsuspend,ota_begin,1,M,20000,20000,691,765,741,0,0,4934,1103,3750,1642,0,3,0
+T,6,ota,hwsuspend,ota_begin,2,F,100000,100000,14149,14896,148,148,62,6317091,3673482,209375,306941,86,0,0
+S,6,ota,hwsuspend,ota_begin,14807,0,0,1,0,0,1076704,1,0,0,0,14798154,0,0,0,0
+P,6,hwsuspend,ota_begin,0.01654,0.04305,0,14.81
+O,6,ota_begin,hwsuspend,2,0,write,14808
+E (130800) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,7,ota,hwsuspend,ota_seq,0,P,5000,5000,31,72,27,0,0,2221,308,2343,2220,0,0,0
+T,7,ota,hwsuspend,ota_seq,1,M,20000,20000,691,765,7,0,0,1636,1213,1875,1525,0,0,0
+T,7,ota,hwsuspend,ota_seq,2,F,100000,100000,14149,14896,1,1,0,128903,128903,131250,128101,1,0,0
+S,7,ota,hwsuspend,ota_seq,132,0,0,1,0,0,1076704,1,0,0,0,119399,0,0,0,0
+P,7,hwsuspend,ota_seq,0.02088,0.03147,0,0.14
+O,7,ota_seq,hwsuspend,2,0,write,132
+T,8,ota,hwsuspend,ota_update,0,P,5000,5000,31,72,7,0,0,87,60,156,76,0,0,0
+T,8,ota,hwsuspend,ota_update,1,M,20000,20000,691,765,2,0,0,790,784,1250,697,0,0,0
+T,8,ota,hwsuspend,ota_update,2,F,100000,100000,14149,14896,1,0,0,15623,15623,15625,14823,0,0,0
+S,8,ota,hwsuspend,ota_update,29,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,8,hwsuspend,ota_update,0.00786,0.01288,0,0.04
+O,8,ota_update,hwsuspend,2,0,write,30
+META,heap,109296,temp,40.7
+END

@@ -1,0 +1,16 @@
+RUN,random 36 1 90000 4,uptime_ms,1179,version,4.4
+META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,172376,temp,25.7
+META,limits,100,100,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,1
+MODEL,mlp,100,differ,0,cnn,40,differ,0
+HEAD,T,cond,exp,mode,load,task,kind,T_us,D_us,C_us,bound_us,jobs,missed,unfinished,worst_us,mean_us,p99_us,cmax_us,longest_miss_run,early,wrong_labels
+HEAD,S,cond,exp,mode,load,dur_ms,reads,writes,erases,slices,bytes_written,load_bytes,load_errors,refused,errors,over_limit,max_call_us,max_wait_us,max_decide_us,wait_ms,erase_active_ms
+C,spin_per_us,23.872,mlp,691,pend,31,cnn_flash,14158,cnn_ram,13499
+T,0,rand36,sliced,upd,0,S,2000,2000,100,145,45000,0,0,1906,857,1875,2344,0,22532,0
+T,0,rand36,sliced,upd,1,S,16000,16000,2253,2405,5624,0,0,15568,7548,16000,15014,0,2,0
+T,0,rand36,sliced,upd,2,S,25000,25000,4289,4543,3600,0,0,24578,15712,25000,22876,0,81,0
+T,0,rand36,sliced,upd,3,S,40000,40000,231,282,2250,0,0,34032,14969,35000,11103,0,0,0
+T,0,rand36,sliced,upd,4,S,50000,50000,6998,7387,1800,0,0,44287,42378,45312,22828,0,0,0
+S,0,rand36,sliced,upd,90000,0,5607,1350,20964,5529600,5529600,0,0,0,0,3840,15064,29,45985,34414
+META,heap,129684,temp,29.7
+END

@@ -1,0 +1,252 @@
+RUN,ota 1076704 3,uptime_ms,1178,version,4.4
+META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,172376,temp,32.7
+META,limits,100,100,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,0
+MODEL,mlp,100,differ,0,cnn,40,differ,0
+HEAD,T,cond,exp,mode,load,task,kind,T_us,D_us,C_us,bound_us,jobs,missed,unfinished,worst_us,mean_us,p99_us,cmax_us,longest_miss_run,early,wrong_labels
+HEAD,S,cond,exp,mode,load,dur_ms,reads,writes,erases,slices,bytes_written,load_bytes,load_errors,refused,errors,over_limit,max_call_us,max_wait_us,max_decide_us,wait_ms,erase_active_ms
+C,spin_per_us,23.878,mlp,691,pend,31,cnn_flash,14158,cnn_ram,13499
+NET,rssi,-56
+HEAD,O,cond,how,mode,round,ok,where,total_ms
+E (32991) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,0,ota,native,ota_begin,0,P,5000,5000,31,72,559,535,0,151719,71014,10468,143412,30,2,0
+T,0,ota,native,ota_begin,1,M,20000,20000,691,765,139,138,105,2247661,1317511,41875,565788,33,0,0
+T,0,ota,native,ota_begin,2,F,100000,100000,14158,14905,27,27,27,0,0,3125,0,0,0,0
+S,0,ota,native,ota_begin,2793,0,0,2,0,0,1076704,1,0,0,0,2753036,0,0,0,0
+P,0,native,ota_begin,0.22314,0.60612,13,2.80
+O,0,ota_begin,native,0,0,write,2794
+E (39027) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,1,ota,idle,ota_begin,0,P,5000,5000,31,72,666,529,0,148792,59421,10468,1018,29,18,0
+T,1,ota,idle,ota_begin,1,M,20000,20000,691,765,166,130,3,147197,65675,41875,841,7,2,0
+T,1,ota,idle,ota_begin,2,F,100000,100000,14158,14905,33,14,1,164112,91493,165625,15091,1,0,0
+S,1,ota,idle,ota_begin,3328,0,0,19,0,0,1076704,1,0,0,0,150244,36167,21,581,0
+P,1,idle,ota_begin,0.17051,0.60599,7,3.33
+O,1,ota_begin,idle,0,0,write,3329
+E (48295) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,2,ota,fixed,ota_begin,0,P,5000,5000,31,72,1312,0,0,1068,279,625,95,0,115,0
+T,2,ota,fixed,ota_begin,1,M,20000,20000,691,765,328,0,0,1825,1365,1875,1692,0,20,0
+T,2,ota,fixed,ota_begin,2,F,100000,100000,14158,14905,66,0,0,31787,30958,34375,30617,0,0,0
+S,2,ota,fixed,ota_begin,6559,0,0,19,3281,0,1076704,1,0,0,0,1011,20,8,17,3038
+P,2,fixed,ota_begin,0.01849,0.04011,0,6.56
+O,2,ota_begin,fixed,0,0,write,6559
+E (54410) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,3,ota,sliced,ota_begin,0,P,5000,5000,31,72,674,1,0,5001,2856,5000,5344,1,460,0
+T,3,ota,sliced,ota_begin,1,M,20000,20000,691,765,169,0,0,19767,15929,20000,20154,0,11,0
+T,3,ota,sliced,ota_begin,2,F,100000,100000,14158,14905,33,0,0,98164,97867,100000,91033,0,0,0
+S,3,ota,sliced,ota_begin,3365,0,0,19,534,0,1076704,1,0,0,0,9998,15072,35,576,2709
+P,3,sliced,ota_begin,0.01988,0.03954,0,3.37
+O,3,ota_begin,sliced,0,0,write,3366
+E (57177) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,4,ota,native,ota_seq,0,P,5000,5000,31,72,10,4,0,22268,6192,10468,222,4,0,0
+T,4,ota,native,ota_seq,1,M,20000,20000,691,765,3,1,0,23097,9251,23125,714,1,0,0
+T,4,ota,native,ota_seq,2,F,100000,100000,14158,14905,1,0,0,15238,15238,15625,14402,0,0,0
+S,4,ota,native,ota_seq,48,0,0,1,0,0,1076704,1,0,0,0,26854,0,0,0,0
+P,4,native,ota_seq,0.01100,0.01867,0,0.05
+O,4,ota_seq,native,0,0,write,48
+E (68028) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,5,ota,idle,ota_seq,0,P,5000,5000,31,72,10,5,0,25113,7634,10468,246,5,0,0
+T,5,ota,idle,ota_seq,1,M,20000,20000,691,765,3,1,0,25958,11155,26250,711,1,0,0
+T,5,ota,idle,ota_seq,2,F,100000,100000,14158,14905,1,0,0,15182,15182,15625,14379,0,0,0
+S,5,ota,idle,ota_seq,49,0,0,1,0,0,1076704,1,0,0,0,26268,22,12,0,0
+P,5,idle,ota_seq,0.01105,0.01878,0,0.05
+O,5,ota_seq,idle,0,0,write,49
+E (78878) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,6,ota,fixed,ota_seq,0,P,5000,5000,31,72,17,0,0,1026,255,1093,86,0,1,0
+T,6,ota,fixed,ota_seq,1,M,20000,20000,691,765,5,0,0,2761,1386,3125,1687,0,0,0
+T,6,ota,fixed,ota_seq,2,F,100000,100000,14158,14905,1,0,0,16696,16696,18750,15839,0,0,0
+S,6,ota,fixed,ota_seq,81,0,0,1,31,0,1076704,1,0,0,0,1017,26,10,0,28
+P,6,fixed,ota_seq,0.01594,0.02347,0,0.09
+O,6,ota_seq,fixed,0,0,write,81
+E (89593) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,7,ota,sliced,ota_seq,0,P,5000,5000,31,72,10,0,0,4985,1443,5000,115,0,1,0
+T,7,ota,sliced,ota_seq,1,M,20000,20000,691,765,3,0,0,5753,3815,6250,712,0,0,0
+T,7,ota,sliced,ota_seq,2,F,100000,100000,14158,14905,1,0,0,15670,15670,18750,14836,0,0,0
+S,7,ota,sliced,ota_seq,48,0,0,1,3,0,1076704,1,0,0,0,8970,44,30,0,25
+P,7,sliced,ota_seq,0.01083,0.01794,0,0.05
+O,7,ota_seq,sliced,0,0,write,48
+T,8,ota,native,ota_update,0,P,5000,5000,31,72,7,0,0,96,58,156,83,0,0,0
+T,8,ota,native,ota_update,1,M,20000,20000,691,765,2,0,0,827,824,1250,709,0,0,0
+T,8,ota,native,ota_update,2,F,100000,100000,14158,14905,1,0,0,15156,15156,15625,14324,0,0,0
+S,8,ota,native,ota_update,34,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,8,native,ota_update,0.00787,0.01289,0,0.04
+O,8,ota_update,native,0,0,write,34
+T,9,ota,idle,ota_update,0,P,5000,5000,31,72,7,0,0,84,55,156,76,0,0,0
+T,9,ota,idle,ota_update,1,M,20000,20000,691,765,2,0,0,792,790,1250,698,0,0,0
+T,9,ota,idle,ota_update,2,F,100000,100000,14158,14905,1,0,0,15179,15179,15625,14376,0,0,0
+S,9,ota,idle,ota_update,32,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,9,idle,ota_update,0.00786,0.01288,0,0.04
+O,9,ota_update,idle,0,0,write,32
+T,10,ota,fixed,ota_update,0,P,5000,5000,31,72,6,0,0,90,67,156,78,0,0,0
+T,10,ota,fixed,ota_update,1,M,20000,20000,691,765,2,0,0,833,813,1250,702,0,0,0
+T,10,ota,fixed,ota_update,2,F,100000,100000,14158,14905,1,0,0,15418,15418,15625,14613,0,0,0
+S,10,ota,fixed,ota_update,27,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,10,fixed,ota_update,0.00693,0.01101,0,0.03
+O,10,ota_update,fixed,0,0,write,27
+T,11,ota,sliced,ota_update,0,P,5000,5000,31,72,6,0,0,97,61,156,86,0,0,0
+T,11,ota,sliced,ota_update,1,M,20000,20000,691,765,2,0,0,823,804,1250,704,0,0,0
+T,11,ota,sliced,ota_update,2,F,100000,100000,14158,14905,1,0,0,15673,15673,18750,14839,0,0,0
+S,11,ota,sliced,ota_update,25,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,11,sliced,ota_update,0.00693,0.01101,0,0.03
+O,11,ota_update,sliced,0,0,write,25
+E (146294) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,12,ota,native,ota_begin,0,P,5000,5000,31,72,549,525,0,146566,70963,10468,990,29,3,0
+T,12,ota,native,ota_begin,1,M,20000,20000,691,765,137,136,103,2140634,1025032,41875,289740,33,0,0
+T,12,ota,native,ota_begin,2,F,100000,100000,14158,14905,27,27,27,0,0,3125,0,0,0,0
+S,12,ota,native,ota_begin,2743,0,0,1,0,0,1076704,1,0,0,0,2735858,0,0,0,0
+P,12,native,ota_begin,0.20489,0.60723,13,2.75
+O,12,ota_begin,native,1,0,write,2743
+E (152268) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,13,ota,idle,ota_begin,0,P,5000,5000,31,72,652,517,0,144199,57564,10468,981,28,20,0
+T,13,ota,idle,ota_begin,1,M,20000,20000,691,765,162,118,1,146896,60698,41875,147133,7,2,0
+T,13,ota,idle,ota_begin,2,F,100000,100000,14158,14905,32,13,0,152769,83012,153125,15130,1,0,0
+S,13,ota,idle,ota_begin,3258,0,0,19,0,0,1076704,1,0,0,0,146021,36168,12,579,0
+P,13,idle,ota_begin,0.20042,0.60725,7,3.26
+O,13,ota_begin,idle,1,0,write,3259
+E (161488) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,14,ota,fixed,ota_begin,0,P,5000,5000,31,72,1303,0,0,741,278,625,83,0,133,0
+T,14,ota,fixed,ota_begin,1,M,20000,20000,691,765,326,0,0,2785,1313,1875,2671,0,32,0
+T,14,ota,fixed,ota_begin,2,F,100000,100000,14158,14905,65,0,0,31606,30890,34375,29947,0,0,0
+S,14,ota,fixed,ota_begin,6513,0,0,19,3259,0,1076704,1,0,0,0,1012,30,9,17,3017
+P,14,fixed,ota_begin,0.01855,0.04009,0,6.52
+O,14,ota_begin,fixed,1,0,write,6513
+E (167578) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,15,ota,sliced,ota_begin,0,P,5000,5000,31,72,676,1,0,5002,2837,5000,5346,1,472,0
+T,15,ota,sliced,ota_begin,1,M,20000,20000,691,765,169,0,0,19747,15979,20000,20199,0,8,0
+T,15,ota,sliced,ota_begin,2,F,100000,100000,14158,14905,33,0,0,98154,97749,100000,88550,0,0,0
+S,15,ota,sliced,ota_begin,3375,0,0,19,540,0,1076704,1,0,0,0,10309,15090,45,576,2718
+P,15,sliced,ota_begin,0.01977,0.03951,0,3.38
+O,15,ota_begin,sliced,1,0,write,3375
+E (170344) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,16,ota,native,ota_seq,0,P,5000,5000,31,72,10,4,0,24213,7163,10468,217,4,0,0
+T,16,ota,native,ota_seq,1,M,20000,20000,691,765,3,1,0,20127,7253,20625,802,1,0,0
+T,16,ota,native,ota_seq,2,F,100000,100000,14158,14905,1,0,0,43599,43599,43750,42794,0,0,0
+S,16,ota,native,ota_seq,45,0,0,1,0,0,1076704,1,0,0,0,28306,0,0,0,0
+P,16,native,ota_seq,0.01123,0.01934,0,0.05
+O,16,ota_seq,native,1,0,write,45
+E (181229) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,17,ota,idle,ota_seq,0,P,5000,5000,31,72,10,4,0,21382,5755,10468,198,4,0,0
+T,17,ota,idle,ota_seq,1,M,20000,20000,691,765,3,1,0,22213,8670,22500,712,1,0,0
+T,17,ota,idle,ota_seq,2,F,100000,100000,14158,14905,1,0,0,15471,15471,15625,14624,0,0,0
+S,17,ota,idle,ota_seq,44,0,0,1,0,0,1076704,1,0,0,0,25146,2911,20,2,0
+P,17,idle,ota_seq,0.01100,0.01865,0,0.05
+O,17,ota_seq,idle,1,0,write,45
+E (192088) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,18,ota,fixed,ota_seq,0,P,5000,5000,31,72,17,0,0,636,259,781,79,0,2,0
+T,18,ota,fixed,ota_seq,1,M,20000,20000,691,765,5,0,0,1328,1100,1875,702,0,0,0
+T,18,ota,fixed,ota_seq,2,F,100000,100000,14158,14905,1,0,0,15387,15387,15625,14583,0,0,0
+S,18,ota,fixed,ota_seq,81,0,0,1,30,0,1076704,1,0,0,0,1012,25,12,0,27
+P,18,fixed,ota_seq,0.01595,0.02348,0,0.09
+O,18,ota_seq,fixed,1,0,write,81
+E (202905) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,19,ota,sliced,ota_seq,0,P,5000,5000,31,72,10,1,0,5011,1570,5156,120,1,0,0
+T,19,ota,sliced,ota_seq,1,M,20000,20000,691,765,3,0,0,833,772,1250,706,0,0,0
+T,19,ota,sliced,ota_seq,2,F,100000,100000,14158,14905,1,0,0,32368,32368,34375,31524,0,0,0
+S,19,ota,sliced,ota_seq,48,0,0,1,4,0,1076704,1,0,0,0,9015,52,36,0,26
+P,19,sliced,ota_seq,0.01095,0.01807,0,0.05
+O,19,ota_seq,sliced,1,0,write,48
+T,20,ota,native,ota_update,0,P,5000,5000,31,72,7,0,0,99,68,156,86,0,0,0
+T,20,ota,native,ota_update,1,M,20000,20000,691,765,2,0,0,842,817,1250,705,0,0,0
+T,20,ota,native,ota_update,2,F,100000,100000,14158,14905,1,0,0,15236,15236,15625,14433,0,0,0
+S,20,ota,native,ota_update,33,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,20,native,ota_update,0.00787,0.01289,0,0.04
+O,20,ota_update,native,1,0,write,34
+T,21,ota,idle,ota_update,0,P,5000,5000,31,72,5,0,0,99,77,156,86,0,0,0
+T,21,ota,idle,ota_update,1,M,20000,20000,691,765,2,0,0,855,835,1250,706,0,0,0
+T,21,ota,idle,ota_update,2,F,100000,100000,14158,14905,1,0,0,15575,15575,15625,14748,0,0,0
+S,21,ota,idle,ota_update,23,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,21,idle,ota_update,0.00606,0.00924,0,0.03
+O,21,ota_update,idle,1,0,write,23
+T,22,ota,fixed,ota_update,0,P,5000,5000,31,72,5,0,0,92,66,156,78,0,0,0
+T,22,ota,fixed,ota_update,1,M,20000,20000,691,765,2,0,0,819,806,1250,700,0,0,0
+T,22,ota,fixed,ota_update,2,F,100000,100000,14158,14905,1,0,0,15521,15521,15625,14717,0,0,0
+S,22,ota,fixed,ota_update,23,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,22,fixed,ota_update,0.00606,0.00923,0,0.03
+O,22,ota_update,fixed,1,0,write,24
+T,23,ota,sliced,ota_update,0,P,5000,5000,31,72,6,0,0,90,64,156,78,0,0,0
+T,23,ota,sliced,ota_update,1,M,20000,20000,691,765,2,0,0,818,802,1250,698,0,0,0
+T,23,ota,sliced,ota_update,2,F,100000,100000,14158,14905,1,0,0,15635,15635,18750,14807,0,0,0
+S,23,ota,sliced,ota_update,29,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,23,sliced,ota_update,0.00693,0.01101,0,0.03
+O,23,ota_update,sliced,1,0,write,29
+E (259813) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,24,ota,native,ota_begin,0,P,5000,5000,31,72,549,522,0,151417,70680,10468,1014,30,7,0
+T,24,ota,native,ota_begin,1,M,20000,20000,691,765,137,136,104,2160807,1052317,41875,153043,32,0,0
+T,24,ota,native,ota_begin,2,F,100000,100000,14158,14905,27,27,27,0,0,3125,0,0,0,0
+S,24,ota,native,ota_begin,2742,0,0,1,0,0,1076704,1,0,0,0,2734413,0,0,0,0
+P,24,native,ota_begin,0.24039,0.60708,13,2.75
+O,24,ota_begin,native,2,0,write,2743
+E (265858) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,25,ota,idle,ota_begin,0,P,5000,5000,31,72,666,530,0,148809,59555,10468,995,29,18,0
+T,25,ota,idle,ota_begin,1,M,20000,20000,691,765,166,126,4,146650,64329,41875,756,7,1,0
+T,25,ota,idle,ota_begin,2,F,100000,100000,14158,14905,33,14,1,164843,90149,165625,15177,1,0,0
+S,25,ota,idle,ota_begin,3326,0,0,19,0,0,1076704,1,0,0,0,151140,36989,17,580,0
+P,25,idle,ota_begin,0.16981,0.60692,8,3.33
+O,25,ota_begin,idle,2,0,write,3326
+E (275115) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,26,ota,fixed,ota_begin,0,P,5000,5000,31,72,1310,0,0,1055,281,781,1051,0,103,0
+T,26,ota,fixed,ota_begin,1,M,20000,20000,691,765,328,0,0,1785,1366,1875,1692,0,25,0
+T,26,ota,fixed,ota_begin,2,F,100000,100000,14158,14905,66,0,0,32044,31002,34375,30684,0,0,0
+S,26,ota,fixed,ota_begin,6546,0,0,19,3275,0,1076704,1,0,0,0,1012,30,10,17,3032
+P,26,fixed,ota_begin,0.01851,0.04011,0,6.55
+O,26,ota_begin,fixed,2,0,write,6546
+E (281284) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,27,ota,sliced,ota_begin,0,P,5000,5000,31,72,682,2,0,5002,2860,5000,5338,1,475,0
+T,27,ota,sliced,ota_begin,1,M,20000,20000,691,765,171,0,0,19763,15852,20000,19924,0,4,0
+T,27,ota,sliced,ota_begin,2,F,100000,100000,14158,14905,34,0,0,98210,97796,100000,88552,0,0,0
+S,27,ota,sliced,ota_begin,3407,0,0,19,546,0,1076704,1,0,0,0,9918,15122,47,593,2734
+P,27,sliced,ota_begin,0.01973,0.03938,0,3.41
+O,27,ota_begin,sliced,2,0,write,3408
+E (284052) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,28,ota,native,ota_seq,0,P,5000,5000,31,72,10,4,0,22973,6539,10468,232,4,1,0
+T,28,ota,native,ota_seq,1,M,20000,20000,691,765,3,1,0,23793,9719,24375,707,1,0,0
+T,28,ota,native,ota_seq,2,F,100000,100000,14158,14905,1,0,0,15207,15207,15625,14388,0,0,0
+S,28,ota,native,ota_seq,47,0,0,1,0,0,1076704,1,0,0,0,26896,0,0,0,0
+P,28,native,ota_seq,0.01091,0.01854,0,0.05
+O,28,ota_seq,native,2,0,write,47
+E (294986) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,29,ota,idle,ota_seq,0,P,5000,5000,31,72,10,4,0,22254,6186,10468,220,4,0,0
+T,29,ota,idle,ota_seq,1,M,20000,20000,691,765,3,1,0,23073,9237,23125,714,1,0,0
+T,29,ota,idle,ota_seq,2,F,100000,100000,14158,14905,1,0,0,15495,15495,15625,14666,0,0,0
+S,29,ota,idle,ota_seq,47,0,0,1,0,0,1076704,1,0,0,0,25100,22,12,0,0
+P,29,idle,ota_seq,0.01100,0.01867,0,0.05
+O,29,ota_seq,idle,2,0,write,47
+E (305903) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,30,ota,fixed,ota_seq,0,P,5000,5000,31,72,16,0,0,637,232,781,87,0,2,0
+T,30,ota,fixed,ota_seq,1,M,20000,20000,691,765,4,0,0,1769,1138,1875,1682,0,1,0
+T,30,ota,fixed,ota_seq,2,F,100000,100000,14158,14905,1,0,0,17473,17473,18750,16631,0,0,0
+S,30,ota,fixed,ota_seq,74,0,0,1,29,0,1076704,1,0,0,0,1012,20,6,0,26
+P,30,fixed,ota_seq,0.01542,0.02312,0,0.08
+O,30,ota_seq,fixed,2,0,write,75
+E (316744) esp_ota_ops: OTA image has invalid magic byte (expected 0xE9, saw 0x2d)
+T,31,ota,sliced,ota_seq,0,P,5000,5000,31,72,10,1,0,5035,1533,5156,120,1,1,0
+T,31,ota,sliced,ota_seq,1,M,20000,20000,691,765,3,0,0,5377,2332,5625,5316,0,0,0
+T,31,ota,sliced,ota_seq,2,F,100000,100000,14158,14905,1,0,0,21778,21778,21875,20943,0,0,0
+S,31,ota,sliced,ota_seq,47,0,0,1,4,0,1076704,1,0,0,0,8310,75,59,0,25
+P,31,sliced,ota_seq,0.01082,0.01788,0,0.05
+O,31,ota_seq,sliced,2,0,write,47
+T,32,ota,native,ota_update,0,P,5000,5000,31,72,5,0,0,88,73,156,77,0,0,0
+T,32,ota,native,ota_update,1,M,20000,20000,691,765,2,0,0,837,833,1250,709,0,0,0
+T,32,ota,native,ota_update,2,F,100000,100000,14158,14905,1,0,0,15359,15359,15625,14516,0,0,0
+S,32,ota,native,ota_update,21,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,32,native,ota_update,0.00606,0.00924,0,0.03
+O,32,ota_update,native,2,0,write,22
+T,33,ota,idle,ota_update,0,P,5000,5000,31,72,5,0,0,93,71,156,81,0,0,0
+T,33,ota,idle,ota_update,1,M,20000,20000,691,765,2,0,0,833,813,1250,713,0,0,0
+T,33,ota,idle,ota_update,2,F,100000,100000,14158,14905,1,0,0,15653,15653,18750,14849,0,0,0
+S,33,ota,idle,ota_update,22,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,33,idle,ota_update,0.00606,0.00924,0,0.03
+O,33,ota_update,idle,2,0,write,23
+T,34,ota,fixed,ota_update,0,P,5000,5000,31,72,6,0,0,95,67,156,85,0,0,0
+T,34,ota,fixed,ota_update,1,M,20000,20000,691,765,2,0,0,824,815,1250,706,0,0,0
+T,34,ota,fixed,ota_update,2,F,100000,100000,14158,14905,1,0,0,15656,15656,18750,14821,0,0,0
+S,34,ota,fixed,ota_update,25,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,34,fixed,ota_update,0.00693,0.01101,0,0.03
+O,34,ota_update,fixed,2,0,write,26
+T,35,ota,sliced,ota_update,0,P,5000,5000,31,72,5,0,0,95,69,156,85,0,0,0
+T,35,ota,sliced,ota_update,1,M,20000,20000,691,765,2,0,0,850,821,1250,705,0,0,0
+T,35,ota,sliced,ota_update,2,F,100000,100000,14158,14905,1,0,0,15604,15604,15625,14800,0,0,0
+S,35,ota,sliced,ota_update,21,0,0,0,0,0,1076704,1,0,0,0,0,0,0,0,0
+P,35,sliced,ota_update,0.00606,0.00924,0,0.03
+O,35,ota_update,sliced,2,0,write,22
+META,heap,109376,temp,38.7
+END

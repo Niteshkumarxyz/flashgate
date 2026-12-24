@@ -1,0 +1,1670 @@
+RUN,soak 120,uptime_ms,1177,version,4.7
+META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,172376,temp,32.7
+META,limits,100,100,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,0
+MODEL,mlp,100,differ,0,cnn,40,differ,0
+HEAD,T,cond,exp,mode,load,task,kind,T_us,D_us,C_us,bound_us,jobs,missed,unfinished,worst_us,mean_us,p99_us,cmax_us,longest_miss_run,early,wrong_labels
+HEAD,S,cond,exp,mode,load,dur_ms,reads,writes,erases,slices,bytes_written,load_bytes,load_errors,refused,errors,over_limit,max_call_us,max_wait_us,max_decide_us,wait_ms,erase_active_ms
+C,spin_per_us,23.878,mlp,691,pend,31,cnn_flash,14152,cnn_ram,13499
+E (78445) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (78567) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (78696) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (78787) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (78876) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (78964) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (79092) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (79186) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (79278) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (79367) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (79494) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (79582) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (79674) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (79764) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (79891) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (79987) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (80080) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (80170) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (80265) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (80386) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (80479) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (80570) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (80694) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (80782) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (80873) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (80963) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (81060) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (81182) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (81272) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (81394) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (81484) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (81575) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (81665) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (81795) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (81881) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (81993) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (82086) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (82173) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (82264) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (82384) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (82479) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (82574) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (82667) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (82791) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (82884) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (82973) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (83064) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (83163) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (83290) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (83385) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (83476) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (83563) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (83681) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (83779) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (83872) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (83963) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (84085) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (84173) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (84262) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (84393) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (84486) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (84583) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (84674) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (84768) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (84861) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (84986) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (85072) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (85160) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (85285) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (85378) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (85466) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (85598) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (85692) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (85780) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (85870) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (85995) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (86083) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (86173) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (86262) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (86387) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (86475) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (86563) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (86686) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (86779) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (86868) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (86994) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (87084) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (87171) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (87267) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (87395) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (87482) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (87570) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (87698) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (87785) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (87873) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (87972) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (88093) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (88182) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (88271) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (88366) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (88485) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (88575) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (88664) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (88792) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (88882) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (88970) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (89095) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (89189) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (89275) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (89363) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (89460) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (89586) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (89679) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (89770) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (89861) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (89992) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (90084) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (90177) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (90263) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (90386) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (90478) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (90578) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (90669) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (90762) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (90889) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (90979) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (91071) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (91163) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (91290) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (91385) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (91476) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (91572) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (91662) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (91787) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (91879) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (91971) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+T,0,soak,sliced,upd+log+nvs,0,P,5000,5000,31,72,12005,0,0,4952,2377,5000,5345,0,7864,0
+T,0,soak,sliced,upd+log+nvs,1,M,20000,20000,691,765,3001,0,0,19758,13421,20000,20145,0,622,0
+T,0,soak,sliced,upd+log+nvs,2,F,100000,100000,14152,14899,600,0,0,98172,95159,100000,96330,0,0,0
+S,0,soak,sliced,upd+log+nvs,60000,24398,6154,1435,8415,4967848,3946496,0,0,0,0,10263,15078,27,8694,39658
+P,0,sliced,upd+log+nvs,0.01724,0.04651,0,60.03
+E (138673) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (138798) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (138919) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (139012) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (139098) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (139228) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (139318) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (139411) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (139506) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (139627) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (139717) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (139806) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (139928) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (140016) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (140104) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (140228) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (140314) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (140401) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (140496) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (140619) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (140713) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (140801) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (140923) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (141018) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (141109) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (141222) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (141309) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (141395) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (141523) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (141615) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (141711) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (141804) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (141929) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (142014) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (142107) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (142227) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (142314) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (142404) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (142527) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (142618) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (142703) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (142823) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (142919) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (143008) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (143098) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (143232) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (143321) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (143413) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (143508) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (143631) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (143721) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (143813) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (143903) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (144029) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (144117) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (144211) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (144306) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (144396) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (144522) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (144612) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (144702) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (144832) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (144924) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (145014) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (145112) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (145207) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (145298) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (145431) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (145517) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (145608) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (145702) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (145828) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (145919) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (146013) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (146103) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (146197) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (146319) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (146410) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (146500) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (146625) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (146714) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (146804) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (146929) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (147017) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (147108) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (147199) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (147320) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (147411) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (147510) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (147608) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (147696) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (147826) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (147908) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (148010) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (148099) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (148229) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (148321) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (148416) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (148506) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (148602) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (148735) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (148825) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (148922) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (149012) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (149101) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (149232) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (149326) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (149408) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (149499) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (149622) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (149718) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (149808) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (149899) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (150032) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (150120) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (150209) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (150298) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (150424) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (150512) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (150601) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (150729) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (150824) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (150911) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (150998) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (151121) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (151209) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (151297) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (151422) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (151508) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (151595) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (151717) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (151808) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (151900) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (152032) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (152121) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (152211) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+T,1,soak,sliced,upd+log+nvs,0,P,5000,5000,31,72,12001,0,0,4954,2385,5000,5346,0,7857,0
+T,1,soak,sliced,upd+log+nvs,1,M,20000,20000,691,765,3000,0,0,19753,13355,20000,20199,0,619,0
+T,1,soak,sliced,upd+log+nvs,2,F,100000,100000,14152,14899,600,0,0,98216,95074,100000,95686,0,0,0
+S,1,soak,sliced,upd+log+nvs,60000,23479,6137,1422,8435,4914600,3893248,0,0,0,0,10292,15075,31,8699,39776
+P,1,sliced,upd+log+nvs,0.01724,0.04647,0,60.01
+E (198834) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (198949) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (199083) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (199172) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (199267) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (199357) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (199481) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (199575) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (199663) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (199749) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (199876) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (199971) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (200062) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (200153) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (200276) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (200356) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (200483) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (200571) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (200663) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (200754) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (200877) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (200964) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (201052) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (201175) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (201261) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (201352) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (201475) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (201571) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (201659) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (201786) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (201883) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (201975) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (202067) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (202149) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (202275) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (202358) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (202452) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (202576) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (202665) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (202757) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (202852) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (202971) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (203064) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (203155) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (203251) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (203377) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (203468) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (203564) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (203662) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (203756) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (203880) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (203970) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (204055) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (204180) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (204271) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (204358) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (204484) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (204573) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (204666) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (204763) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (204850) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (204974) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (205062) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (205151) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (205275) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (205363) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (205485) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (205574) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (205661) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (205752) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (205875) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (205969) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (206057) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (206181) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (206271) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (206362) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (206450) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (206575) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (206662) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (206753) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (206879) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (206976) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (207064) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (207155) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (207276) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (207368) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (207452) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (207573) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (207662) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (207787) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (207877) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (207963) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (208052) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (208183) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (208272) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (208364) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (208460) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (208585) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (208680) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (208769) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (208860) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (208952) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (209074) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (209168) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (209261) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (209383) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (209474) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (209566) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (209655) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (209784) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (209873) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (209962) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (210056) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (210184) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (210273) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (210371) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (210464) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (210561) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (210683) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (210772) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (210867) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (210956) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (211085) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (211171) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (211268) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (211357) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (211450) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (211573) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (211659) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (211749) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (211872) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (211963) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (212052) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (212164) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (212249) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (212372) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+T,2,soak,sliced,upd+log+nvs,0,P,5000,5000,31,72,12002,0,0,4950,2389,5000,5344,0,7854,0
+T,2,soak,sliced,upd+log+nvs,1,M,20000,20000,691,765,3000,0,0,19753,13396,20000,20204,0,608,0
+T,2,soak,sliced,upd+log+nvs,2,F,100000,100000,14152,14899,600,0,0,98173,95202,100000,95791,0,0,0
+S,2,soak,sliced,upd+log+nvs,60000,22713,6160,1421,8424,4902640,3880960,0,0,0,0,10260,15073,26,8742,39832
+P,2,sliced,upd+log+nvs,0.01724,0.04653,0,60.01
+E (258978) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (259126) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (259214) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (259339) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (259425) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (259530) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (259618) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (259709) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (259835) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (259922) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (260016) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (260140) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (260228) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (260315) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (260441) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (260529) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (260616) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (260738) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (260828) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (260914) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (261047) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (261133) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (261222) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (261341) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (261432) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (261518) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (261639) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (261728) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (261817) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (261910) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (262036) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (262127) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (262221) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (262312) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (262440) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (262538) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (262627) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (262716) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (262813) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (262942) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (263032) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (263123) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (263212) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (263339) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (263426) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (263520) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (263611) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (263736) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (263830) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (263918) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (264042) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (264133) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (264224) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (264311) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (264447) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (264543) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (264638) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (264730) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (264816) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (264912) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (265039) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (265124) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (265214) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (265343) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (265433) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (265524) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (265611) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (265734) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (265824) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (265911) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (266042) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (266130) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (266219) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (266340) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (266429) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (266521) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (266640) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (266734) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (266822) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (266919) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (267042) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (267135) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (267237) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (267327) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (267415) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (267543) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (267634) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (267716) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (267812) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (267941) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (268031) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (268126) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (268219) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (268340) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (268430) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (268526) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (268625) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (268716) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (268813) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (268914) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (269011) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (269137) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (269225) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (269315) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (269434) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (269522) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (269610) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (269732) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (269823) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (269909) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (270036) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (270131) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (270219) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (270342) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (270430) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (270517) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (270641) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (270726) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (270810) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (270935) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (271024) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (271114) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (271234) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (271323) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (271414) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (271539) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (271627) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (271720) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (271836) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (271926) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (272013) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (272141) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (272225) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (272321) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (272409) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (272529) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+T,3,soak,sliced,upd+log+nvs,0,P,5000,5000,31,72,12000,0,0,4951,2412,5000,5343,0,7895,0
+T,3,soak,sliced,upd+log+nvs,1,M,20000,20000,691,765,3000,0,0,19760,13446,20000,20130,0,587,0
+T,3,soak,sliced,upd+log+nvs,2,F,100000,100000,14152,14899,600,0,0,98160,95341,100000,95186,0,0,0
+S,3,soak,sliced,upd+log+nvs,60000,22032,6128,1416,8487,4885928,3864576,0,0,0,0,10228,15073,28,8786,39872
+P,3,sliced,upd+log+nvs,0.01724,0.04652,0,60.01
+E (319150) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (319264) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (319359) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (319482) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (319571) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (319699) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (319785) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (319881) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (319968) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (320091) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (320175) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (320264) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (320392) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (320481) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (320568) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (320691) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (320779) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (320871) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (320990) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (321082) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (321173) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (321270) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (321363) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (321495) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (321590) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (321683) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (321775) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (321861) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (321984) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (322070) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (322162) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (322282) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (322372) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (322464) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (322562) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (322689) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (322776) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (322871) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (322966) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (323091) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (323188) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (323281) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (323379) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (323464) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (323590) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (323672) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (323762) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (323888) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (323975) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (324063) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (324190) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (324276) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (324367) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (324463) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (324581) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (324668) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (324795) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (324879) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (324968) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (325092) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (325176) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (325267) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (325392) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (325484) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (325569) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (325661) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (325783) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (325874) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (325963) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (326090) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (326175) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (326266) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (326389) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (326481) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (326572) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (326665) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (326791) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (326875) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (326960) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (327094) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (327180) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (327267) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (327391) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (327478) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (327565) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (327688) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (327775) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (327869) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (327992) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (328081) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (328179) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (328268) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (328399) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (328488) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (328578) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (328667) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (328790) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (328882) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (328973) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (329060) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (329186) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (329276) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (329366) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (329460) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (329588) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (329676) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (329769) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (329859) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (329980) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (330076) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (330167) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (330263) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (330391) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (330468) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (330561) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (330689) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (330775) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (330868) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (330960) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (331088) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (331176) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (331262) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (331383) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (331469) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (331592) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (331683) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (331771) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (331859) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (331977) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (332066) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (332192) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (332276) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (332364) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (332490) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (332581) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (332679) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+T,4,soak,sliced,upd+log+nvs,0,P,5000,5000,31,72,12001,0,0,4951,2423,5000,5348,0,7796,0
+T,4,soak,sliced,upd+log+nvs,1,M,20000,20000,691,765,3000,0,0,19753,13404,20000,20146,0,572,0
+T,4,soak,sliced,upd+log+nvs,2,F,100000,100000,14152,14899,600,0,0,98214,95306,100000,95952,0,0,0
+S,4,soak,sliced,upd+log+nvs,60000,20849,6086,1410,8487,4861352,3840000,0,0,0,0,10228,15072,26,8831,39993
+P,4,sliced,upd+log+nvs,0.01724,0.04645,0,60.00
+E (379307) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (379496) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (379532) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (379619) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (379745) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (379831) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (379916) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (380042) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (380127) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (380220) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (380346) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (380434) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (380523) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (380645) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (380739) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (380828) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (380911) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (381033) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (381126) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (381213) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (381338) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (381427) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (381510) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (381632) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (381724) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (381814) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (381933) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (382021) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (382144) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (382232) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (382318) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (382442) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (382536) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (382623) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (382713) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (382845) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (382932) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (383022) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (383113) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (383236) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (383324) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (383414) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (383541) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (383631) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (383721) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (383812) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (383938) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (384027) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (384119) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (384244) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (384330) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (384421) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (384511) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (384632) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (384729) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (384820) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (384914) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (385040) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (385128) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (385220) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (385311) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (385436) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (385525) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (385622) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (385713) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (385839) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (385929) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (386013) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (386136) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (386223) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (386314) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (386437) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (386526) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (386613) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (386741) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (386826) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (386911) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (387035) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (387127) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (387216) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (387337) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (387432) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (387517) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (387646) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (387732) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (387818) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (387914) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (388039) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (388128) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (388224) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (388315) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (388444) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (388528) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (388614) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (388742) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (388826) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (388918) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (389013) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (389110) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (389242) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (389325) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (389412) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (389538) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (389617) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (389744) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (389833) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (389920) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (390042) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (390128) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (390217) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (390312) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (390434) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (390520) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (390641) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (390728) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (390815) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (390941) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (391023) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (391111) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (391236) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (391326) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (391411) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (391536) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (391625) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (391714) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (391842) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (391928) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (392014) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (392137) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (392227) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (392318) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (392442) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (392536) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (392622) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (392741) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+E (392829) esp_littlefs: ./managed_components/joltwallet__littlefs/src/littlefs/lfs.c:702:error: No more free space 0x18
+
+T,5,soak,sliced,upd+log+nvs,0,P,5000,5000,31,72,12002,0,0,4952,2409,5000,5344,0,7857,0
+T,5,soak,sliced,upd+log+nvs,1,M,20000,20000,691,765,3000,0,0,19770,13559,20000,20125,0,558,0
+T,5,soak,sliced,upd+log+nvs,2,F,100000,100000,14152,14899,600,0,0,98171,95506,100000,96245,0,0,0
+S,5,soak,sliced,upd+log+nvs,60000,19956,6106,1405,8480,4840872,3819520,0,0,0,0,10280,15072,29,8889,40047
+P,5,sliced,upd+log+nvs,0.01723,0.04647,0,60.01

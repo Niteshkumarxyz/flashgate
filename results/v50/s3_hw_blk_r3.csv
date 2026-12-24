@@ -1,0 +1,15 @@
+RUN,blk 10,uptime_ms,1169,version,4.3
+META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,172304,temp,30.7
+META,limits,100,100,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,0
+MODEL,mlp,100,differ,0,cnn,40,differ,0
+HEAD,T,cond,exp,mode,load,task,kind,T_us,D_us,C_us,bound_us,jobs,missed,unfinished,worst_us,mean_us,p99_us,cmax_us,longest_miss_run,early,wrong_labels
+HEAD,S,cond,exp,mode,load,dur_ms,reads,writes,erases,slices,bytes_written,load_bytes,load_errors,refused,errors,over_limit,max_call_us,max_wait_us,max_decide_us,wait_ms,erase_active_ms
+C,spin_per_us,23.878,mlp,691,pend,31,cnn_flash,14149,cnn_ram,13499
+T,0,blk,hwsuspend,updblk,0,P,5000,5000,31,72,2063,0,0,86,30,156,86,0,10,0
+T,0,blk,hwsuspend,updblk,1,M,20000,20000,691,765,516,0,0,1317,733,1250,696,0,3,0
+T,0,blk,hwsuspend,updblk,2,F,100000,100000,14149,14896,103,80,1,269334,152242,209375,149077,7,0,0
+S,0,blk,hwsuspend,updblk,10000,0,225,15,0,921600,921600,0,0,0,0,657749,0,0,0,0
+P,0,hwsuspend,updblk,0.01709,0.04010,0,10.32
+META,heap,129608,temp,30.7
+END

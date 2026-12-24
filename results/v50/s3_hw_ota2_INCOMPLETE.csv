@@ -1,0 +1,16 @@
+RUN,ota 1076704 3,uptime_ms,1169,version,4.3
+META,chip,ESP32-S3,rev,2,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+META,flash_id,0x684018,flash_bytes,16777216,flash_hz,80000000,mode,5,psram,0,heap,172304,temp,37.7
+META,limits,300,300,40,80,60,343,50000,100,300,early,600,sectorOnly,0,noKick,0
+MODEL,mlp,100,differ,0,cnn,40,differ,0
+HEAD,T,cond,exp,mode,load,task,kind,T_us,D_us,C_us,bound_us,jobs,missed,unfinished,worst_us,mean_us,p99_us,cmax_us,longest_miss_run,early,wrong_labels
+HEAD,S,cond,exp,mode,load,dur_ms,reads,writes,erases,slices,bytes_written,load_bytes,load_errors,refused,errors,over_limit,max_call_us,max_wait_us,max_decide_us,wait_ms,erase_active_ms
+C,spin_per_us,23.878,mlp,691,pend,31,cnn_flash,14149,cnn_ram,13499
+NET,rssi,-36
+HEAD,O,cond,how,mode,round,ok,where,total_ms
+T,0,ota,hwsuspend,ota_begin,0,P,5000,5000,31,72,3762,1,0,5050,179,1562,3989,1,29,0
+T,0,ota,hwsuspend,ota_begin,1,M,20000,20000,691,765,941,0,0,11103,1068,3125,1620,0,8,0
+T,0,ota,hwsuspend,ota_begin,2,F,100000,100000,14149,14896,188,166,0,6716141,3226531,209375,329998,166,0,0
+S,0,ota,hwsuspend,ota_begin,18808,9,1052,2,0,1076704,1076704,0,0,0,0,15005178,0,0,0,0
+P,0,hwsuspend,ota_begin,0.01623,0.04305,0,18.81
+O,0,ota_begin,hwsuspend,0,1,ok,18808
