@@ -1,0 +1,20 @@
+RUN,serve 1076704 21 11,uptime_ms,1529,version,4.7
+META,chip,ESP32-D0WD-V3,rev,301,cores,2,cpu_mhz,240,sdk,v5.5.5,arduino,3.3.11,core0,0
+META,flash_id,0x852016,flash_bytes,4194304,flash_hz,80000000,mode,5,psram,0,heap,139924,temp,40.0
+META,limits,100,100,45,80,70,625,40000,100,300,early,200,sectorOnly,0,noKick,0
+MODEL,mlp,100,differ,0,cnn,40,differ,0
+HEAD,T,cond,exp,mode,load,task,kind,T_us,D_us,C_us,bound_us,jobs,missed,unfinished,worst_us,mean_us,p99_us,cmax_us,longest_miss_run,early,wrong_labels
+HEAD,S,cond,exp,mode,load,dur_ms,reads,writes,erases,slices,bytes_written,load_bytes,load_errors,refused,errors,over_limit,max_call_us,max_wait_us,max_decide_us,wait_ms,erase_active_ms
+SERVE,ready
+SERVE,client,0,bytes,1076704,ms,6156
+SERVE,client,1,bytes,1076704,ms,9394
+SERVE,client,2,bytes,1076704,ms,10589
+SERVE,client,3,bytes,1076704,ms,6690
+SERVE,client,4,bytes,1076704,ms,11164
+SERVE,client,5,bytes,1076704,ms,12223
+SERVE,client,6,bytes,1076704,ms,20834
+SERVE,client,7,bytes,1076704,ms,12367
+SERVE,client,8,bytes,1076704,ms,6363
+SERVE,client,9,bytes,1076704,ms,6780
+SERVE,client,10,bytes,1076704,ms,9839
+SERVE,client,11,bytes,1076704,ms,6622
