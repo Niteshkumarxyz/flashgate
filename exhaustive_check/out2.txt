@@ -1,0 +1,20 @@
+mode 1 tasks 2 Tmax 9 J 0 delta 1 eps 0 what 0 tasks on core 0 0 part 0/1: sets 39316, states 12571888, transitions 32573833, violated in 0
+mode 1 tasks 2 Tmax 9 J 1 delta 1 eps 0 what 0 tasks on core 0 0 part 0/1: sets 36220, states 14749896, transitions 40717342, violated in 0
+mode 1 tasks 2 Tmax 9 J 2 delta 1 eps 0 what 0 tasks on core 0 0 part 0/1: sets 32324, states 16959265, transitions 50053667, violated in 0
+mode 1 tasks 2 Tmax 8 J 1 delta 2 eps 0 what 0 tasks on core 0 0 part 0/1: sets 18196, states 6758533, transitions 17995717, violated in 0
+mode 1 tasks 3 Tmax 6 J 0 delta 1 eps 0 what 0 tasks on core 0 0 part 0/1: sets 56016, states 23396659, transitions 53300580, violated in 0
+mode 1 tasks 3 Tmax 6 J 1 delta 1 eps 0 what 0 tasks on core 0 0 part 0/1: sets 34832, states 23639456, transitions 62889139, violated in 0
+mode 1 tasks 3 Tmax 6 J 2 delta 1 eps 0 what 0 tasks on core 0 0 part 0/1: sets 16944, states 19198546, transitions 59216220, violated in 0
+mode 1 tasks 3 Tmax 6 J 1 delta 1 eps 0 what 0 tasks on core 0 1 part 0/1: sets 369160, states 293451600, transitions 878399511, violated in 0
+mode 1 tasks 3 Tmax 6 J 1 delta 1 eps 0 what 0 tasks on core 0 2 part 0/1: sets 369160, states 286001781, transitions 868681680, violated in 0
+mode 1 tasks 4 Tmax 5 J 1 delta 1 eps 0 what 0 tasks on core 0 2 part 0/2: sets 645248, states 1522347821, transitions 4839782272, violated in 0
+mode 2 tasks 2 Tmax 11 J 0 delta 1 eps 1 what 0 tasks on core 0 0 part 0/1: sets 17980, states 37151435, transitions 218127873, violated in 0, longest wait / bound up to 1.000, bound reached in 2414
+mode 2 tasks 2 Tmax 11 J 1 delta 1 eps 1 what 0 tasks on core 0 0 part 0/1: sets 16124, states 37792578, transitions 236663530, violated in 0, longest wait / bound up to 1.000, bound reached in 1088
+mode 2 tasks 2 Tmax 11 J 1 delta 1 eps 2 what 0 tasks on core 0 0 part 0/1: sets 7492, states 23779636, transitions 200183741, violated in 0, longest wait / bound up to 1.000, bound reached in 376
+mode 2 tasks 2 Tmax 11 J 2 delta 1 eps 1 what 0 tasks on core 0 0 part 0/1: sets 14360, states 38429814, transitions 258262506, violated in 0, longest wait / bound up to 1.000, bound reached in 410
+mode 2 tasks 3 Tmax 9 J 1 delta 1 eps 1 what 0 tasks on core 0 0 part 0/1: sets 25128, states 326102893, transitions 1864143602, violated in 0, longest wait / bound up to 0.875, bound reached in 0
+mode 2 tasks 2 Tmax 9 J 1 delta 1 eps 1 what 0 tasks on core 0 1 part 0/1: sets 11200, states 18859841, transitions 127320028, violated in 0, longest wait / bound up to 1.000, bound reached in 76
+mode 2 tasks 2 Tmax 9 J 1 delta 1 eps 2 what 0 tasks on core 0 1 part 0/1: sets 11184, states 25586049, transitions 201031523, violated in 0, longest wait / bound up to 1.000, bound reached in 12
+mode 2 tasks 3 Tmax 7 J 1 delta 1 eps 1 what 0 tasks on core 0 1 part 0/1: sets 4808, states 38131057, transitions 242105193, violated in 0, longest wait / bound up to 0.714, bound reached in 0
+mode 2 tasks 3 Tmax 7 J 1 delta 1 eps 1 what 0 tasks on core 0 2 part 0/1: sets 27088, states 172007289, transitions 959694299, violated in 0, longest wait / bound up to 0.750, bound reached in 0
+ALLDONE
